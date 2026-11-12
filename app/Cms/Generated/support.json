@@ -1,0 +1,550 @@
+{
+ "label": "Support",
+ "group": "Pages",
+ "sections": {
+  "seo": {
+   "label": "SEO",
+   "fields": [
+    {
+     "type": "text",
+     "name": "title",
+     "label": "Page title",
+     "default": "Support"
+    },
+    {
+     "type": "textarea",
+     "name": "description",
+     "label": "Meta description",
+     "default": ""
+    }
+   ]
+  },
+  "header_area": {
+   "label": "Header Area",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Hosting Support",
+     "default": "Hosting Support"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Expert And Friendly Hosting Support",
+     "default": "Expert And Friendly Hosting Support"
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "Our support team is famous for being fast, frie…",
+     "default": "Our support team is famous for being fast, friendly and helpful. Our customers confirm."
+    },
+    {
+     "type": "image",
+     "name": "i4",
+     "label": "Image: title-shape-2.svg",
+     "default": "assets/images/banner/title-shape-2.svg"
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": "24/7 Hours Dedicated Support",
+     "default": "24/7 Hours Dedicated Support"
+    },
+    {
+     "type": "image",
+     "name": "i6",
+     "label": "Image: banner__support__image.svg",
+     "default": "assets/images/banner/support/banner__support__image.svg"
+    },
+    {
+     "type": "image",
+     "name": "i7",
+     "label": "Image: banner__support__image-sm-1.svg",
+     "default": "assets/images/banner/support/banner__support__image-sm-1.svg"
+    },
+    {
+     "type": "image",
+     "name": "i8",
+     "label": "Image: banner__support__image-sm-2.svg",
+     "default": "assets/images/banner/support/banner__support__image-sm-2.svg"
+    },
+    {
+     "type": "image",
+     "name": "i9",
+     "label": "Image: banner__support__image-sm-3.svg",
+     "default": "assets/images/banner/support/banner__support__image-sm-3.svg"
+    },
+    {
+     "type": "image",
+     "name": "i10",
+     "label": "Image: banner__support__image-sm-4.svg",
+     "default": "assets/images/banner/support/banner__support__image-sm-4.svg"
+    },
+    {
+     "type": "image",
+     "name": "i11",
+     "label": "Image: banner__support__image-sm-5.svg",
+     "default": "assets/images/banner/support/banner__support__image-sm-5.svg"
+    },
+    {
+     "type": "image",
+     "name": "i12",
+     "label": "Image: banner__support__image-sm-6.svg",
+     "default": "assets/images/banner/support/banner__support__image-sm-6.svg"
+    },
+    {
+     "type": "image",
+     "name": "i13",
+     "label": "Image: banner__support__image-sm-7.svg",
+     "default": "assets/images/banner/support/banner__support__image-sm-7.svg"
+    }
+   ]
+  },
+  "about_reseller_hosting": {
+   "label": "About Reseller Hosting",
+   "fields": [
+    {
+     "type": "image",
+     "name": "i1",
+     "label": "Image: image-1.png",
+     "default": "assets/images/about/resell/image-1.png"
+    },
+    {
+     "type": "image",
+     "name": "i2",
+     "label": "Image: image-2.png",
+     "default": "assets/images/about/resell/image-2.png"
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "Capable & well- Prepared people",
+     "default": "Capable & well- Prepared people"
+    },
+    {
+     "type": "textarea",
+     "name": "t4",
+     "label": "We make sure that the people helping our custom…",
+     "default": "We make sure that the people helping our customers are really well prepared. They undergo intensive training, a long mentorship period, and get frequent feedback."
+    },
+    {
+     "type": "image",
+     "name": "i5",
+     "label": "Image: support.svg",
+     "default": "assets/images/about/resell/support.svg"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "24/7 Guru Support",
+     "default": "24/7 Guru Support"
+    },
+    {
+     "type": "text",
+     "name": "t7",
+     "label": "Our custom control panel to use and removes the…",
+     "default": "Our custom control panel to use and removes the headache"
+    },
+    {
+     "type": "image",
+     "name": "i8",
+     "label": "Image: speed-meter.svg",
+     "default": "assets/images/about/resell/speed-meter.svg"
+    },
+    {
+     "type": "text",
+     "name": "t9",
+     "label": "Up To 20X Faster Turbo",
+     "default": "Up To 20X Faster Turbo"
+    },
+    {
+     "type": "text",
+     "name": "t10",
+     "label": "Our custom control panel to use and removes the…",
+     "default": "Our custom control panel to use and removes the headache"
+    }
+   ]
+  },
+  "promote_hostie": {
+   "label": "Promote Hostixe",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Features of Premium Support",
+     "default": "Features of Premium Support"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "We are uniquely positioned to offer the best we…",
+     "default": "We are uniquely positioned to offer the best web hosting affiliate program"
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "Freedom of Choice",
+     "default": "Freedom of Choice"
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "Ample cloud hosting flexibility with 5 industry…",
+     "default": "Ample cloud hosting flexibility with 5 industry-leading"
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": "Good Performance",
+     "default": "Good Performance"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "Add social networking right into WordPress site.",
+     "default": "Add social networking right into WordPress site."
+    },
+    {
+     "type": "text",
+     "name": "t7",
+     "label": "24/7 Expert Support",
+     "default": "24/7 Expert Support"
+    },
+    {
+     "type": "text",
+     "name": "t8",
+     "label": "Easily eCommerce functionality to site with woo…",
+     "default": "Easily eCommerce functionality to site with woocommerce"
+    },
+    {
+     "type": "text",
+     "name": "t9",
+     "label": "Simplicity",
+     "default": "Simplicity"
+    },
+    {
+     "type": "text",
+     "name": "t10",
+     "label": "Makes it easy for your visitors to email you fr…",
+     "default": "Makes it easy for your visitors to email you from your site!"
+    }
+   ]
+  },
+  "shared_hosting_faq": {
+   "label": "Shared Hosting Faq",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Frequently asked questions",
+     "default": "Frequently asked questions"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Why buy a domain name from Hostixe?",
+     "default": "Why buy a domain name from Hostixe?"
+    },
+    {
+     "type": "textarea",
+     "name": "t3",
+     "label": "Above all else, we strive to deliver outstandin…",
+     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from Hostixe, we guarantee it will be handed over."
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "How does domain registration work?",
+     "default": "How does domain registration work?"
+    },
+    {
+     "type": "textarea",
+     "name": "t5",
+     "label": "Above all else, we strive to deliver outstandin…",
+     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from Hostixe, we guarantee it will be handed over."
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "Why is domain name registration required?",
+     "default": "Why is domain name registration required?"
+    },
+    {
+     "type": "textarea",
+     "name": "t7",
+     "label": "Above all else, we strive to deliver outstandin…",
+     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from Hostixe, we guarantee it will be handed over."
+    },
+    {
+     "type": "text",
+     "name": "t8",
+     "label": "Why is domain name registration required?",
+     "default": "Why is domain name registration required?"
+    },
+    {
+     "type": "textarea",
+     "name": "t9",
+     "label": "Above all else, we strive to deliver outstandin…",
+     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from Hostixe, we guarantee it will be handed over."
+    },
+    {
+     "type": "text",
+     "name": "t10",
+     "label": "Why is domain name registration required?",
+     "default": "Why is domain name registration required?"
+    },
+    {
+     "type": "textarea",
+     "name": "t11",
+     "label": "Above all else, we strive to deliver outstandin…",
+     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from Hostixe, we guarantee it will be handed over."
+    }
+   ]
+  },
+  "contact_start": {
+   "label": "Contact Start",
+   "fields": [
+    {
+     "type": "image",
+     "name": "i1",
+     "label": "Image: contact-form.png",
+     "default": "assets/images/contact/contact-form.png"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Ask a Question",
+     "default": "Ask a Question"
+    },
+    {
+     "type": "textarea",
+     "name": "t3",
+     "label": "Schedule a call today and one of our experts to…",
+     "default": "Schedule a call today and one of our experts to help you decide which service is ideal for your business and budget."
+    },
+    {
+     "type": "image",
+     "name": "i4",
+     "label": "Image: contact__animated__arrow.svg",
+     "default": "assets/images/contact/contact__animated__arrow.svg"
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": "Send a message",
+     "default": "Send a message"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "Placeholder: what is your name?",
+     "default": "what is your name?"
+    },
+    {
+     "type": "text",
+     "name": "t7",
+     "label": "Placeholder: Email Address",
+     "default": "Email Address"
+    },
+    {
+     "type": "text",
+     "name": "t8",
+     "label": "Placeholder: Phone Number",
+     "default": "Phone Number"
+    },
+    {
+     "type": "text",
+     "name": "t9",
+     "label": "state",
+     "default": "state"
+    },
+    {
+     "type": "text",
+     "name": "t10",
+     "label": "Bangladesh",
+     "default": "Bangladesh"
+    },
+    {
+     "type": "text",
+     "name": "t11",
+     "label": "India",
+     "default": "India"
+    },
+    {
+     "type": "text",
+     "name": "t12",
+     "label": "Pakistan",
+     "default": "Pakistan"
+    },
+    {
+     "type": "text",
+     "name": "t13",
+     "label": "Nepal",
+     "default": "Nepal"
+    },
+    {
+     "type": "text",
+     "name": "t14",
+     "label": "Maldives",
+     "default": "Maldives"
+    },
+    {
+     "type": "text",
+     "name": "t15",
+     "label": "Placeholder: A brief description about your cons…",
+     "default": "A brief description about your consultation"
+    },
+    {
+     "type": "textarea",
+     "name": "t16",
+     "label": "By submitting your information you provide writ…",
+     "default": "By submitting your information you provide written consent to Hostixe and its family of brands contacting you."
+    },
+    {
+     "type": "text",
+     "name": "t17",
+     "label": "Submit Now",
+     "default": "Submit Now"
+    }
+   ]
+  },
+  "hostie_client_feedback_area": {
+   "label": "Hostixe Client Feedback Area",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Our Client Feedback",
+     "default": "Our Client Feedback"
+    },
+    {
+     "type": "textarea",
+     "name": "t2",
+     "label": "We’re honored and humbled by the great feedback…",
+     "default": "We’re honored and humbled by the great feedback we receive from our customers on a daily basis."
+    },
+    {
+     "type": "textarea",
+     "name": "t3",
+     "label": "I am using Digital Ocean Plan in Cloud ways and…",
+     "default": "I am using Digital Ocean Plan in Cloud ways and I can confirm it is very good. Also, additional the backup with my hosting is awesome too."
+    },
+    {
+     "type": "image",
+     "name": "i4",
+     "label": "Image: author__one.png",
+     "default": "assets/images/author/author__one.png"
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": "Zayed Khan",
+     "default": "Zayed Khan"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "Managing Director",
+     "default": "Managing Director"
+    },
+    {
+     "type": "textarea",
+     "name": "t7",
+     "label": "I am using Digital Ocean Plan in Cloud ways and…",
+     "default": "I am using Digital Ocean Plan in Cloud ways and I can confirm it is very good. Also, additional the backup with my hosting is awesome too."
+    },
+    {
+     "type": "image",
+     "name": "i8",
+     "label": "Image: author__two.png",
+     "default": "assets/images/author/author__two.png"
+    },
+    {
+     "type": "text",
+     "name": "t9",
+     "label": "Rubel Hossen",
+     "default": "Rubel Hossen"
+    },
+    {
+     "type": "text",
+     "name": "t10",
+     "label": "Managing Director",
+     "default": "Managing Director"
+    },
+    {
+     "type": "textarea",
+     "name": "t11",
+     "label": "I am using Digital Ocean Plan in Cloud ways and…",
+     "default": "I am using Digital Ocean Plan in Cloud ways and I can confirm it is very good. Also, additional the backup with my hosting is awesome too."
+    },
+    {
+     "type": "image",
+     "name": "i12",
+     "label": "Image: author__one.png",
+     "default": "assets/images/author/author__one.png"
+    },
+    {
+     "type": "text",
+     "name": "t13",
+     "label": "Ahmad Eamin",
+     "default": "Ahmad Eamin"
+    },
+    {
+     "type": "text",
+     "name": "t14",
+     "label": "Laravel Developer",
+     "default": "Laravel Developer"
+    },
+    {
+     "type": "textarea",
+     "name": "t15",
+     "label": "I am using Digital Ocean Plan in Cloud ways and…",
+     "default": "I am using Digital Ocean Plan in Cloud ways and I can confirm it is very good. Also, additional the backup with my hosting is awesome too."
+    },
+    {
+     "type": "image",
+     "name": "i16",
+     "label": "Image: author__four.png",
+     "default": "assets/images/author/author__four.png"
+    },
+    {
+     "type": "text",
+     "name": "t17",
+     "label": "Samira Khan",
+     "default": "Samira Khan"
+    },
+    {
+     "type": "text",
+     "name": "t18",
+     "label": "Managing Director",
+     "default": "Managing Director"
+    }
+   ]
+  },
+  "hostie_cta": {
+   "label": "Hostixe Cta",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Need help choosing a plan?",
+     "default": "Need help choosing a plan?"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Need help? We're always here for you.",
+     "default": "Need help? We're always here for you."
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "Go to Live chat Page",
+     "default": "Go to Live chat Page"
+    }
+   ]
+  }
+ }
+}

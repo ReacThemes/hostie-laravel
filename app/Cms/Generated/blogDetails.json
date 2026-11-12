@@ -1,0 +1,549 @@
+{
+ "label": "Blog Details",
+ "group": "Pages",
+ "sections": {
+  "seo": {
+   "label": "SEO",
+   "fields": [
+    {
+     "type": "text",
+     "name": "title",
+     "label": "Page title",
+     "default": "Blog Details"
+    },
+    {
+     "type": "textarea",
+     "name": "description",
+     "label": "Meta description",
+     "default": ""
+    }
+   ]
+  },
+  "header_area": {
+   "label": "Header Area",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Blog & Article",
+     "default": "Blog & Article"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Latest News & Articale",
+     "default": "Latest News & Articale"
+    },
+    {
+     "type": "textarea",
+     "name": "t3",
+     "label": "You can also do this by logging into a server d…",
+     "default": "You can also do this by logging into a server directly, but the process requires some technical knowledge since a single mistake can break your entire site..."
+    },
+    {
+     "type": "url",
+     "name": "l4",
+     "label": "Link: /blog-details",
+     "default": "/blog-details"
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": "View Details",
+     "default": "View Details"
+    },
+    {
+     "type": "image",
+     "name": "i6",
+     "label": "Image: banner__blog__image.svg",
+     "default": "assets/images/banner/banner__blog__image.svg"
+    },
+    {
+     "type": "image",
+     "name": "i7",
+     "label": "Image: banner__blog__image-sm1.svg",
+     "default": "assets/images/banner/banner__blog__image-sm1.svg"
+    },
+    {
+     "type": "image",
+     "name": "i8",
+     "label": "Image: banner__blog__image-sm2.svg",
+     "default": "assets/images/banner/banner__blog__image-sm2.svg"
+    }
+   ]
+  },
+  "blog_details": {
+   "label": "Blog Details",
+   "fields": [
+    {
+     "type": "image",
+     "name": "i1",
+     "label": "Image: blog-post-details.jpg",
+     "default": "assets/images/blog/blog-post-details.jpg"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Zayed Khan",
+     "default": "Zayed Khan"
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "20 Jan 2024, 10:30 pm",
+     "default": "20 Jan 2024, 10:30 pm"
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "Hosting Feature",
+     "default": "Hosting Feature"
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": "Building smart business solution for you",
+     "default": "Building smart business solution for you"
+    },
+    {
+     "type": "textarea",
+     "name": "t6",
+     "label": "Collaboratively pontificate bleeding edge resou…",
+     "default": "Collaboratively pontificate bleeding edge resources with inexpensive methodologies globally initiate multidisciplinary compatible architectures pidiously repurpose leading edge growth strategies with just in time web readiness communicate timely meta services"
+    },
+    {
+     "type": "textarea",
+     "name": "t7",
+     "label": "Lorem ipsum dolor sit amet consectetur adipisic…",
+     "default": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa dolorum officia iure, culpa nesciunt omnis voluptas libero hic dicta vitae nulla quisquam modi deserunt, voluptatibus reprehenderit non ipsum exercitationem maxime cum! Veniam quaerat, incidunt odio sunt voluptatum nostrum quod dolorem et iusto magni, laborum ut a atque voluptatibus voluptates corrupti consequatur? Neque tempora totam blanditiis doloribus omnis ducimus consequuntur quod ipsum repellat iure, in molestiae magnam quia! Ullam natus illo, voluptates nemo fuga laboriosam distinctio nisi consequuntur quia aut repudiandae delectus cumque officia ab minima suscipit voluptate ea velit hic sint quas dignissimos autem qui earum! Incidunt iure inventore qui."
+    },
+    {
+     "type": "text",
+     "name": "t8",
+     "label": "Building smart business solution for you",
+     "default": "Building smart business solution for you"
+    },
+    {
+     "type": "textarea",
+     "name": "t9",
+     "label": "Lorem ipsum dolor sit amet, consectetur adipisi…",
+     "default": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Explicabo repellat vero dicta velit, doloribus, fugit exercitationem sapiente quibusdam voluptatibus deserunt quasi alias ducimus corrupti Lorem ipsum dolor sit amet.."
+    },
+    {
+     "type": "text",
+     "name": "t10",
+     "label": "Maria Sarapoba",
+     "default": "Maria Sarapoba"
+    },
+    {
+     "type": "textarea",
+     "name": "t11",
+     "label": "Lorem ipsum dolor sit amet consectetur adipisic…",
+     "default": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod aliquid perferendis magni nihil beatae, delectus recusandae minus sequi molestiae iste, perspiciatis expedita amet suscipit? Consequatur accusantium sed voluptatem et nulla dicta tempora. Error numquam earum, adipisci quod, placeat voluptatibus similique sunt quis saepe omnis itaque. Vero saepe eius iste, veritatis voluptas tenetur, porro repellat rem, quia fugiat ad sunt architecto amet expedita. Quibusdam recusandae adipisci ipsa tenetur, nostrum quasi ut veritatis et rerum! Amet odio nam animi adipisci reprehenderit nostrum repellat labore dignissimos. Tenetur distinctio possimus veritatis quasi unde rem nesciunt maiores vel eveniet id! Eveniet deserunt atque molestiae alias!"
+    },
+    {
+     "type": "image",
+     "name": "i12",
+     "label": "Image: post-1.jpg",
+     "default": "assets/images/blog/post-1.jpg"
+    },
+    {
+     "type": "image",
+     "name": "i13",
+     "label": "Image: post-2.jpg",
+     "default": "assets/images/blog/post-2.jpg"
+    },
+    {
+     "type": "text",
+     "name": "t14",
+     "label": "Building smart business solution for you",
+     "default": "Building smart business solution for you"
+    },
+    {
+     "type": "textarea",
+     "name": "t15",
+     "label": "Gravida maecenas lobortis suscipit mus sociosqu…",
+     "default": "Gravida maecenas lobortis suscipit mus sociosqu convallis, mollis vestibulum donec aliquam risus sapien ridiculus, nulla sollicitudin eget in venenatis. Tortor montes platea iaculis posuere per mauris, eros porta blandit curabitur ullamcorper varius nostra ante risus egestas."
+    },
+    {
+     "type": "image",
+     "name": "i16",
+     "label": "Image: post-3.jpg",
+     "default": "assets/images/blog/post-3.jpg"
+    },
+    {
+     "type": "text",
+     "name": "t17",
+     "label": "How will activities traditional manufacturing",
+     "default": "How will activities traditional manufacturing"
+    },
+    {
+     "type": "text",
+     "name": "t18",
+     "label": "All these digital and projects aim to enhance",
+     "default": "All these digital and projects aim to enhance"
+    },
+    {
+     "type": "text",
+     "name": "t19",
+     "label": "I monitor my software that takes screenshots",
+     "default": "I monitor my software that takes screenshots"
+    },
+    {
+     "type": "text",
+     "name": "t20",
+     "label": "Laoreet dolore niacin sodium glutimate",
+     "default": "Laoreet dolore niacin sodium glutimate"
+    },
+    {
+     "type": "text",
+     "name": "t21",
+     "label": "Minim veniam sodium glutimate nostrud",
+     "default": "Minim veniam sodium glutimate nostrud"
+    },
+    {
+     "type": "textarea",
+     "name": "t22",
+     "label": "Lorem ipsum dolor sit amet, consectetur adipisi…",
+     "default": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Qui facere architecto obcaecati quam temporibus aut sunt, perferendis mollitia nisi, vel hic nostrum? Numquam eos autem vel rem minima sint natus, voluptatem voluptatum quia nulla fugiat reprehenderit porro, harum fuga? Neque explicabo voluptatem expedita consectetur in, sunt nisi non id doloremque."
+    },
+    {
+     "type": "text",
+     "name": "t23",
+     "label": "tags:",
+     "default": "tags:"
+    },
+    {
+     "type": "text",
+     "name": "t24",
+     "label": "Service",
+     "default": "Service"
+    },
+    {
+     "type": "text",
+     "name": "t25",
+     "label": "Hosting",
+     "default": "Hosting"
+    },
+    {
+     "type": "text",
+     "name": "t26",
+     "label": "Vps",
+     "default": "Vps"
+    },
+    {
+     "type": "text",
+     "name": "t27",
+     "label": "Reseller",
+     "default": "Reseller"
+    },
+    {
+     "type": "text",
+     "name": "t28",
+     "label": "Share:",
+     "default": "Share:"
+    },
+    {
+     "type": "image",
+     "name": "i29",
+     "label": "Image: author.jpg",
+     "default": "assets/images/blog/author.jpg"
+    },
+    {
+     "type": "text",
+     "name": "t30",
+     "label": "Maria Sara Khan",
+     "default": "Maria Sara Khan"
+    },
+    {
+     "type": "text",
+     "name": "t31",
+     "label": "Lorem ipsum, dolor sit amet consectetur adipisi…",
+     "default": "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Tempora, temporibus?"
+    },
+    {
+     "type": "text",
+     "name": "t32",
+     "label": "Share your opinion here !",
+     "default": "Share your opinion here !"
+    },
+    {
+     "type": "text",
+     "name": "t33",
+     "label": "Placeholder: Enter your name",
+     "default": "Enter your name"
+    },
+    {
+     "type": "text",
+     "name": "t34",
+     "label": "Placeholder: Enter your email",
+     "default": "Enter your email"
+    },
+    {
+     "type": "text",
+     "name": "t35",
+     "label": "Placeholder: Enter your Subject",
+     "default": "Enter your Subject"
+    },
+    {
+     "type": "text",
+     "name": "t36",
+     "label": "Placeholder: Enter Your Message",
+     "default": "Enter Your Message"
+    },
+    {
+     "type": "text",
+     "name": "t37",
+     "label": "Submit Review",
+     "default": "Submit Review"
+    },
+    {
+     "type": "text",
+     "name": "t38",
+     "label": "Placeholder: Enter Keyword",
+     "default": "Enter Keyword"
+    },
+    {
+     "type": "text",
+     "name": "t39",
+     "label": "All Services",
+     "default": "All Services"
+    },
+    {
+     "type": "text",
+     "name": "t40",
+     "label": "Space Planning",
+     "default": "Space Planning"
+    },
+    {
+     "type": "text",
+     "name": "t41",
+     "label": "Interior design",
+     "default": "Interior design"
+    },
+    {
+     "type": "text",
+     "name": "t42",
+     "label": "Remodeling Services",
+     "default": "Remodeling Services"
+    },
+    {
+     "type": "text",
+     "name": "t43",
+     "label": "Urban Planning",
+     "default": "Urban Planning"
+    },
+    {
+     "type": "text",
+     "name": "t44",
+     "label": "Kitchen Cabinet",
+     "default": "Kitchen Cabinet"
+    },
+    {
+     "type": "text",
+     "name": "t45",
+     "label": "3d Visualization",
+     "default": "3d Visualization"
+    },
+    {
+     "type": "text",
+     "name": "t46",
+     "label": "Recent Post",
+     "default": "Recent Post"
+    },
+    {
+     "type": "image",
+     "name": "i47",
+     "label": "Image: blog-recent-1.png",
+     "default": "assets/images/blog/blog-recent-1.png"
+    },
+    {
+     "type": "text",
+     "name": "t48",
+     "label": "15 Jan, 2023",
+     "default": "15 Jan, 2023"
+    },
+    {
+     "type": "text",
+     "name": "t49",
+     "label": "We would love to share a similar experience",
+     "default": "We would love to share a similar experience"
+    },
+    {
+     "type": "image",
+     "name": "i50",
+     "label": "Image: blog-recent-2.png",
+     "default": "assets/images/blog/blog-recent-2.png"
+    },
+    {
+     "type": "text",
+     "name": "t51",
+     "label": "15 Jan, 2023",
+     "default": "15 Jan, 2023"
+    },
+    {
+     "type": "text",
+     "name": "t52",
+     "label": "We would love to share a similar experience",
+     "default": "We would love to share a similar experience"
+    },
+    {
+     "type": "image",
+     "name": "i53",
+     "label": "Image: blog-recent-3.png",
+     "default": "assets/images/blog/blog-recent-3.png"
+    },
+    {
+     "type": "text",
+     "name": "t54",
+     "label": "15 Jan, 2023",
+     "default": "15 Jan, 2023"
+    },
+    {
+     "type": "text",
+     "name": "t55",
+     "label": "We would love to share a similar experience",
+     "default": "We would love to share a similar experience"
+    },
+    {
+     "type": "text",
+     "name": "t56",
+     "label": "Gallery Post",
+     "default": "Gallery Post"
+    },
+    {
+     "type": "url",
+     "name": "l57",
+     "label": "Link: /blog-details",
+     "default": "/blog-details"
+    },
+    {
+     "type": "image",
+     "name": "i58",
+     "label": "Image: gallery-post-1.png",
+     "default": "assets/images/blog/gallery-post-1.png"
+    },
+    {
+     "type": "url",
+     "name": "l59",
+     "label": "Link: /blog-details",
+     "default": "/blog-details"
+    },
+    {
+     "type": "image",
+     "name": "i60",
+     "label": "Image: gallery-post-2.png",
+     "default": "assets/images/blog/gallery-post-2.png"
+    },
+    {
+     "type": "url",
+     "name": "l61",
+     "label": "Link: /blog-details",
+     "default": "/blog-details"
+    },
+    {
+     "type": "image",
+     "name": "i62",
+     "label": "Image: gallery-post-3.png",
+     "default": "assets/images/blog/gallery-post-3.png"
+    },
+    {
+     "type": "url",
+     "name": "l63",
+     "label": "Link: /blog-details",
+     "default": "/blog-details"
+    },
+    {
+     "type": "image",
+     "name": "i64",
+     "label": "Image: gallery-post-4.png",
+     "default": "assets/images/blog/gallery-post-4.png"
+    },
+    {
+     "type": "url",
+     "name": "l65",
+     "label": "Link: /blog-details",
+     "default": "/blog-details"
+    },
+    {
+     "type": "image",
+     "name": "i66",
+     "label": "Image: gallery-post-5.png",
+     "default": "assets/images/blog/gallery-post-5.png"
+    },
+    {
+     "type": "url",
+     "name": "l67",
+     "label": "Link: /blog-details",
+     "default": "/blog-details"
+    },
+    {
+     "type": "image",
+     "name": "i68",
+     "label": "Image: gallery-post-6.png",
+     "default": "assets/images/blog/gallery-post-6.png"
+    },
+    {
+     "type": "text",
+     "name": "t69",
+     "label": "popular tags",
+     "default": "popular tags"
+    },
+    {
+     "type": "text",
+     "name": "t70",
+     "label": "service",
+     "default": "service"
+    },
+    {
+     "type": "text",
+     "name": "t71",
+     "label": "Business",
+     "default": "Business"
+    },
+    {
+     "type": "text",
+     "name": "t72",
+     "label": "Growth",
+     "default": "Growth"
+    },
+    {
+     "type": "text",
+     "name": "t73",
+     "label": "Kitchen",
+     "default": "Kitchen"
+    },
+    {
+     "type": "text",
+     "name": "t74",
+     "label": "Interior Design",
+     "default": "Interior Design"
+    },
+    {
+     "type": "text",
+     "name": "t75",
+     "label": "Solution",
+     "default": "Solution"
+    },
+    {
+     "type": "text",
+     "name": "t76",
+     "label": "Urban",
+     "default": "Urban"
+    },
+    {
+     "type": "text",
+     "name": "t77",
+     "label": "Buildings",
+     "default": "Buildings"
+    },
+    {
+     "type": "text",
+     "name": "t78",
+     "label": "Architecture",
+     "default": "Architecture"
+    }
+   ]
+  }
+ }
+}

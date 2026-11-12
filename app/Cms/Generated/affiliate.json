@@ -1,0 +1,891 @@
+{
+ "label": "Affiliate",
+ "group": "Pages",
+ "sections": {
+  "seo": {
+   "label": "SEO",
+   "fields": [
+    {
+     "type": "text",
+     "name": "title",
+     "label": "Page title",
+     "default": "Affiliate"
+    },
+    {
+     "type": "textarea",
+     "name": "description",
+     "label": "Meta description",
+     "default": ""
+    }
+   ]
+  },
+  "header_area": {
+   "label": "Header Area",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Affiliate Program",
+     "default": "Affiliate Program"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Hostixe Web Hosting Affiliate Program",
+     "default": "Hostixe Web Hosting Affiliate Program"
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "Where all your efforts are rewarded, thanks to…",
+     "default": "Where all your efforts are rewarded, thanks to the three flexible commission payout models"
+    },
+    {
+     "type": "url",
+     "name": "l4",
+     "label": "Link: /pricing-comparision",
+     "default": "/pricing-comparision"
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": "View Plan",
+     "default": "View Plan"
+    },
+    {
+     "type": "url",
+     "name": "l6",
+     "label": "Link: /pricing",
+     "default": "/pricing"
+    },
+    {
+     "type": "text",
+     "name": "t7",
+     "label": "Starting @ $10.00/mo",
+     "default": "Starting @ $10.00/mo"
+    },
+    {
+     "type": "image",
+     "name": "i8",
+     "label": "Image: banner__about__image.jpg",
+     "default": "assets/images/banner/banner__about__image.jpg"
+    }
+   ]
+  },
+  "affiliate_feature": {
+   "label": "Affiliate Feature",
+   "fields": [
+    {
+     "type": "image",
+     "name": "i1",
+     "label": "Image: icon-1.svg",
+     "default": "assets/images/affiliate/icon-1.svg"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Earn at Your Pace",
+     "default": "Earn at Your Pace"
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "SUPER affiliate? Our customized affiliate commi…",
+     "default": "SUPER affiliate? Our customized affiliate commission"
+    },
+    {
+     "type": "image",
+     "name": "i4",
+     "label": "Image: pricing-bg-shape.svg",
+     "default": "assets/images/pricing/pricing-bg-shape.svg"
+    },
+    {
+     "type": "image",
+     "name": "i5",
+     "label": "Image: pricing-shape-01.svg",
+     "default": "assets/images/pricing/pricing-shape-01.svg"
+    },
+    {
+     "type": "image",
+     "name": "i6",
+     "label": "Image: pricing-shape-02.svg",
+     "default": "assets/images/pricing/pricing-shape-02.svg"
+    },
+    {
+     "type": "image",
+     "name": "i7",
+     "label": "Image: icon-2.svg",
+     "default": "assets/images/affiliate/icon-2.svg"
+    },
+    {
+     "type": "text",
+     "name": "t8",
+     "label": "WordPress Hosting",
+     "default": "WordPress Hosting"
+    },
+    {
+     "type": "text",
+     "name": "t9",
+     "label": "Leverage Cloud ways to your passive income with…",
+     "default": "Leverage Cloud ways to your passive income with lifetime"
+    },
+    {
+     "type": "image",
+     "name": "i10",
+     "label": "Image: pricing-bg-shape.svg",
+     "default": "assets/images/pricing/pricing-bg-shape.svg"
+    },
+    {
+     "type": "image",
+     "name": "i11",
+     "label": "Image: pricing-shape-01.svg",
+     "default": "assets/images/pricing/pricing-shape-01.svg"
+    },
+    {
+     "type": "image",
+     "name": "i12",
+     "label": "Image: pricing-shape-02.svg",
+     "default": "assets/images/pricing/pricing-shape-02.svg"
+    },
+    {
+     "type": "image",
+     "name": "i13",
+     "label": "Image: icon-3.svg",
+     "default": "assets/images/affiliate/icon-3.svg"
+    },
+    {
+     "type": "text",
+     "name": "t14",
+     "label": "Low Customer Churn",
+     "default": "Low Customer Churn"
+    },
+    {
+     "type": "text",
+     "name": "t15",
+     "label": "Leverage Cloud ways to your passive income with…",
+     "default": "Leverage Cloud ways to your passive income with lifetime"
+    },
+    {
+     "type": "image",
+     "name": "i16",
+     "label": "Image: pricing-bg-shape.svg",
+     "default": "assets/images/pricing/pricing-bg-shape.svg"
+    },
+    {
+     "type": "image",
+     "name": "i17",
+     "label": "Image: pricing-shape-01.svg",
+     "default": "assets/images/pricing/pricing-shape-01.svg"
+    },
+    {
+     "type": "image",
+     "name": "i18",
+     "label": "Image: pricing-shape-02.svg",
+     "default": "assets/images/pricing/pricing-shape-02.svg"
+    },
+    {
+     "type": "image",
+     "name": "i19",
+     "label": "Image: icon-4.svg",
+     "default": "assets/images/affiliate/icon-4.svg"
+    },
+    {
+     "type": "text",
+     "name": "t20",
+     "label": "Affiliate Support",
+     "default": "Affiliate Support"
+    },
+    {
+     "type": "text",
+     "name": "t21",
+     "label": "Dedicated account managers and resources",
+     "default": "Dedicated account managers and resources"
+    },
+    {
+     "type": "image",
+     "name": "i22",
+     "label": "Image: pricing-bg-shape.svg",
+     "default": "assets/images/pricing/pricing-bg-shape.svg"
+    },
+    {
+     "type": "image",
+     "name": "i23",
+     "label": "Image: pricing-shape-01.svg",
+     "default": "assets/images/pricing/pricing-shape-01.svg"
+    },
+    {
+     "type": "image",
+     "name": "i24",
+     "label": "Image: pricing-shape-02.svg",
+     "default": "assets/images/pricing/pricing-shape-02.svg"
+    },
+    {
+     "type": "text",
+     "name": "t25",
+     "label": "High Commissions with Weekly Payouts Thresholds",
+     "default": "High Commissions with Weekly Payouts Thresholds"
+    },
+    {
+     "type": "textarea",
+     "name": "t26",
+     "label": "Join our hosting affiliate program and enjoy hi…",
+     "default": "Join our hosting affiliate program and enjoy high affiliate earnings, fast payouts, and top conversion rates."
+    },
+    {
+     "type": "url",
+     "name": "l27",
+     "label": "Link: /pricing",
+     "default": "/pricing"
+    },
+    {
+     "type": "text",
+     "name": "t28",
+     "label": "View Plan",
+     "default": "View Plan"
+    },
+    {
+     "type": "text",
+     "name": "t29",
+     "label": "Sales",
+     "default": "Sales"
+    },
+    {
+     "type": "text",
+     "name": "t30",
+     "label": "Monthly Payment",
+     "default": "Monthly Payment"
+    },
+    {
+     "type": "text",
+     "name": "t31",
+     "label": "Slab",
+     "default": "Slab"
+    },
+    {
+     "type": "text",
+     "name": "t32",
+     "label": "Hybrid",
+     "default": "Hybrid"
+    },
+    {
+     "type": "text",
+     "name": "t33",
+     "label": "1-5 Sales /mo $50 /sale",
+     "default": "1-5 Sales /mo $50 /sale"
+    },
+    {
+     "type": "text",
+     "name": "t34",
+     "label": "1-5 Sales /mo $50 /sale",
+     "default": "1-5 Sales /mo $50 /sale"
+    },
+    {
+     "type": "text",
+     "name": "t35",
+     "label": "6-10 Sales /mo $75 /sale",
+     "default": "6-10 Sales /mo $75 /sale"
+    },
+    {
+     "type": "text",
+     "name": "t36",
+     "label": "6-10 Sales /mo $75 /sale",
+     "default": "6-10 Sales /mo $75 /sale"
+    },
+    {
+     "type": "text",
+     "name": "t37",
+     "label": "6-10 Sales /mo $75 /sale",
+     "default": "6-10 Sales /mo $75 /sale"
+    },
+    {
+     "type": "text",
+     "name": "t38",
+     "label": "1-5 Sales /mo $50 /sale",
+     "default": "1-5 Sales /mo $50 /sale"
+    },
+    {
+     "type": "text",
+     "name": "t39",
+     "label": "1-5 Sales /mo $50 /sale",
+     "default": "1-5 Sales /mo $50 /sale"
+    },
+    {
+     "type": "text",
+     "name": "t40",
+     "label": "1-5 Sales /mo $50 /sale",
+     "default": "1-5 Sales /mo $50 /sale"
+    },
+    {
+     "type": "text",
+     "name": "t41",
+     "label": "6-10 Sales /mo $75 /sale",
+     "default": "6-10 Sales /mo $75 /sale"
+    },
+    {
+     "type": "text",
+     "name": "t42",
+     "label": "6-10 Sales /mo $75 /sale",
+     "default": "6-10 Sales /mo $75 /sale"
+    },
+    {
+     "type": "text",
+     "name": "t43",
+     "label": "6-10 Sales /mo $75 /sale",
+     "default": "6-10 Sales /mo $75 /sale"
+    },
+    {
+     "type": "text",
+     "name": "t44",
+     "label": "1-5 Sales /mo $50 /sale",
+     "default": "1-5 Sales /mo $50 /sale"
+    },
+    {
+     "type": "text",
+     "name": "t45",
+     "label": "1-5 Sales /mo $50 /sale",
+     "default": "1-5 Sales /mo $50 /sale"
+    },
+    {
+     "type": "text",
+     "name": "t46",
+     "label": "1-5 Sales /mo $50 /sale",
+     "default": "1-5 Sales /mo $50 /sale"
+    },
+    {
+     "type": "text",
+     "name": "t47",
+     "label": "6-10 Sales /mo $75 /sale",
+     "default": "6-10 Sales /mo $75 /sale"
+    },
+    {
+     "type": "text",
+     "name": "t48",
+     "label": "6-10 Sales /mo $75 /sale",
+     "default": "6-10 Sales /mo $75 /sale"
+    },
+    {
+     "type": "text",
+     "name": "t49",
+     "label": "6-10 Sales /mo $75 /sale",
+     "default": "6-10 Sales /mo $75 /sale"
+    },
+    {
+     "type": "text",
+     "name": "t50",
+     "label": "1-5 Sales /mo $50 /sale",
+     "default": "1-5 Sales /mo $50 /sale"
+    },
+    {
+     "type": "text",
+     "name": "t51",
+     "label": "1-5 Sales /mo $50 /sale",
+     "default": "1-5 Sales /mo $50 /sale"
+    },
+    {
+     "type": "text",
+     "name": "t52",
+     "label": "1-5 Sales /mo $50 /sale",
+     "default": "1-5 Sales /mo $50 /sale"
+    },
+    {
+     "type": "text",
+     "name": "t53",
+     "label": "6-10 Sales /mo $75 /sale",
+     "default": "6-10 Sales /mo $75 /sale"
+    },
+    {
+     "type": "text",
+     "name": "t54",
+     "label": "6-10 Sales /mo $75 /sale",
+     "default": "6-10 Sales /mo $75 /sale"
+    },
+    {
+     "type": "text",
+     "name": "t55",
+     "label": "6-10 Sales /mo $75 /sale",
+     "default": "6-10 Sales /mo $75 /sale"
+    },
+    {
+     "type": "text",
+     "name": "t56",
+     "label": "1-5 Sales /mo $50 /sale",
+     "default": "1-5 Sales /mo $50 /sale"
+    }
+   ]
+  },
+  "how_to_earn": {
+   "label": "How To Earn",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Choose How You Wish To Earn",
+     "default": "Choose How You Wish To Earn"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "The only web hosting affiliate program that let…",
+     "default": "The only web hosting affiliate program that lets you decide"
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "Slab",
+     "default": "Slab"
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "Hybrid",
+     "default": "Hybrid"
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": "Money-Back Guaranteed",
+     "default": "Money-Back Guaranteed"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "We guarantee it you don't have to worry about i…",
+     "default": "We guarantee it you don't have to worry about it."
+    },
+    {
+     "type": "text",
+     "name": "t7",
+     "label": "Fast & Reliable",
+     "default": "Fast & Reliable"
+    },
+    {
+     "type": "text",
+     "name": "t8",
+     "label": "If your website is slow or down then you losing…",
+     "default": "If your website is slow or down then you losing customers."
+    },
+    {
+     "type": "text",
+     "name": "t9",
+     "label": "Earning Consistency",
+     "default": "Earning Consistency"
+    },
+    {
+     "type": "text",
+     "name": "t10",
+     "label": "Our custom control panel to use and removes the…",
+     "default": "Our custom control panel to use and removes the headache"
+    },
+    {
+     "type": "text",
+     "name": "t11",
+     "label": "Works best for",
+     "default": "Works best for"
+    },
+    {
+     "type": "text",
+     "name": "t12",
+     "label": "Our custom control panel to use and removes the…",
+     "default": "Our custom control panel to use and removes the headache"
+    },
+    {
+     "type": "text",
+     "name": "t13",
+     "label": "Money-Back Guaranteed",
+     "default": "Money-Back Guaranteed"
+    },
+    {
+     "type": "text",
+     "name": "t14",
+     "label": "We guarantee it you don't have to worry about i…",
+     "default": "We guarantee it you don't have to worry about it."
+    },
+    {
+     "type": "text",
+     "name": "t15",
+     "label": "Fast & Reliable",
+     "default": "Fast & Reliable"
+    },
+    {
+     "type": "text",
+     "name": "t16",
+     "label": "If your website is slow or down then you losing…",
+     "default": "If your website is slow or down then you losing customers."
+    },
+    {
+     "type": "text",
+     "name": "t17",
+     "label": "Earning Consistency",
+     "default": "Earning Consistency"
+    },
+    {
+     "type": "text",
+     "name": "t18",
+     "label": "Our custom control panel to use and removes the…",
+     "default": "Our custom control panel to use and removes the headache"
+    },
+    {
+     "type": "text",
+     "name": "t19",
+     "label": "Works best for work",
+     "default": "Works best for work"
+    },
+    {
+     "type": "text",
+     "name": "t20",
+     "label": "Our custom control panel to use and removes the…",
+     "default": "Our custom control panel to use and removes the headache"
+    }
+   ]
+  },
+  "become_an_affiliate": {
+   "label": "Become An Affiliate",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Become an Affiliate in Three Simple Steps",
+     "default": "Become an Affiliate in Three Simple Steps"
+    },
+    {
+     "type": "textarea",
+     "name": "t2",
+     "label": "You don’t need to fill long forms or wait for a…",
+     "default": "You don’t need to fill long forms or wait for any approval call. Join the Hostixe affiliate program flawlessly."
+    },
+    {
+     "type": "url",
+     "name": "l3",
+     "label": "Link: /pricing",
+     "default": "/pricing"
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "View Plan",
+     "default": "View Plan"
+    },
+    {
+     "type": "image",
+     "name": "i5",
+     "label": "Image: intersect.svg",
+     "default": "assets/images/feature/intersect.svg"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "Join",
+     "default": "Join"
+    },
+    {
+     "type": "text",
+     "name": "t7",
+     "label": "Sign up for a Hostixe account and fill in the re…",
+     "default": "Sign up for a Hostixe account and fill in the required details."
+    },
+    {
+     "type": "image",
+     "name": "i8",
+     "label": "Image: mike.svg",
+     "default": "assets/images/feature/mike.svg"
+    },
+    {
+     "type": "text",
+     "name": "t9",
+     "label": "promote",
+     "default": "promote"
+    },
+    {
+     "type": "text",
+     "name": "t10",
+     "label": "Sign up for a Hostixe account and fill in the re…",
+     "default": "Sign up for a Hostixe account and fill in the required details."
+    },
+    {
+     "type": "image",
+     "name": "i11",
+     "label": "Image: earn-api.svg",
+     "default": "assets/images/feature/earn-api.svg"
+    },
+    {
+     "type": "text",
+     "name": "t12",
+     "label": "Earn",
+     "default": "Earn"
+    },
+    {
+     "type": "text",
+     "name": "t13",
+     "label": "Sign up for a Hostixe account and fill in the re…",
+     "default": "Sign up for a Hostixe account and fill in the required details."
+    },
+    {
+     "type": "image",
+     "name": "i14",
+     "label": "Image: affilate-image.png",
+     "default": "assets/images/feature/affilate-image.png"
+    }
+   ]
+  },
+  "affiliate_feature_2": {
+   "label": "Affiliate Feature",
+   "fields": [
+    {
+     "type": "image",
+     "name": "i1",
+     "label": "Image: affiliate-feature.png",
+     "default": "assets/images/feature/affiliate-feature.png"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Paying Affiliate Program Guarantees Success",
+     "default": "Paying Affiliate Program Guarantees Success"
+    },
+    {
+     "type": "textarea",
+     "name": "t3",
+     "label": "Expert guidance and convenience-focused resourc…",
+     "default": "Expert guidance and convenience-focused resources at every stage of your affiliate journey."
+    },
+    {
+     "type": "image",
+     "name": "i4",
+     "label": "Image: feature-1.svg",
+     "default": "assets/images/affiliate/feature-1.svg"
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": "Dedicated Affiliate Managers",
+     "default": "Dedicated Affiliate Managers"
+    },
+    {
+     "type": "image",
+     "name": "i6",
+     "label": "Image: feature-2.svg",
+     "default": "assets/images/affiliate/feature-2.svg"
+    },
+    {
+     "type": "text",
+     "name": "t7",
+     "label": "Affiliate Tracking System",
+     "default": "Affiliate Tracking System"
+    },
+    {
+     "type": "image",
+     "name": "i8",
+     "label": "Image: feature-3.svg",
+     "default": "assets/images/affiliate/feature-3.svg"
+    },
+    {
+     "type": "text",
+     "name": "t9",
+     "label": "Efficient Tracking System",
+     "default": "Efficient Tracking System"
+    }
+   ]
+  },
+  "promote_hostie": {
+   "label": "Promote Hostixe",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Why Promote Hostixe",
+     "default": "Why Promote Hostixe"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "We are uniquely positioned to offer the best we…",
+     "default": "We are uniquely positioned to offer the best web hosting affiliate program"
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "Freedom of Choice",
+     "default": "Freedom of Choice"
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "Ample cloud hosting flexibility with 5 industry…",
+     "default": "Ample cloud hosting flexibility with 5 industry-leading"
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": "Good Performance",
+     "default": "Good Performance"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "Add social networking right into WordPress site.",
+     "default": "Add social networking right into WordPress site."
+    },
+    {
+     "type": "text",
+     "name": "t7",
+     "label": "24/7 Expert Support",
+     "default": "24/7 Expert Support"
+    },
+    {
+     "type": "text",
+     "name": "t8",
+     "label": "Easily eCommerce functionality to site with woo…",
+     "default": "Easily eCommerce functionality to site with woocommerce"
+    },
+    {
+     "type": "text",
+     "name": "t9",
+     "label": "Simplicity",
+     "default": "Simplicity"
+    },
+    {
+     "type": "text",
+     "name": "t10",
+     "label": "Makes it easy for your visitors to email you fr…",
+     "default": "Makes it easy for your visitors to email you from your site!"
+    }
+   ]
+  },
+  "hostie_client_feedback_area": {
+   "label": "Hostixe Client Feedback Area",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Our Client Feedback",
+     "default": "Our Client Feedback"
+    },
+    {
+     "type": "textarea",
+     "name": "t2",
+     "label": "We’re honored and humbled by the great feedback…",
+     "default": "We’re honored and humbled by the great feedback we receive from our customers on a daily basis."
+    },
+    {
+     "type": "textarea",
+     "name": "t3",
+     "label": "I am using Digital Ocean Plan in Cloud ways and…",
+     "default": "I am using Digital Ocean Plan in Cloud ways and I can confirm it is very good. Also, additional the backup with my hosting is awesome too."
+    },
+    {
+     "type": "image",
+     "name": "i4",
+     "label": "Image: author__one.png",
+     "default": "assets/images/author/author__one.png"
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": "Zayed Khan",
+     "default": "Zayed Khan"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "Managing Director",
+     "default": "Managing Director"
+    },
+    {
+     "type": "textarea",
+     "name": "t7",
+     "label": "I am using Digital Ocean Plan in Cloud ways and…",
+     "default": "I am using Digital Ocean Plan in Cloud ways and I can confirm it is very good. Also, additional the backup with my hosting is awesome too."
+    },
+    {
+     "type": "image",
+     "name": "i8",
+     "label": "Image: author.png",
+     "default": "assets/images/testimonials/author.png"
+    },
+    {
+     "type": "text",
+     "name": "t9",
+     "label": "Rubel Hossen",
+     "default": "Rubel Hossen"
+    },
+    {
+     "type": "text",
+     "name": "t10",
+     "label": "Web Developer",
+     "default": "Web Developer"
+    },
+    {
+     "type": "textarea",
+     "name": "t11",
+     "label": "I am using Digital Ocean Plan in Cloud ways and…",
+     "default": "I am using Digital Ocean Plan in Cloud ways and I can confirm it is very good. Also, additional the backup with my hosting is awesome too."
+    },
+    {
+     "type": "image",
+     "name": "i12",
+     "label": "Image: author-2.png",
+     "default": "assets/images/testimonials/author-2.png"
+    },
+    {
+     "type": "text",
+     "name": "t13",
+     "label": "Zayed Khan",
+     "default": "Zayed Khan"
+    },
+    {
+     "type": "text",
+     "name": "t14",
+     "label": "Managing Director",
+     "default": "Managing Director"
+    },
+    {
+     "type": "textarea",
+     "name": "t15",
+     "label": "I am using Digital Ocean Plan in Cloud ways and…",
+     "default": "I am using Digital Ocean Plan in Cloud ways and I can confirm it is very good. Also, additional the backup with my hosting is awesome too."
+    },
+    {
+     "type": "image",
+     "name": "i16",
+     "label": "Image: author-3.png",
+     "default": "assets/images/testimonials/author-3.png"
+    },
+    {
+     "type": "text",
+     "name": "t17",
+     "label": "Samira Khan",
+     "default": "Samira Khan"
+    },
+    {
+     "type": "text",
+     "name": "t18",
+     "label": "Digital Marketer",
+     "default": "Digital Marketer"
+    }
+   ]
+  },
+  "hostie_cta": {
+   "label": "Hostixe Cta",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Need help choosing a plan?",
+     "default": "Need help choosing a plan?"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Need help? We're always here for you.",
+     "default": "Need help? We're always here for you."
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "Go to Live chat Page",
+     "default": "Go to Live chat Page"
+    }
+   ]
+  }
+ }
+}

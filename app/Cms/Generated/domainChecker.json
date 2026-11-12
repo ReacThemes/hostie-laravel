@@ -1,0 +1,1518 @@
+{
+ "label": "Domain Checker",
+ "group": "Domain Pages",
+ "sections": {
+  "seo": {
+   "label": "SEO",
+   "fields": [
+    {
+     "type": "text",
+     "name": "title",
+     "label": "Page title",
+     "default": "Domain Checker"
+    },
+    {
+     "type": "textarea",
+     "name": "description",
+     "label": "Meta description",
+     "default": ""
+    }
+   ]
+  },
+  "hero_banner_one": {
+   "label": "Hero Banner One",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Find Best Unique Domains Checker!",
+     "default": "Find Best Unique Domains Checker!"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Web Hosting, Domain Name and Hosting Center Sol…",
+     "default": "Web Hosting, Domain Name and Hosting Center Solutions"
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "Placeholder: find your domain name",
+     "default": "find your domain name"
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": ".com",
+     "default": ".com"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": ".net",
+     "default": ".net"
+    },
+    {
+     "type": "text",
+     "name": "t7",
+     "label": ".love",
+     "default": ".love"
+    },
+    {
+     "type": "text",
+     "name": "t8",
+     "label": "Search",
+     "default": "Search"
+    },
+    {
+     "type": "text",
+     "name": "t9",
+     "label": "Popular Domain:",
+     "default": "Popular Domain:"
+    },
+    {
+     "type": "text",
+     "name": "t10",
+     "label": ".com",
+     "default": ".com"
+    },
+    {
+     "type": "text",
+     "name": "t11",
+     "label": "6.19",
+     "default": "6.19"
+    },
+    {
+     "type": "text",
+     "name": "t12",
+     "label": ".net",
+     "default": ".net"
+    },
+    {
+     "type": "text",
+     "name": "t13",
+     "label": "8.19",
+     "default": "8.19"
+    },
+    {
+     "type": "text",
+     "name": "t14",
+     "label": ".org",
+     "default": ".org"
+    },
+    {
+     "type": "text",
+     "name": "t15",
+     "label": "9.19",
+     "default": "9.19"
+    },
+    {
+     "type": "text",
+     "name": "t16",
+     "label": ".info",
+     "default": ".info"
+    },
+    {
+     "type": "text",
+     "name": "t17",
+     "label": "5.19",
+     "default": "5.19"
+    },
+    {
+     "type": "text",
+     "name": "t18",
+     "label": ".xyz",
+     "default": ".xyz"
+    },
+    {
+     "type": "text",
+     "name": "t19",
+     "label": "2.19",
+     "default": "2.19"
+    },
+    {
+     "type": "image",
+     "name": "i20",
+     "label": "Image: banner-bg-element.svg",
+     "default": "assets/images/banner/banner-bg-element.svg"
+    }
+   ]
+  },
+  "domain_pricing": {
+   "label": "Domain Pricing",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Hostixe Straight forward Domain Pricing",
+     "default": "Hostixe Straight forward Domain Pricing"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Straightforward Domain Pricing",
+     "default": "Straightforward Domain Pricing"
+    },
+    {
+     "type": "image",
+     "name": "i3",
+     "label": "Image: domain-01.svg",
+     "default": "assets/images/pricing/domain-01.svg"
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "Think about why buy domain name in the first pl…",
+     "default": "Think about why buy domain name in the first place"
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": "9.99",
+     "default": "9.99"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "6.99",
+     "default": "6.99"
+    },
+    {
+     "type": "text",
+     "name": "t7",
+     "label": "Register",
+     "default": "Register"
+    },
+    {
+     "type": "text",
+     "name": "t8",
+     "label": "Transfer",
+     "default": "Transfer"
+    },
+    {
+     "type": "image",
+     "name": "i9",
+     "label": "Image: domain-02.svg",
+     "default": "assets/images/pricing/domain-02.svg"
+    },
+    {
+     "type": "text",
+     "name": "t10",
+     "label": "Think about why buy domain name in the first pl…",
+     "default": "Think about why buy domain name in the first place"
+    },
+    {
+     "type": "text",
+     "name": "t11",
+     "label": "9.99",
+     "default": "9.99"
+    },
+    {
+     "type": "text",
+     "name": "t12",
+     "label": "6.99",
+     "default": "6.99"
+    },
+    {
+     "type": "text",
+     "name": "t13",
+     "label": "Register",
+     "default": "Register"
+    },
+    {
+     "type": "text",
+     "name": "t14",
+     "label": "Transfer",
+     "default": "Transfer"
+    },
+    {
+     "type": "image",
+     "name": "i15",
+     "label": "Image: domain-03.svg",
+     "default": "assets/images/pricing/domain-03.svg"
+    },
+    {
+     "type": "text",
+     "name": "t16",
+     "label": "Think about why buy domain name in the first pl…",
+     "default": "Think about why buy domain name in the first place"
+    },
+    {
+     "type": "text",
+     "name": "t17",
+     "label": "9.99",
+     "default": "9.99"
+    },
+    {
+     "type": "text",
+     "name": "t18",
+     "label": "6.99",
+     "default": "6.99"
+    },
+    {
+     "type": "text",
+     "name": "t19",
+     "label": "Register",
+     "default": "Register"
+    },
+    {
+     "type": "text",
+     "name": "t20",
+     "label": "Transfer",
+     "default": "Transfer"
+    },
+    {
+     "type": "image",
+     "name": "i21",
+     "label": "Image: domain-04.svg",
+     "default": "assets/images/pricing/domain-04.svg"
+    },
+    {
+     "type": "text",
+     "name": "t22",
+     "label": "Think about why buy domain name in the first pl…",
+     "default": "Think about why buy domain name in the first place"
+    },
+    {
+     "type": "text",
+     "name": "t23",
+     "label": "9.99",
+     "default": "9.99"
+    },
+    {
+     "type": "text",
+     "name": "t24",
+     "label": "6.99",
+     "default": "6.99"
+    },
+    {
+     "type": "text",
+     "name": "t25",
+     "label": "Register",
+     "default": "Register"
+    },
+    {
+     "type": "text",
+     "name": "t26",
+     "label": "Transfer",
+     "default": "Transfer"
+    },
+    {
+     "type": "image",
+     "name": "i27",
+     "label": "Image: domain-05.svg",
+     "default": "assets/images/pricing/domain-05.svg"
+    },
+    {
+     "type": "text",
+     "name": "t28",
+     "label": "Think about why buy domain name in the first pl…",
+     "default": "Think about why buy domain name in the first place"
+    },
+    {
+     "type": "text",
+     "name": "t29",
+     "label": "9.99",
+     "default": "9.99"
+    },
+    {
+     "type": "text",
+     "name": "t30",
+     "label": "6.99",
+     "default": "6.99"
+    },
+    {
+     "type": "text",
+     "name": "t31",
+     "label": "Register",
+     "default": "Register"
+    },
+    {
+     "type": "text",
+     "name": "t32",
+     "label": "Transfer",
+     "default": "Transfer"
+    },
+    {
+     "type": "image",
+     "name": "i33",
+     "label": "Image: domain-06.svg",
+     "default": "assets/images/pricing/domain-06.svg"
+    },
+    {
+     "type": "text",
+     "name": "t34",
+     "label": "Think about why buy domain name in the first pl…",
+     "default": "Think about why buy domain name in the first place"
+    },
+    {
+     "type": "text",
+     "name": "t35",
+     "label": "9.99",
+     "default": "9.99"
+    },
+    {
+     "type": "text",
+     "name": "t36",
+     "label": "6.99",
+     "default": "6.99"
+    },
+    {
+     "type": "text",
+     "name": "t37",
+     "label": "Register",
+     "default": "Register"
+    },
+    {
+     "type": "text",
+     "name": "t38",
+     "label": "Transfer",
+     "default": "Transfer"
+    },
+    {
+     "type": "image",
+     "name": "i39",
+     "label": "Image: domain-07.svg",
+     "default": "assets/images/pricing/domain-07.svg"
+    },
+    {
+     "type": "text",
+     "name": "t40",
+     "label": "Think about why buy domain name in the first pl…",
+     "default": "Think about why buy domain name in the first place"
+    },
+    {
+     "type": "text",
+     "name": "t41",
+     "label": "9.99",
+     "default": "9.99"
+    },
+    {
+     "type": "text",
+     "name": "t42",
+     "label": "6.99",
+     "default": "6.99"
+    },
+    {
+     "type": "text",
+     "name": "t43",
+     "label": "Register",
+     "default": "Register"
+    },
+    {
+     "type": "text",
+     "name": "t44",
+     "label": "Transfer",
+     "default": "Transfer"
+    },
+    {
+     "type": "image",
+     "name": "i45",
+     "label": "Image: domain-08.svg",
+     "default": "assets/images/pricing/domain-08.svg"
+    },
+    {
+     "type": "text",
+     "name": "t46",
+     "label": "Think about why buy domain name in the first pl…",
+     "default": "Think about why buy domain name in the first place"
+    },
+    {
+     "type": "text",
+     "name": "t47",
+     "label": "9.99",
+     "default": "9.99"
+    },
+    {
+     "type": "text",
+     "name": "t48",
+     "label": "6.99",
+     "default": "6.99"
+    },
+    {
+     "type": "text",
+     "name": "t49",
+     "label": "Register",
+     "default": "Register"
+    },
+    {
+     "type": "text",
+     "name": "t50",
+     "label": "Transfer",
+     "default": "Transfer"
+    }
+   ]
+  },
+  "domain_pricing_2": {
+   "label": "Domain Pricing",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Top Domains Price List",
+     "default": "Top Domains Price List"
+    },
+    {
+     "type": "textarea",
+     "name": "t2",
+     "label": "Keep in mind that TLD prices can change over ti…",
+     "default": "Keep in mind that TLD prices can change over time, and different registrars may offer different deals and packages"
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "All",
+     "default": "All"
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "Sale",
+     "default": "Sale"
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": "Newest",
+     "default": "Newest"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "Popular",
+     "default": "Popular"
+    },
+    {
+     "type": "text",
+     "name": "t7",
+     "label": "Geographic",
+     "default": "Geographic"
+    }
+   ]
+  },
+  "pricing_plan": {
+   "label": "Pricing Plan",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "TLD",
+     "default": "TLD"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Register",
+     "default": "Register"
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "Renew",
+     "default": "Renew"
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "Transfer",
+     "default": "Transfer"
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": ".com",
+     "default": ".com"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "7.99",
+     "default": "7.99"
+    },
+    {
+     "type": "text",
+     "name": "t7",
+     "label": "17.99",
+     "default": "17.99"
+    },
+    {
+     "type": "text",
+     "name": "t8",
+     "label": "7.99",
+     "default": "7.99"
+    },
+    {
+     "type": "text",
+     "name": "t9",
+     "label": ".net",
+     "default": ".net"
+    },
+    {
+     "type": "text",
+     "name": "t10",
+     "label": "6.99",
+     "default": "6.99"
+    },
+    {
+     "type": "text",
+     "name": "t11",
+     "label": "16.99",
+     "default": "16.99"
+    },
+    {
+     "type": "text",
+     "name": "t12",
+     "label": "6.99",
+     "default": "6.99"
+    },
+    {
+     "type": "text",
+     "name": "t13",
+     "label": ".online",
+     "default": ".online"
+    },
+    {
+     "type": "text",
+     "name": "t14",
+     "label": "5.99",
+     "default": "5.99"
+    },
+    {
+     "type": "text",
+     "name": "t15",
+     "label": "15.99",
+     "default": "15.99"
+    },
+    {
+     "type": "text",
+     "name": "t16",
+     "label": "5.99",
+     "default": "5.99"
+    },
+    {
+     "type": "text",
+     "name": "t17",
+     "label": ".shop",
+     "default": ".shop"
+    },
+    {
+     "type": "text",
+     "name": "t18",
+     "label": "4.99",
+     "default": "4.99"
+    },
+    {
+     "type": "text",
+     "name": "t19",
+     "label": "14.99",
+     "default": "14.99"
+    },
+    {
+     "type": "text",
+     "name": "t20",
+     "label": "4.99",
+     "default": "4.99"
+    },
+    {
+     "type": "text",
+     "name": "t21",
+     "label": ".xyz",
+     "default": ".xyz"
+    },
+    {
+     "type": "text",
+     "name": "t22",
+     "label": "1.99",
+     "default": "1.99"
+    },
+    {
+     "type": "text",
+     "name": "t23",
+     "label": "2.99",
+     "default": "2.99"
+    },
+    {
+     "type": "text",
+     "name": "t24",
+     "label": "2.99",
+     "default": "2.99"
+    },
+    {
+     "type": "text",
+     "name": "t25",
+     "label": ".club",
+     "default": ".club"
+    },
+    {
+     "type": "text",
+     "name": "t26",
+     "label": "3.99",
+     "default": "3.99"
+    },
+    {
+     "type": "text",
+     "name": "t27",
+     "label": "13.99",
+     "default": "13.99"
+    },
+    {
+     "type": "text",
+     "name": "t28",
+     "label": "3.99",
+     "default": "3.99"
+    }
+   ]
+  },
+  "pricing_plan_2": {
+   "label": "Pricing Plan",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "TLD",
+     "default": "TLD"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Register",
+     "default": "Register"
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "Renew",
+     "default": "Renew"
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "Transfer",
+     "default": "Transfer"
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": ".com",
+     "default": ".com"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "8.99",
+     "default": "8.99"
+    },
+    {
+     "type": "text",
+     "name": "t7",
+     "label": "18.99",
+     "default": "18.99"
+    },
+    {
+     "type": "text",
+     "name": "t8",
+     "label": "7.99",
+     "default": "7.99"
+    },
+    {
+     "type": "text",
+     "name": "t9",
+     "label": ".net",
+     "default": ".net"
+    },
+    {
+     "type": "text",
+     "name": "t10",
+     "label": "8.99",
+     "default": "8.99"
+    },
+    {
+     "type": "text",
+     "name": "t11",
+     "label": "19.99",
+     "default": "19.99"
+    },
+    {
+     "type": "text",
+     "name": "t12",
+     "label": "9.99",
+     "default": "9.99"
+    },
+    {
+     "type": "text",
+     "name": "t13",
+     "label": ".online",
+     "default": ".online"
+    },
+    {
+     "type": "text",
+     "name": "t14",
+     "label": "7.99",
+     "default": "7.99"
+    },
+    {
+     "type": "text",
+     "name": "t15",
+     "label": "16.99",
+     "default": "16.99"
+    },
+    {
+     "type": "text",
+     "name": "t16",
+     "label": "6.99",
+     "default": "6.99"
+    },
+    {
+     "type": "text",
+     "name": "t17",
+     "label": ".shop",
+     "default": ".shop"
+    },
+    {
+     "type": "text",
+     "name": "t18",
+     "label": "9.99",
+     "default": "9.99"
+    },
+    {
+     "type": "text",
+     "name": "t19",
+     "label": "20.99",
+     "default": "20.99"
+    },
+    {
+     "type": "text",
+     "name": "t20",
+     "label": "10.99",
+     "default": "10.99"
+    },
+    {
+     "type": "text",
+     "name": "t21",
+     "label": ".xyz",
+     "default": ".xyz"
+    },
+    {
+     "type": "text",
+     "name": "t22",
+     "label": "7.99",
+     "default": "7.99"
+    },
+    {
+     "type": "text",
+     "name": "t23",
+     "label": "17.99",
+     "default": "17.99"
+    },
+    {
+     "type": "text",
+     "name": "t24",
+     "label": "7.99",
+     "default": "7.99"
+    },
+    {
+     "type": "text",
+     "name": "t25",
+     "label": ".club",
+     "default": ".club"
+    },
+    {
+     "type": "text",
+     "name": "t26",
+     "label": "8.99",
+     "default": "8.99"
+    },
+    {
+     "type": "text",
+     "name": "t27",
+     "label": "18.99",
+     "default": "18.99"
+    },
+    {
+     "type": "text",
+     "name": "t28",
+     "label": "7.99",
+     "default": "7.99"
+    }
+   ]
+  },
+  "pricing_plan_3": {
+   "label": "Pricing Plan",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "TLD",
+     "default": "TLD"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Register",
+     "default": "Register"
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "Renew",
+     "default": "Renew"
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "Transfer",
+     "default": "Transfer"
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": ".com",
+     "default": ".com"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "9.99",
+     "default": "9.99"
+    },
+    {
+     "type": "text",
+     "name": "t7",
+     "label": "17.99",
+     "default": "17.99"
+    },
+    {
+     "type": "text",
+     "name": "t8",
+     "label": "8.99",
+     "default": "8.99"
+    },
+    {
+     "type": "text",
+     "name": "t9",
+     "label": ".net",
+     "default": ".net"
+    },
+    {
+     "type": "text",
+     "name": "t10",
+     "label": "7.99",
+     "default": "7.99"
+    },
+    {
+     "type": "text",
+     "name": "t11",
+     "label": "18.99",
+     "default": "18.99"
+    },
+    {
+     "type": "text",
+     "name": "t12",
+     "label": "6.99",
+     "default": "6.99"
+    },
+    {
+     "type": "text",
+     "name": "t13",
+     "label": ".online",
+     "default": ".online"
+    },
+    {
+     "type": "text",
+     "name": "t14",
+     "label": "6.99",
+     "default": "6.99"
+    },
+    {
+     "type": "text",
+     "name": "t15",
+     "label": "16.99",
+     "default": "16.99"
+    },
+    {
+     "type": "text",
+     "name": "t16",
+     "label": "7.99",
+     "default": "7.99"
+    },
+    {
+     "type": "text",
+     "name": "t17",
+     "label": ".shop",
+     "default": ".shop"
+    },
+    {
+     "type": "text",
+     "name": "t18",
+     "label": "7.99",
+     "default": "7.99"
+    },
+    {
+     "type": "text",
+     "name": "t19",
+     "label": "17.99",
+     "default": "17.99"
+    },
+    {
+     "type": "text",
+     "name": "t20",
+     "label": "9.99",
+     "default": "9.99"
+    },
+    {
+     "type": "text",
+     "name": "t21",
+     "label": ".xyz",
+     "default": ".xyz"
+    },
+    {
+     "type": "text",
+     "name": "t22",
+     "label": "8.99",
+     "default": "8.99"
+    },
+    {
+     "type": "text",
+     "name": "t23",
+     "label": "19.99",
+     "default": "19.99"
+    },
+    {
+     "type": "text",
+     "name": "t24",
+     "label": "9.99",
+     "default": "9.99"
+    },
+    {
+     "type": "text",
+     "name": "t25",
+     "label": ".club",
+     "default": ".club"
+    },
+    {
+     "type": "text",
+     "name": "t26",
+     "label": "5.99",
+     "default": "5.99"
+    },
+    {
+     "type": "text",
+     "name": "t27",
+     "label": "15.99",
+     "default": "15.99"
+    },
+    {
+     "type": "text",
+     "name": "t28",
+     "label": "6.99",
+     "default": "6.99"
+    }
+   ]
+  },
+  "pricing_plan_4": {
+   "label": "Pricing Plan",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "TLD",
+     "default": "TLD"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Register",
+     "default": "Register"
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "Renew",
+     "default": "Renew"
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "Transfer",
+     "default": "Transfer"
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": ".com",
+     "default": ".com"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "6.99",
+     "default": "6.99"
+    },
+    {
+     "type": "text",
+     "name": "t7",
+     "label": "16.99",
+     "default": "16.99"
+    },
+    {
+     "type": "text",
+     "name": "t8",
+     "label": "9.99",
+     "default": "9.99"
+    },
+    {
+     "type": "text",
+     "name": "t9",
+     "label": ".net",
+     "default": ".net"
+    },
+    {
+     "type": "text",
+     "name": "t10",
+     "label": "7.99",
+     "default": "7.99"
+    },
+    {
+     "type": "text",
+     "name": "t11",
+     "label": "15.99",
+     "default": "15.99"
+    },
+    {
+     "type": "text",
+     "name": "t12",
+     "label": "8.99",
+     "default": "8.99"
+    },
+    {
+     "type": "text",
+     "name": "t13",
+     "label": ".online",
+     "default": ".online"
+    },
+    {
+     "type": "text",
+     "name": "t14",
+     "label": "8.99",
+     "default": "8.99"
+    },
+    {
+     "type": "text",
+     "name": "t15",
+     "label": "19.99",
+     "default": "19.99"
+    },
+    {
+     "type": "text",
+     "name": "t16",
+     "label": "9.99",
+     "default": "9.99"
+    },
+    {
+     "type": "text",
+     "name": "t17",
+     "label": ".shop",
+     "default": ".shop"
+    },
+    {
+     "type": "text",
+     "name": "t18",
+     "label": "9.99",
+     "default": "9.99"
+    },
+    {
+     "type": "text",
+     "name": "t19",
+     "label": "15.99",
+     "default": "15.99"
+    },
+    {
+     "type": "text",
+     "name": "t20",
+     "label": "8.99",
+     "default": "8.99"
+    },
+    {
+     "type": "text",
+     "name": "t21",
+     "label": ".xyz",
+     "default": ".xyz"
+    },
+    {
+     "type": "text",
+     "name": "t22",
+     "label": "6.99",
+     "default": "6.99"
+    },
+    {
+     "type": "text",
+     "name": "t23",
+     "label": "18.99",
+     "default": "18.99"
+    },
+    {
+     "type": "text",
+     "name": "t24",
+     "label": "8.99",
+     "default": "8.99"
+    },
+    {
+     "type": "text",
+     "name": "t25",
+     "label": ".club",
+     "default": ".club"
+    },
+    {
+     "type": "text",
+     "name": "t26",
+     "label": "6.99",
+     "default": "6.99"
+    },
+    {
+     "type": "text",
+     "name": "t27",
+     "label": "16.99",
+     "default": "16.99"
+    },
+    {
+     "type": "text",
+     "name": "t28",
+     "label": "5.99",
+     "default": "5.99"
+    }
+   ]
+  },
+  "pricing_plan_5": {
+   "label": "Pricing Plan",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "TLD",
+     "default": "TLD"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Register",
+     "default": "Register"
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "Renew",
+     "default": "Renew"
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "Transfer",
+     "default": "Transfer"
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": ".com",
+     "default": ".com"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "8.99",
+     "default": "8.99"
+    },
+    {
+     "type": "text",
+     "name": "t7",
+     "label": "20.99",
+     "default": "20.99"
+    },
+    {
+     "type": "text",
+     "name": "t8",
+     "label": "9.99",
+     "default": "9.99"
+    },
+    {
+     "type": "text",
+     "name": "t9",
+     "label": ".net",
+     "default": ".net"
+    },
+    {
+     "type": "text",
+     "name": "t10",
+     "label": "6.99",
+     "default": "6.99"
+    },
+    {
+     "type": "text",
+     "name": "t11",
+     "label": "15.99",
+     "default": "15.99"
+    },
+    {
+     "type": "text",
+     "name": "t12",
+     "label": "7.99",
+     "default": "7.99"
+    },
+    {
+     "type": "text",
+     "name": "t13",
+     "label": ".online",
+     "default": ".online"
+    },
+    {
+     "type": "text",
+     "name": "t14",
+     "label": "7.99",
+     "default": "7.99"
+    },
+    {
+     "type": "text",
+     "name": "t15",
+     "label": "17.99",
+     "default": "17.99"
+    },
+    {
+     "type": "text",
+     "name": "t16",
+     "label": "6.99",
+     "default": "6.99"
+    },
+    {
+     "type": "text",
+     "name": "t17",
+     "label": ".shop",
+     "default": ".shop"
+    },
+    {
+     "type": "text",
+     "name": "t18",
+     "label": "9.99",
+     "default": "9.99"
+    },
+    {
+     "type": "text",
+     "name": "t19",
+     "label": "18.99",
+     "default": "18.99"
+    },
+    {
+     "type": "text",
+     "name": "t20",
+     "label": "7.99",
+     "default": "7.99"
+    },
+    {
+     "type": "text",
+     "name": "t21",
+     "label": ".xyz",
+     "default": ".xyz"
+    },
+    {
+     "type": "text",
+     "name": "t22",
+     "label": "8.99",
+     "default": "8.99"
+    },
+    {
+     "type": "text",
+     "name": "t23",
+     "label": "18.99",
+     "default": "18.99"
+    },
+    {
+     "type": "text",
+     "name": "t24",
+     "label": "9.99",
+     "default": "9.99"
+    },
+    {
+     "type": "text",
+     "name": "t25",
+     "label": ".club",
+     "default": ".club"
+    },
+    {
+     "type": "text",
+     "name": "t26",
+     "label": "9.99",
+     "default": "9.99"
+    },
+    {
+     "type": "text",
+     "name": "t27",
+     "label": "17.99",
+     "default": "17.99"
+    },
+    {
+     "type": "text",
+     "name": "t28",
+     "label": "8.99",
+     "default": "8.99"
+    }
+   ]
+  },
+  "promote_hostie": {
+   "label": "Promote Hostixe",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Why Chooses Hostixe",
+     "default": "Why Chooses Hostixe"
+    },
+    {
+     "type": "textarea",
+     "name": "t2",
+     "label": "Own your virtual presence with the power of Hos…",
+     "default": "Own your virtual presence with the power of Hostixe with 1.5 million websites already under our care,"
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "Money-Back Guaranteed",
+     "default": "Money-Back Guaranteed"
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "If your website is slow or down then you losing…",
+     "default": "If your website is slow or down then you losing customers."
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": "Fast & Reliable",
+     "default": "Fast & Reliable"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "If your website is slow or down then you losing…",
+     "default": "If your website is slow or down then you losing customers."
+    },
+    {
+     "type": "text",
+     "name": "t7",
+     "label": "Super Easy to Use",
+     "default": "Super Easy to Use"
+    },
+    {
+     "type": "text",
+     "name": "t8",
+     "label": "If your website is slow or down then you losing…",
+     "default": "If your website is slow or down then you losing customers."
+    },
+    {
+     "type": "text",
+     "name": "t9",
+     "label": "24/7 Expert Support",
+     "default": "24/7 Expert Support"
+    },
+    {
+     "type": "text",
+     "name": "t10",
+     "label": "If your website is slow or down then you losing…",
+     "default": "If your website is slow or down then you losing customers."
+    }
+   ]
+  },
+  "shared_hosting_faq": {
+   "label": "Shared Hosting Faq",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Frequently asked questions",
+     "default": "Frequently asked questions"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Why buy a domain name from Hostixe?",
+     "default": "Why buy a domain name from Hostixe?"
+    },
+    {
+     "type": "textarea",
+     "name": "t3",
+     "label": "Above all else, we strive to deliver outstandin…",
+     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from Hostixe, we guarantee it will be handed over."
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "How does domain registration work?",
+     "default": "How does domain registration work?"
+    },
+    {
+     "type": "textarea",
+     "name": "t5",
+     "label": "Above all else, we strive to deliver outstandin…",
+     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from Hostixe, we guarantee it will be handed over."
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "Why is domain name registration required?",
+     "default": "Why is domain name registration required?"
+    },
+    {
+     "type": "textarea",
+     "name": "t7",
+     "label": "Above all else, we strive to deliver outstandin…",
+     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from Hostixe, we guarantee it will be handed over."
+    },
+    {
+     "type": "text",
+     "name": "t8",
+     "label": "Why is domain name registration required?",
+     "default": "Why is domain name registration required?"
+    },
+    {
+     "type": "textarea",
+     "name": "t9",
+     "label": "Above all else, we strive to deliver outstandin…",
+     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from Hostixe, we guarantee it will be handed over."
+    },
+    {
+     "type": "text",
+     "name": "t10",
+     "label": "Why is domain name registration required?",
+     "default": "Why is domain name registration required?"
+    },
+    {
+     "type": "textarea",
+     "name": "t11",
+     "label": "Above all else, we strive to deliver outstandin…",
+     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from Hostixe, we guarantee it will be handed over."
+    }
+   ]
+  },
+  "hostie_cta": {
+   "label": "Hostixe Cta",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Need help choosing a plan?",
+     "default": "Need help choosing a plan?"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Need help? We're always here for you.",
+     "default": "Need help? We're always here for you."
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "Go to Live chat Page",
+     "default": "Go to Live chat Page"
+    }
+   ]
+  }
+ }
+}

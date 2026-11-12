@@ -1,0 +1,117 @@
+{
+ "label": "Header - Ads Banner page",
+ "group": "Other Layouts",
+ "sections": {
+  "header_top_area": {
+   "label": "Header Top Area",
+   "fields": [
+    {
+     "type": "url",
+     "name": "l1",
+     "label": "Link: mailto:info@hostie.com",
+     "default": "mailto:info@hostie.com"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "contact@hostie.com",
+     "default": "contact@hostie.com"
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "Hosting Flash Sale: Starting at",
+     "default": "Hosting Flash Sale: Starting at"
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "$2.59/mo",
+     "default": "$2.59/mo"
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": "for a limited time",
+     "default": "for a limited time"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "Live Chat",
+     "default": "Live Chat"
+    },
+    {
+     "type": "text",
+     "name": "t7",
+     "label": "Login",
+     "default": "Login"
+    },
+    {
+     "type": "text",
+     "name": "t8",
+     "label": "Placeholder: Your email",
+     "default": "Your email"
+    },
+    {
+     "type": "text",
+     "name": "t9",
+     "label": "Placeholder: Password",
+     "default": "Password"
+    },
+    {
+     "type": "text",
+     "name": "t10",
+     "label": "Log In",
+     "default": "Log In"
+    },
+    {
+     "type": "text",
+     "name": "t11",
+     "label": "Forgot your password?",
+     "default": "Forgot your password?"
+    }
+   ]
+  },
+  "for_logo": {
+   "label": "For Logo",
+   "fields": [
+    {
+     "type": "url",
+     "name": "l1",
+     "label": "Link: /",
+     "default": "/"
+    },
+    {
+     "type": "image",
+     "name": "i2",
+     "label": "Image: logo-1.svg",
+     "default": "assets/images/logo/logo-1.svg"
+    },
+    {
+     "type": "image",
+     "name": "i3",
+     "label": "Image: logo-4.svg",
+     "default": "assets/images/logo/logo-4.svg"
+    }
+   ]
+  },
+  "for_header_right": {
+   "label": "For Header Right",
+   "fields": [
+    {
+     "type": "url",
+     "name": "l1",
+     "label": "Link: https://hostie-whmcs.themewant.com/",
+     "default": "{whmcs}/"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Client Area",
+     "default": "Client Area"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,763 @@
+{
+ "label": "Knowledgebase",
+ "group": "Pages",
+ "sections": {
+  "seo": {
+   "label": "SEO",
+   "fields": [
+    {
+     "type": "text",
+     "name": "title",
+     "label": "Page title",
+     "default": "Knowledgebase"
+    },
+    {
+     "type": "textarea",
+     "name": "description",
+     "label": "Meta description",
+     "default": ""
+    }
+   ]
+  },
+  "header_area": {
+   "label": "Header Area",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Knowledgebase",
+     "default": "Knowledgebase"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "knowledgebase List",
+     "default": "knowledgebase List"
+    },
+    {
+     "type": "textarea",
+     "name": "t3",
+     "label": "We collaborate with the providers of best-of-br…",
+     "default": "We collaborate with the providers of best-of-breed technologies, services, and other streams."
+    },
+    {
+     "type": "url",
+     "name": "l4",
+     "label": "Link: /pricing",
+     "default": "/pricing"
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": "Start Now",
+     "default": "Start Now"
+    },
+    {
+     "type": "image",
+     "name": "i6",
+     "label": "Image: knowledgebase.png",
+     "default": "assets/images/banner/knowledgebase.png"
+    },
+    {
+     "type": "image",
+     "name": "i7",
+     "label": "Image: banner__business__mail__image-sm1.svg",
+     "default": "assets/images/banner/banner__business__mail__image-sm1.svg"
+    }
+   ]
+  },
+  "knowledge_base_item": {
+   "label": "Knowledge Base Item",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Knowledgebase",
+     "default": "Knowledgebase"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Share Hosting",
+     "default": "Share Hosting"
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "(10)",
+     "default": "(10)"
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "Certificates SSL",
+     "default": "Certificates SSL"
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": "(5)",
+     "default": "(5)"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "Domain Transfers",
+     "default": "Domain Transfers"
+    },
+    {
+     "type": "text",
+     "name": "t7",
+     "label": "(5)",
+     "default": "(5)"
+    },
+    {
+     "type": "text",
+     "name": "t8",
+     "label": "Cloud VPS",
+     "default": "Cloud VPS"
+    },
+    {
+     "type": "text",
+     "name": "t9",
+     "label": "(5)",
+     "default": "(5)"
+    },
+    {
+     "type": "text",
+     "name": "t10",
+     "label": "Dedicated Servers",
+     "default": "Dedicated Servers"
+    },
+    {
+     "type": "text",
+     "name": "t11",
+     "label": "(5)",
+     "default": "(5)"
+    },
+    {
+     "type": "text",
+     "name": "t12",
+     "label": "Email Service",
+     "default": "Email Service"
+    },
+    {
+     "type": "text",
+     "name": "t13",
+     "label": "(5)",
+     "default": "(5)"
+    },
+    {
+     "type": "text",
+     "name": "t14",
+     "label": "Share Hosting",
+     "default": "Share Hosting"
+    },
+    {
+     "type": "text",
+     "name": "t15",
+     "label": "How to Create, Update, and Delete a Project?",
+     "default": "How to Create, Update, and Delete a Project?"
+    },
+    {
+     "type": "textarea",
+     "name": "t16",
+     "label": "A comprehensive guide on how you can create, up…",
+     "default": "A comprehensive guide on how you can create, update, and delete a project on the Cloudways platform."
+    },
+    {
+     "type": "text",
+     "name": "t17",
+     "label": "Certificates SSL",
+     "default": "Certificates SSL"
+    },
+    {
+     "type": "text",
+     "name": "t18",
+     "label": "How to Create, Update, and Delete a Project?",
+     "default": "How to Create, Update, and Delete a Project?"
+    },
+    {
+     "type": "textarea",
+     "name": "t19",
+     "label": "A comprehensive guide on how you can create, up…",
+     "default": "A comprehensive guide on how you can create, update, and delete a project on the Cloudways platform."
+    },
+    {
+     "type": "text",
+     "name": "t20",
+     "label": "Domain Transfers",
+     "default": "Domain Transfers"
+    },
+    {
+     "type": "text",
+     "name": "t21",
+     "label": "How to Create, Update, and Delete a Project?",
+     "default": "How to Create, Update, and Delete a Project?"
+    },
+    {
+     "type": "textarea",
+     "name": "t22",
+     "label": "A comprehensive guide on how you can create, up…",
+     "default": "A comprehensive guide on how you can create, update, and delete a project on the Cloudways platform."
+    },
+    {
+     "type": "text",
+     "name": "t23",
+     "label": "Cloud VPS",
+     "default": "Cloud VPS"
+    },
+    {
+     "type": "text",
+     "name": "t24",
+     "label": "How to Create, Update, and Delete a Project?",
+     "default": "How to Create, Update, and Delete a Project?"
+    },
+    {
+     "type": "textarea",
+     "name": "t25",
+     "label": "A comprehensive guide on how you can create, up…",
+     "default": "A comprehensive guide on how you can create, update, and delete a project on the Cloudways platform."
+    },
+    {
+     "type": "text",
+     "name": "t26",
+     "label": "Dedicated Servers",
+     "default": "Dedicated Servers"
+    },
+    {
+     "type": "text",
+     "name": "t27",
+     "label": "How to Create, Update, and Delete a Project?",
+     "default": "How to Create, Update, and Delete a Project?"
+    },
+    {
+     "type": "textarea",
+     "name": "t28",
+     "label": "A comprehensive guide on how you can create, up…",
+     "default": "A comprehensive guide on how you can create, update, and delete a project on the Cloudways platform."
+    },
+    {
+     "type": "text",
+     "name": "t29",
+     "label": "Share Hosting",
+     "default": "Share Hosting"
+    },
+    {
+     "type": "text",
+     "name": "t30",
+     "label": "How to Create, Update, and Delete a Project?",
+     "default": "How to Create, Update, and Delete a Project?"
+    },
+    {
+     "type": "textarea",
+     "name": "t31",
+     "label": "A comprehensive guide on how you can create, up…",
+     "default": "A comprehensive guide on how you can create, update, and delete a project on the Cloudways platform."
+    },
+    {
+     "type": "text",
+     "name": "t32",
+     "label": "Certificates SSL",
+     "default": "Certificates SSL"
+    },
+    {
+     "type": "text",
+     "name": "t33",
+     "label": "How to Create, Update, and Delete a Project?",
+     "default": "How to Create, Update, and Delete a Project?"
+    },
+    {
+     "type": "textarea",
+     "name": "t34",
+     "label": "A comprehensive guide on how you can create, up…",
+     "default": "A comprehensive guide on how you can create, update, and delete a project on the Cloudways platform."
+    },
+    {
+     "type": "text",
+     "name": "t35",
+     "label": "Domain Transfers",
+     "default": "Domain Transfers"
+    },
+    {
+     "type": "text",
+     "name": "t36",
+     "label": "How to Create, Update, and Delete a Project?",
+     "default": "How to Create, Update, and Delete a Project?"
+    },
+    {
+     "type": "textarea",
+     "name": "t37",
+     "label": "A comprehensive guide on how you can create, up…",
+     "default": "A comprehensive guide on how you can create, update, and delete a project on the Cloudways platform."
+    },
+    {
+     "type": "text",
+     "name": "t38",
+     "label": "Cloud VPS",
+     "default": "Cloud VPS"
+    },
+    {
+     "type": "text",
+     "name": "t39",
+     "label": "How to Create, Update, and Delete a Project?",
+     "default": "How to Create, Update, and Delete a Project?"
+    },
+    {
+     "type": "textarea",
+     "name": "t40",
+     "label": "A comprehensive guide on how you can create, up…",
+     "default": "A comprehensive guide on how you can create, update, and delete a project on the Cloudways platform."
+    },
+    {
+     "type": "text",
+     "name": "t41",
+     "label": "Dedicated Servers",
+     "default": "Dedicated Servers"
+    },
+    {
+     "type": "text",
+     "name": "t42",
+     "label": "How to Create, Update, and Delete a Project?",
+     "default": "How to Create, Update, and Delete a Project?"
+    },
+    {
+     "type": "textarea",
+     "name": "t43",
+     "label": "A comprehensive guide on how you can create, up…",
+     "default": "A comprehensive guide on how you can create, update, and delete a project on the Cloudways platform."
+    },
+    {
+     "type": "text",
+     "name": "t44",
+     "label": "Share Hosting",
+     "default": "Share Hosting"
+    },
+    {
+     "type": "text",
+     "name": "t45",
+     "label": "How to Create, Update, and Delete a Project?",
+     "default": "How to Create, Update, and Delete a Project?"
+    },
+    {
+     "type": "textarea",
+     "name": "t46",
+     "label": "A comprehensive guide on how you can create, up…",
+     "default": "A comprehensive guide on how you can create, update, and delete a project on the Cloudways platform."
+    },
+    {
+     "type": "text",
+     "name": "t47",
+     "label": "Certificates SSL",
+     "default": "Certificates SSL"
+    },
+    {
+     "type": "text",
+     "name": "t48",
+     "label": "How to Create, Update, and Delete a Project?",
+     "default": "How to Create, Update, and Delete a Project?"
+    },
+    {
+     "type": "textarea",
+     "name": "t49",
+     "label": "A comprehensive guide on how you can create, up…",
+     "default": "A comprehensive guide on how you can create, update, and delete a project on the Cloudways platform."
+    },
+    {
+     "type": "text",
+     "name": "t50",
+     "label": "Domain Transfers",
+     "default": "Domain Transfers"
+    },
+    {
+     "type": "text",
+     "name": "t51",
+     "label": "How to Create, Update, and Delete a Project?",
+     "default": "How to Create, Update, and Delete a Project?"
+    },
+    {
+     "type": "textarea",
+     "name": "t52",
+     "label": "A comprehensive guide on how you can create, up…",
+     "default": "A comprehensive guide on how you can create, update, and delete a project on the Cloudways platform."
+    },
+    {
+     "type": "text",
+     "name": "t53",
+     "label": "Cloud VPS",
+     "default": "Cloud VPS"
+    },
+    {
+     "type": "text",
+     "name": "t54",
+     "label": "How to Create, Update, and Delete a Project?",
+     "default": "How to Create, Update, and Delete a Project?"
+    },
+    {
+     "type": "textarea",
+     "name": "t55",
+     "label": "A comprehensive guide on how you can create, up…",
+     "default": "A comprehensive guide on how you can create, update, and delete a project on the Cloudways platform."
+    },
+    {
+     "type": "text",
+     "name": "t56",
+     "label": "Dedicated Servers",
+     "default": "Dedicated Servers"
+    },
+    {
+     "type": "text",
+     "name": "t57",
+     "label": "How to Create, Update, and Delete a Project?",
+     "default": "How to Create, Update, and Delete a Project?"
+    },
+    {
+     "type": "textarea",
+     "name": "t58",
+     "label": "A comprehensive guide on how you can create, up…",
+     "default": "A comprehensive guide on how you can create, update, and delete a project on the Cloudways platform."
+    },
+    {
+     "type": "text",
+     "name": "t59",
+     "label": "Share Hosting",
+     "default": "Share Hosting"
+    },
+    {
+     "type": "text",
+     "name": "t60",
+     "label": "How to Create, Update, and Delete a Project?",
+     "default": "How to Create, Update, and Delete a Project?"
+    },
+    {
+     "type": "textarea",
+     "name": "t61",
+     "label": "A comprehensive guide on how you can create, up…",
+     "default": "A comprehensive guide on how you can create, update, and delete a project on the Cloudways platform."
+    },
+    {
+     "type": "text",
+     "name": "t62",
+     "label": "Certificates SSL",
+     "default": "Certificates SSL"
+    },
+    {
+     "type": "text",
+     "name": "t63",
+     "label": "How to Create, Update, and Delete a Project?",
+     "default": "How to Create, Update, and Delete a Project?"
+    },
+    {
+     "type": "textarea",
+     "name": "t64",
+     "label": "A comprehensive guide on how you can create, up…",
+     "default": "A comprehensive guide on how you can create, update, and delete a project on the Cloudways platform."
+    },
+    {
+     "type": "text",
+     "name": "t65",
+     "label": "Domain Transfers",
+     "default": "Domain Transfers"
+    },
+    {
+     "type": "text",
+     "name": "t66",
+     "label": "How to Create, Update, and Delete a Project?",
+     "default": "How to Create, Update, and Delete a Project?"
+    },
+    {
+     "type": "textarea",
+     "name": "t67",
+     "label": "A comprehensive guide on how you can create, up…",
+     "default": "A comprehensive guide on how you can create, update, and delete a project on the Cloudways platform."
+    },
+    {
+     "type": "text",
+     "name": "t68",
+     "label": "Cloud VPS",
+     "default": "Cloud VPS"
+    },
+    {
+     "type": "text",
+     "name": "t69",
+     "label": "How to Create, Update, and Delete a Project?",
+     "default": "How to Create, Update, and Delete a Project?"
+    },
+    {
+     "type": "textarea",
+     "name": "t70",
+     "label": "A comprehensive guide on how you can create, up…",
+     "default": "A comprehensive guide on how you can create, update, and delete a project on the Cloudways platform."
+    },
+    {
+     "type": "text",
+     "name": "t71",
+     "label": "Dedicated Servers",
+     "default": "Dedicated Servers"
+    },
+    {
+     "type": "text",
+     "name": "t72",
+     "label": "How to Create, Update, and Delete a Project?",
+     "default": "How to Create, Update, and Delete a Project?"
+    },
+    {
+     "type": "textarea",
+     "name": "t73",
+     "label": "A comprehensive guide on how you can create, up…",
+     "default": "A comprehensive guide on how you can create, update, and delete a project on the Cloudways platform."
+    },
+    {
+     "type": "text",
+     "name": "t74",
+     "label": "Share Hosting",
+     "default": "Share Hosting"
+    },
+    {
+     "type": "text",
+     "name": "t75",
+     "label": "How to Create, Update, and Delete a Project?",
+     "default": "How to Create, Update, and Delete a Project?"
+    },
+    {
+     "type": "textarea",
+     "name": "t76",
+     "label": "A comprehensive guide on how you can create, up…",
+     "default": "A comprehensive guide on how you can create, update, and delete a project on the Cloudways platform."
+    },
+    {
+     "type": "text",
+     "name": "t77",
+     "label": "Certificates SSL",
+     "default": "Certificates SSL"
+    },
+    {
+     "type": "text",
+     "name": "t78",
+     "label": "How to Create, Update, and Delete a Project?",
+     "default": "How to Create, Update, and Delete a Project?"
+    },
+    {
+     "type": "textarea",
+     "name": "t79",
+     "label": "A comprehensive guide on how you can create, up…",
+     "default": "A comprehensive guide on how you can create, update, and delete a project on the Cloudways platform."
+    },
+    {
+     "type": "text",
+     "name": "t80",
+     "label": "Domain Transfers",
+     "default": "Domain Transfers"
+    },
+    {
+     "type": "text",
+     "name": "t81",
+     "label": "How to Create, Update, and Delete a Project?",
+     "default": "How to Create, Update, and Delete a Project?"
+    },
+    {
+     "type": "textarea",
+     "name": "t82",
+     "label": "A comprehensive guide on how you can create, up…",
+     "default": "A comprehensive guide on how you can create, update, and delete a project on the Cloudways platform."
+    },
+    {
+     "type": "text",
+     "name": "t83",
+     "label": "Cloud VPS",
+     "default": "Cloud VPS"
+    },
+    {
+     "type": "text",
+     "name": "t84",
+     "label": "How to Create, Update, and Delete a Project?",
+     "default": "How to Create, Update, and Delete a Project?"
+    },
+    {
+     "type": "textarea",
+     "name": "t85",
+     "label": "A comprehensive guide on how you can create, up…",
+     "default": "A comprehensive guide on how you can create, update, and delete a project on the Cloudways platform."
+    },
+    {
+     "type": "text",
+     "name": "t86",
+     "label": "Dedicated Servers",
+     "default": "Dedicated Servers"
+    },
+    {
+     "type": "text",
+     "name": "t87",
+     "label": "How to Create, Update, and Delete a Project?",
+     "default": "How to Create, Update, and Delete a Project?"
+    },
+    {
+     "type": "textarea",
+     "name": "t88",
+     "label": "A comprehensive guide on how you can create, up…",
+     "default": "A comprehensive guide on how you can create, update, and delete a project on the Cloudways platform."
+    },
+    {
+     "type": "text",
+     "name": "t89",
+     "label": "Share Hosting",
+     "default": "Share Hosting"
+    },
+    {
+     "type": "text",
+     "name": "t90",
+     "label": "How to Create, Update, and Delete a Project?",
+     "default": "How to Create, Update, and Delete a Project?"
+    },
+    {
+     "type": "textarea",
+     "name": "t91",
+     "label": "A comprehensive guide on how you can create, up…",
+     "default": "A comprehensive guide on how you can create, update, and delete a project on the Cloudways platform."
+    },
+    {
+     "type": "text",
+     "name": "t92",
+     "label": "Certificates SSL",
+     "default": "Certificates SSL"
+    },
+    {
+     "type": "text",
+     "name": "t93",
+     "label": "How to Create, Update, and Delete a Project?",
+     "default": "How to Create, Update, and Delete a Project?"
+    },
+    {
+     "type": "textarea",
+     "name": "t94",
+     "label": "A comprehensive guide on how you can create, up…",
+     "default": "A comprehensive guide on how you can create, update, and delete a project on the Cloudways platform."
+    },
+    {
+     "type": "text",
+     "name": "t95",
+     "label": "Domain Transfers",
+     "default": "Domain Transfers"
+    },
+    {
+     "type": "text",
+     "name": "t96",
+     "label": "How to Create, Update, and Delete a Project?",
+     "default": "How to Create, Update, and Delete a Project?"
+    },
+    {
+     "type": "textarea",
+     "name": "t97",
+     "label": "A comprehensive guide on how you can create, up…",
+     "default": "A comprehensive guide on how you can create, update, and delete a project on the Cloudways platform."
+    },
+    {
+     "type": "text",
+     "name": "t98",
+     "label": "Cloud VPS",
+     "default": "Cloud VPS"
+    },
+    {
+     "type": "text",
+     "name": "t99",
+     "label": "How to Create, Update, and Delete a Project?",
+     "default": "How to Create, Update, and Delete a Project?"
+    },
+    {
+     "type": "textarea",
+     "name": "t100",
+     "label": "A comprehensive guide on how you can create, up…",
+     "default": "A comprehensive guide on how you can create, update, and delete a project on the Cloudways platform."
+    },
+    {
+     "type": "text",
+     "name": "t101",
+     "label": "Dedicated Servers",
+     "default": "Dedicated Servers"
+    },
+    {
+     "type": "text",
+     "name": "t102",
+     "label": "How to Create, Update, and Delete a Project?",
+     "default": "How to Create, Update, and Delete a Project?"
+    },
+    {
+     "type": "textarea",
+     "name": "t103",
+     "label": "A comprehensive guide on how you can create, up…",
+     "default": "A comprehensive guide on how you can create, update, and delete a project on the Cloudways platform."
+    }
+   ]
+  },
+  "support_area": {
+   "label": "Support Area",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "24/7 World-Class Support",
+     "default": "24/7 World-Class Support"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Ran into trouble? Contact our Customer Success…",
+     "default": "Ran into trouble? Contact our Customer Success team any time via live chat or email."
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "Receive professional WordPress support",
+     "default": "Receive professional WordPress support"
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "Our specialists are available round",
+     "default": "Our specialists are available round"
+    },
+    {
+     "type": "url",
+     "name": "l5",
+     "label": "Link: /support",
+     "default": "/support"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "Get Support",
+     "default": "Get Support"
+    },
+    {
+     "type": "image",
+     "name": "i7",
+     "label": "Image: support__image.svg",
+     "default": "assets/images/support/support__image.svg"
+    }
+   ]
+  },
+  "hostie_cta": {
+   "label": "Hostixe Cta",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Need help choosing a plan?",
+     "default": "Need help choosing a plan?"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Need help? We're always here for you.",
+     "default": "Need help? We're always here for you."
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "Go to Live chat Page",
+     "default": "Go to Live chat Page"
+    }
+   ]
+  }
+ }
+}

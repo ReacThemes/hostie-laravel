@@ -1,0 +1,66 @@
+<?php
+
+namespace App\Providers;
+
+use App\Cms\Cms;
+use Illuminate\Support\Facades\Crypt;
+use Illuminate\Support\Facades\URL;
+use Illuminate\Support\ServiceProvider;
+
+class AppServiceProvider extends ServiceProvider
+{
+    /**
+     * Register any application services.
+     */
+    public function register(): void
+    {
+        //
+    }
+
+    /**
+     * Bootstrap any application services.
+     */
+    public function boot(): void
+    {
+        // Always generate https:// links in production.
+        if ($this->app->isProduction()) {
+            URL::forceScheme('https');
+        }
+
+        $this->applyMailSettings();
+    }
+
+    /** Email settings saved in Admin → Site Settings → Email Server override the .env values. */
+    private function applyMailSettings(): void
+    {
+        try {
+            $m = Cms::section('global', 'email');
+            if (empty($m['enabled']) || blank($m['host'])) {
+                return;
+            }
+
+            $password = '';
+            if (filled($m['password'])) {
+                try {
+                    $password = Crypt::decryptString($m['password']);
+                } catch (\Throwable) {
+                    $password = '';
+                }
+            }
+
+            config([
+                'mail.default' => 'smtp',
+                'mail.mailers.smtp.transport' => 'smtp',
+                'mail.mailers.smtp.host' => $m['host'],
+                'mail.mailers.smtp.port' => (int) ($m['port'] ?: 465),
+                'mail.mailers.smtp.scheme' => ($m['encryption'] ?? 'ssl') === 'ssl' ? 'smtps' : 'smtp',
+                'mail.mailers.smtp.username' => $m['username'] ?: null,
+                'mail.mailers.smtp.password' => $password ?: null,
+                'mail.from.address' => $m['from_address'] ?: ($m['username'] ?: config('mail.from.address')),
+                'mail.from.name' => $m['from_name'] ?: config('mail.from.name'),
+            ]);
+        } catch (\Throwable) {
+            // database / cache not ready yet (e.g. during first install): keep .env mail settings
+        }
+    }
+}

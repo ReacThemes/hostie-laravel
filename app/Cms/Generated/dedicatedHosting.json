@@ -1,0 +1,1285 @@
+{
+ "label": "Dedicated Hosting",
+ "group": "Hosting Pages",
+ "sections": {
+  "seo": {
+   "label": "SEO",
+   "fields": [
+    {
+     "type": "text",
+     "name": "title",
+     "label": "Page title",
+     "default": "Dedicated Hosting"
+    },
+    {
+     "type": "textarea",
+     "name": "description",
+     "label": "Meta description",
+     "default": ""
+    }
+   ]
+  },
+  "header_area": {
+   "label": "Header Area",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Dedicated Hosting",
+     "default": "Dedicated Hosting"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Fully-Managed Dedicated Server Hosting",
+     "default": "Fully-Managed Dedicated Server Hosting"
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "Professional hosting at an affordable price.",
+     "default": "Professional hosting at an affordable price."
+    },
+    {
+     "type": "url",
+     "name": "l4",
+     "label": "Link: /pricing",
+     "default": "/pricing"
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": "View Plan",
+     "default": "View Plan"
+    },
+    {
+     "type": "url",
+     "name": "l6",
+     "label": "Link: /pricing-package",
+     "default": "/pricing-package"
+    },
+    {
+     "type": "text",
+     "name": "t7",
+     "label": "Starting @ $10.00/mo",
+     "default": "Starting @ $10.00/mo"
+    },
+    {
+     "type": "image",
+     "name": "i8",
+     "label": "Image: banner__dedicated__image.svg",
+     "default": "assets/images/banner/banner__dedicated__image.svg"
+    },
+    {
+     "type": "image",
+     "name": "i9",
+     "label": "Image: banner__dedicated__image-sm1.svg",
+     "default": "assets/images/banner/banner__dedicated__image-sm1.svg"
+    },
+    {
+     "type": "image",
+     "name": "i10",
+     "label": "Image: banner__dedicated__image-sm2.svg",
+     "default": "assets/images/banner/banner__dedicated__image-sm2.svg"
+    }
+   ]
+  },
+  "feature": {
+   "label": "Feature",
+   "fields": [
+    {
+     "type": "image",
+     "name": "i1",
+     "label": "Image: 1.svg",
+     "default": "assets/images/feature/dedicated/1.svg"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Multi-server management",
+     "default": "Multi-server management"
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "Create passwords for specific access, such as o…",
+     "default": "Create passwords for specific access, such as ownership information, server a master."
+    },
+    {
+     "type": "image",
+     "name": "i4",
+     "label": "Image: 2.svg",
+     "default": "assets/images/feature/dedicated/2.svg"
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": "Hosting Access Control",
+     "default": "Hosting Access Control"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "Create passwords for specific access, such as o…",
+     "default": "Create passwords for specific access, such as ownership information, server a master."
+    },
+    {
+     "type": "image",
+     "name": "i7",
+     "label": "Image: 3.svg",
+     "default": "assets/images/feature/dedicated/3.svg"
+    },
+    {
+     "type": "text",
+     "name": "t8",
+     "label": "Root Access",
+     "default": "Root Access"
+    },
+    {
+     "type": "text",
+     "name": "t9",
+     "label": "Create passwords for specific access, such as o…",
+     "default": "Create passwords for specific access, such as ownership information, server a master."
+    }
+   ]
+  },
+  "pricing_plan_start": {
+   "label": "Pricing Plan Start",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Compare Hostixe Dedicated Hosting Plans",
+     "default": "Compare Hostixe Dedicated Hosting Plans"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "monthly",
+     "default": "monthly"
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "yearly",
+     "default": "yearly"
+    },
+    {
+     "type": "image",
+     "name": "i4",
+     "label": "Image: offer__vactor.svg",
+     "default": "assets/images/pricing/offer__vactor.svg"
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": "20% save",
+     "default": "20% save"
+    }
+   ]
+  },
+  "pricing_plan": {
+   "label": "Pricing Plan",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Value",
+     "default": "Value"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Core",
+     "default": "Core"
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "RAM",
+     "default": "RAM"
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "Storage",
+     "default": "Storage"
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": "Monthly Price",
+     "default": "Monthly Price"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "Standard 4",
+     "default": "Standard 4"
+    },
+    {
+     "type": "text",
+     "name": "t7",
+     "label": "Intel Xeon 4-Core 8-Thread",
+     "default": "Intel Xeon 4-Core 8-Thread"
+    },
+    {
+     "type": "text",
+     "name": "t8",
+     "label": "4 GB",
+     "default": "4 GB"
+    },
+    {
+     "type": "text",
+     "name": "t9",
+     "label": "1 TB HDD",
+     "default": "1 TB HDD"
+    },
+    {
+     "type": "text",
+     "name": "t10",
+     "label": "$167.00/mo",
+     "default": "$167.00/mo"
+    },
+    {
+     "type": "text",
+     "name": "t11",
+     "label": "sign up",
+     "default": "sign up"
+    },
+    {
+     "type": "text",
+     "name": "t12",
+     "label": "Standard 4",
+     "default": "Standard 4"
+    },
+    {
+     "type": "text",
+     "name": "t13",
+     "label": "Intel Xeon 4-Core 8-Thread",
+     "default": "Intel Xeon 4-Core 8-Thread"
+    },
+    {
+     "type": "text",
+     "name": "t14",
+     "label": "8 GB",
+     "default": "8 GB"
+    },
+    {
+     "type": "text",
+     "name": "t15",
+     "label": "1 TB HDD",
+     "default": "1 TB HDD"
+    },
+    {
+     "type": "text",
+     "name": "t16",
+     "label": "$199.00/mo",
+     "default": "$199.00/mo"
+    },
+    {
+     "type": "text",
+     "name": "t17",
+     "label": "sign up",
+     "default": "sign up"
+    },
+    {
+     "type": "text",
+     "name": "t18",
+     "label": "Standard 8",
+     "default": "Standard 8"
+    },
+    {
+     "type": "text",
+     "name": "t19",
+     "label": "Intel Xeon 4-Core 8-Thread",
+     "default": "Intel Xeon 4-Core 8-Thread"
+    },
+    {
+     "type": "text",
+     "name": "t20",
+     "label": "16 GB",
+     "default": "16 GB"
+    },
+    {
+     "type": "text",
+     "name": "t21",
+     "label": "1 TB HDD",
+     "default": "1 TB HDD"
+    },
+    {
+     "type": "text",
+     "name": "t22",
+     "label": "$299.00/mo",
+     "default": "$299.00/mo"
+    },
+    {
+     "type": "text",
+     "name": "t23",
+     "label": "sign up",
+     "default": "sign up"
+    },
+    {
+     "type": "text",
+     "name": "t24",
+     "label": "Standard 16",
+     "default": "Standard 16"
+    },
+    {
+     "type": "text",
+     "name": "t25",
+     "label": "Intel Xeon 12-Core 24-Thread",
+     "default": "Intel Xeon 12-Core 24-Thread"
+    },
+    {
+     "type": "text",
+     "name": "t26",
+     "label": "16 GB",
+     "default": "16 GB"
+    },
+    {
+     "type": "text",
+     "name": "t27",
+     "label": "2 TB HDD",
+     "default": "2 TB HDD"
+    },
+    {
+     "type": "text",
+     "name": "t28",
+     "label": "$399.00/mo",
+     "default": "$399.00/mo"
+    },
+    {
+     "type": "text",
+     "name": "t29",
+     "label": "sign up",
+     "default": "sign up"
+    },
+    {
+     "type": "text",
+     "name": "t30",
+     "label": "Enhanced 32",
+     "default": "Enhanced 32"
+    },
+    {
+     "type": "text",
+     "name": "t31",
+     "label": "Intel Xeon 12-Core 24-Thread",
+     "default": "Intel Xeon 12-Core 24-Thread"
+    },
+    {
+     "type": "text",
+     "name": "t32",
+     "label": "32 GB",
+     "default": "32 GB"
+    },
+    {
+     "type": "text",
+     "name": "t33",
+     "label": "2 TB HDD",
+     "default": "2 TB HDD"
+    },
+    {
+     "type": "text",
+     "name": "t34",
+     "label": "$499.00/mo",
+     "default": "$499.00/mo"
+    },
+    {
+     "type": "text",
+     "name": "t35",
+     "label": "sign up",
+     "default": "sign up"
+    },
+    {
+     "type": "text",
+     "name": "t36",
+     "label": "Enhanced 64",
+     "default": "Enhanced 64"
+    },
+    {
+     "type": "text",
+     "name": "t37",
+     "label": "Intel Xeon 12-Core 24-Thread",
+     "default": "Intel Xeon 12-Core 24-Thread"
+    },
+    {
+     "type": "text",
+     "name": "t38",
+     "label": "64 GB",
+     "default": "64 GB"
+    },
+    {
+     "type": "text",
+     "name": "t39",
+     "label": "2 TB HDD",
+     "default": "2 TB HDD"
+    },
+    {
+     "type": "text",
+     "name": "t40",
+     "label": "$599.00/mo",
+     "default": "$599.00/mo"
+    },
+    {
+     "type": "text",
+     "name": "t41",
+     "label": "sign up",
+     "default": "sign up"
+    },
+    {
+     "type": "text",
+     "name": "t42",
+     "label": "Enhanced SSD 16",
+     "default": "Enhanced SSD 16"
+    },
+    {
+     "type": "text",
+     "name": "t43",
+     "label": "Intel Xeon 12-Core 24-Thread",
+     "default": "Intel Xeon 12-Core 24-Thread"
+    },
+    {
+     "type": "text",
+     "name": "t44",
+     "label": "16 GB",
+     "default": "16 GB"
+    },
+    {
+     "type": "text",
+     "name": "t45",
+     "label": "240 GB SSD",
+     "default": "240 GB SSD"
+    },
+    {
+     "type": "text",
+     "name": "t46",
+     "label": "$299.00/mo",
+     "default": "$299.00/mo"
+    },
+    {
+     "type": "text",
+     "name": "t47",
+     "label": "sign up",
+     "default": "sign up"
+    },
+    {
+     "type": "text",
+     "name": "t48",
+     "label": "Enhanced SSD 64",
+     "default": "Enhanced SSD 64"
+    },
+    {
+     "type": "text",
+     "name": "t49",
+     "label": "Intel Xeon 12-Core 24-Thread",
+     "default": "Intel Xeon 12-Core 24-Thread"
+    },
+    {
+     "type": "text",
+     "name": "t50",
+     "label": "64 GB",
+     "default": "64 GB"
+    },
+    {
+     "type": "text",
+     "name": "t51",
+     "label": "240 GB SSD",
+     "default": "240 GB SSD"
+    },
+    {
+     "type": "text",
+     "name": "t52",
+     "label": "$399.00/mo",
+     "default": "$399.00/mo"
+    },
+    {
+     "type": "text",
+     "name": "t53",
+     "label": "sign up",
+     "default": "sign up"
+    }
+   ]
+  },
+  "pricing_plan_2": {
+   "label": "Pricing Plan",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Value",
+     "default": "Value"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Core",
+     "default": "Core"
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "RAM",
+     "default": "RAM"
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "Storage",
+     "default": "Storage"
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": "Monthly Price",
+     "default": "Monthly Price"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "Standard 4",
+     "default": "Standard 4"
+    },
+    {
+     "type": "text",
+     "name": "t7",
+     "label": "Intel Xeon 4-Core 8-Thread",
+     "default": "Intel Xeon 4-Core 8-Thread"
+    },
+    {
+     "type": "text",
+     "name": "t8",
+     "label": "4 GB",
+     "default": "4 GB"
+    },
+    {
+     "type": "text",
+     "name": "t9",
+     "label": "1 TB HDD",
+     "default": "1 TB HDD"
+    },
+    {
+     "type": "text",
+     "name": "t10",
+     "label": "$367.00/mo",
+     "default": "$367.00/mo"
+    },
+    {
+     "type": "text",
+     "name": "t11",
+     "label": "sign up",
+     "default": "sign up"
+    },
+    {
+     "type": "text",
+     "name": "t12",
+     "label": "Standard 4",
+     "default": "Standard 4"
+    },
+    {
+     "type": "text",
+     "name": "t13",
+     "label": "Intel Xeon 4-Core 8-Thread",
+     "default": "Intel Xeon 4-Core 8-Thread"
+    },
+    {
+     "type": "text",
+     "name": "t14",
+     "label": "8 GB",
+     "default": "8 GB"
+    },
+    {
+     "type": "text",
+     "name": "t15",
+     "label": "1 TB HDD",
+     "default": "1 TB HDD"
+    },
+    {
+     "type": "text",
+     "name": "t16",
+     "label": "$499.00/mo",
+     "default": "$499.00/mo"
+    },
+    {
+     "type": "text",
+     "name": "t17",
+     "label": "sign up",
+     "default": "sign up"
+    },
+    {
+     "type": "text",
+     "name": "t18",
+     "label": "Standard 8",
+     "default": "Standard 8"
+    },
+    {
+     "type": "text",
+     "name": "t19",
+     "label": "Intel Xeon 4-Core 8-Thread",
+     "default": "Intel Xeon 4-Core 8-Thread"
+    },
+    {
+     "type": "text",
+     "name": "t20",
+     "label": "16 GB",
+     "default": "16 GB"
+    },
+    {
+     "type": "text",
+     "name": "t21",
+     "label": "1 TB HDD",
+     "default": "1 TB HDD"
+    },
+    {
+     "type": "text",
+     "name": "t22",
+     "label": "$599.00/mo",
+     "default": "$599.00/mo"
+    },
+    {
+     "type": "text",
+     "name": "t23",
+     "label": "sign up",
+     "default": "sign up"
+    },
+    {
+     "type": "text",
+     "name": "t24",
+     "label": "Standard 16",
+     "default": "Standard 16"
+    },
+    {
+     "type": "text",
+     "name": "t25",
+     "label": "Intel Xeon 12-Core 24-Thread",
+     "default": "Intel Xeon 12-Core 24-Thread"
+    },
+    {
+     "type": "text",
+     "name": "t26",
+     "label": "16 GB",
+     "default": "16 GB"
+    },
+    {
+     "type": "text",
+     "name": "t27",
+     "label": "2 TB HDD",
+     "default": "2 TB HDD"
+    },
+    {
+     "type": "text",
+     "name": "t28",
+     "label": "$499.00/mo",
+     "default": "$499.00/mo"
+    },
+    {
+     "type": "text",
+     "name": "t29",
+     "label": "sign up",
+     "default": "sign up"
+    },
+    {
+     "type": "text",
+     "name": "t30",
+     "label": "Enhanced 32",
+     "default": "Enhanced 32"
+    },
+    {
+     "type": "text",
+     "name": "t31",
+     "label": "Intel Xeon 12-Core 24-Thread",
+     "default": "Intel Xeon 12-Core 24-Thread"
+    },
+    {
+     "type": "text",
+     "name": "t32",
+     "label": "32 GB",
+     "default": "32 GB"
+    },
+    {
+     "type": "text",
+     "name": "t33",
+     "label": "2 TB HDD",
+     "default": "2 TB HDD"
+    },
+    {
+     "type": "text",
+     "name": "t34",
+     "label": "$699.00/mo",
+     "default": "$699.00/mo"
+    },
+    {
+     "type": "text",
+     "name": "t35",
+     "label": "sign up",
+     "default": "sign up"
+    },
+    {
+     "type": "text",
+     "name": "t36",
+     "label": "Enhanced 64",
+     "default": "Enhanced 64"
+    },
+    {
+     "type": "text",
+     "name": "t37",
+     "label": "Intel Xeon 12-Core 24-Thread",
+     "default": "Intel Xeon 12-Core 24-Thread"
+    },
+    {
+     "type": "text",
+     "name": "t38",
+     "label": "64 GB",
+     "default": "64 GB"
+    },
+    {
+     "type": "text",
+     "name": "t39",
+     "label": "2 TB HDD",
+     "default": "2 TB HDD"
+    },
+    {
+     "type": "text",
+     "name": "t40",
+     "label": "$899.00/mo",
+     "default": "$899.00/mo"
+    },
+    {
+     "type": "text",
+     "name": "t41",
+     "label": "sign up",
+     "default": "sign up"
+    },
+    {
+     "type": "text",
+     "name": "t42",
+     "label": "Enhanced SSD 16",
+     "default": "Enhanced SSD 16"
+    },
+    {
+     "type": "text",
+     "name": "t43",
+     "label": "Intel Xeon 12-Core 24-Thread",
+     "default": "Intel Xeon 12-Core 24-Thread"
+    },
+    {
+     "type": "text",
+     "name": "t44",
+     "label": "16 GB",
+     "default": "16 GB"
+    },
+    {
+     "type": "text",
+     "name": "t45",
+     "label": "240 GB SSD",
+     "default": "240 GB SSD"
+    },
+    {
+     "type": "text",
+     "name": "t46",
+     "label": "$499.00/mo",
+     "default": "$499.00/mo"
+    },
+    {
+     "type": "text",
+     "name": "t47",
+     "label": "sign up",
+     "default": "sign up"
+    },
+    {
+     "type": "text",
+     "name": "t48",
+     "label": "Enhanced SSD 64",
+     "default": "Enhanced SSD 64"
+    },
+    {
+     "type": "text",
+     "name": "t49",
+     "label": "Intel Xeon 12-Core 24-Thread",
+     "default": "Intel Xeon 12-Core 24-Thread"
+    },
+    {
+     "type": "text",
+     "name": "t50",
+     "label": "64 GB",
+     "default": "64 GB"
+    },
+    {
+     "type": "text",
+     "name": "t51",
+     "label": "240 GB SSD",
+     "default": "240 GB SSD"
+    },
+    {
+     "type": "text",
+     "name": "t52",
+     "label": "$599.00/mo",
+     "default": "$599.00/mo"
+    },
+    {
+     "type": "text",
+     "name": "t53",
+     "label": "sign up",
+     "default": "sign up"
+    }
+   ]
+  },
+  "hosting_feature_area": {
+   "label": "Hosting Feature Area",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Dedicated Hosting Features Matter to Your Succe…",
+     "default": "Dedicated Hosting Features Matter to Your Success"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Extreme Performance",
+     "default": "Extreme Performance"
+    },
+    {
+     "type": "textarea",
+     "name": "t3",
+     "label": "Dedicated servers from Hostixe use the best hard…",
+     "default": "Dedicated servers from Hostixe use the best hardware and software available to ensure and always fast."
+    },
+    {
+     "type": "image",
+     "name": "i4",
+     "label": "Image: server.svg",
+     "default": "assets/images/feature/dedicated/server.svg"
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": "Use your server resources how you want without…",
+     "default": "Use your server resources how you want without having to share."
+    },
+    {
+     "type": "image",
+     "name": "i6",
+     "label": "Image: ram.svg",
+     "default": "assets/images/feature/dedicated/ram.svg"
+    },
+    {
+     "type": "text",
+     "name": "t7",
+     "label": "Use your server resources how you want without…",
+     "default": "Use your server resources how you want without having to share."
+    },
+    {
+     "type": "image",
+     "name": "i8",
+     "label": "Image: support.svg",
+     "default": "assets/images/feature/dedicated/support.svg"
+    },
+    {
+     "type": "text",
+     "name": "t9",
+     "label": "Use your server resources how you want without…",
+     "default": "Use your server resources how you want without having to share."
+    },
+    {
+     "type": "image",
+     "name": "i10",
+     "label": "Image: image-1.png",
+     "default": "assets/images/feature/dedicated/image-1.png"
+    },
+    {
+     "type": "text",
+     "name": "t11",
+     "label": "SEO Score",
+     "default": "SEO Score"
+    },
+    {
+     "type": "text",
+     "name": "t12",
+     "label": "99",
+     "default": "99"
+    },
+    {
+     "type": "text",
+     "name": "t13",
+     "label": "performance",
+     "default": "performance"
+    },
+    {
+     "type": "text",
+     "name": "t14",
+     "label": "100",
+     "default": "100"
+    },
+    {
+     "type": "image",
+     "name": "i15",
+     "label": "Image: image-2.png",
+     "default": "assets/images/feature/dedicated/image-2.png"
+    },
+    {
+     "type": "image",
+     "name": "i16",
+     "label": "Image: email.svg",
+     "default": "assets/images/feature/dedicated/email.svg"
+    },
+    {
+     "type": "text",
+     "name": "t17",
+     "label": "Hostixe Mail",
+     "default": "Hostixe Mail"
+    },
+    {
+     "type": "text",
+     "name": "t18",
+     "label": "Shared Unlimited hosting Plan Comes with unlimi…",
+     "default": "Shared Unlimited hosting Plan Comes with unlimited Free Email addresses."
+    },
+    {
+     "type": "text",
+     "name": "t19",
+     "label": "Intuitive Management",
+     "default": "Intuitive Management"
+    },
+    {
+     "type": "textarea",
+     "name": "t20",
+     "label": "Dedicated servers from Hostixe use the best hard…",
+     "default": "Dedicated servers from Hostixe use the best hardware and software available to ensure and always fast."
+    },
+    {
+     "type": "image",
+     "name": "i21",
+     "label": "Image: server.svg",
+     "default": "assets/images/feature/dedicated/server.svg"
+    },
+    {
+     "type": "text",
+     "name": "t22",
+     "label": "Use your server resources how you want without…",
+     "default": "Use your server resources how you want without having to share."
+    },
+    {
+     "type": "image",
+     "name": "i23",
+     "label": "Image: ram.svg",
+     "default": "assets/images/feature/dedicated/ram.svg"
+    },
+    {
+     "type": "text",
+     "name": "t24",
+     "label": "Use your server resources how you want without…",
+     "default": "Use your server resources how you want without having to share."
+    },
+    {
+     "type": "image",
+     "name": "i25",
+     "label": "Image: support.svg",
+     "default": "assets/images/feature/dedicated/support.svg"
+    },
+    {
+     "type": "text",
+     "name": "t26",
+     "label": "Use your server resources how you want without…",
+     "default": "Use your server resources how you want without having to share."
+    }
+   ]
+  },
+  "hostie_quick_feature": {
+   "label": "Hostixe Quick Feature",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Included with Every Dedicated Hosting Plan",
+     "default": "Included with Every Dedicated Hosting Plan"
+    },
+    {
+     "type": "textarea",
+     "name": "t2",
+     "label": "Own your virtual presence with the power of Hos…",
+     "default": "Own your virtual presence with the power of Hostixe with 1.5 million websites already under our care,"
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "Security, & Updates",
+     "default": "Security, & Updates"
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "If your website is slow or down then you losing…",
+     "default": "If your website is slow or down then you losing customers."
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": "RAM & storage",
+     "default": "RAM & storage"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "If your website is slow or down then you losing…",
+     "default": "If your website is slow or down then you losing customers."
+    },
+    {
+     "type": "text",
+     "name": "t7",
+     "label": "Quick & easy",
+     "default": "Quick & easy"
+    },
+    {
+     "type": "text",
+     "name": "t8",
+     "label": "If your website is slow or down then you losing…",
+     "default": "If your website is slow or down then you losing customers."
+    },
+    {
+     "type": "text",
+     "name": "t9",
+     "label": "Unlimited bandwidth",
+     "default": "Unlimited bandwidth"
+    },
+    {
+     "type": "text",
+     "name": "t10",
+     "label": "If your website is slow or down then you losing…",
+     "default": "If your website is slow or down then you losing customers."
+    },
+    {
+     "type": "text",
+     "name": "t11",
+     "label": "SSDs, email & SSL",
+     "default": "SSDs, email & SSL"
+    },
+    {
+     "type": "text",
+     "name": "t12",
+     "label": "If your website is slow or down then you losing…",
+     "default": "If your website is slow or down then you losing customers."
+    },
+    {
+     "type": "text",
+     "name": "t13",
+     "label": "PHP7/Perl/Python",
+     "default": "PHP7/Perl/Python"
+    },
+    {
+     "type": "text",
+     "name": "t14",
+     "label": "If your website is slow or down then you losing…",
+     "default": "If your website is slow or down then you losing customers."
+    }
+   ]
+  },
+  "hostie_client_feedback_area": {
+   "label": "Hostixe Client Feedback Area",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Our Client Feedback",
+     "default": "Our Client Feedback"
+    },
+    {
+     "type": "textarea",
+     "name": "t2",
+     "label": "We’re honored and humbled by the great feedback…",
+     "default": "We’re honored and humbled by the great feedback we receive from our customers on a daily basis."
+    },
+    {
+     "type": "textarea",
+     "name": "t3",
+     "label": "I am using Digital Ocean Plan in Cloud ways and…",
+     "default": "I am using Digital Ocean Plan in Cloud ways and I can confirm it is very good. Also, additional the backup with my hosting is awesome too."
+    },
+    {
+     "type": "image",
+     "name": "i4",
+     "label": "Image: author__one.png",
+     "default": "assets/images/author/author__one.png"
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": "Zayed Khan",
+     "default": "Zayed Khan"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "Managing Director",
+     "default": "Managing Director"
+    },
+    {
+     "type": "textarea",
+     "name": "t7",
+     "label": "I am using Digital Ocean Plan in Cloud ways and…",
+     "default": "I am using Digital Ocean Plan in Cloud ways and I can confirm it is very good. Also, additional the backup with my hosting is awesome too."
+    },
+    {
+     "type": "image",
+     "name": "i8",
+     "label": "Image: author__two.png",
+     "default": "assets/images/author/author__two.png"
+    },
+    {
+     "type": "text",
+     "name": "t9",
+     "label": "Rubel Hossen",
+     "default": "Rubel Hossen"
+    },
+    {
+     "type": "text",
+     "name": "t10",
+     "label": "Web Developer",
+     "default": "Web Developer"
+    },
+    {
+     "type": "textarea",
+     "name": "t11",
+     "label": "I am using Digital Ocean Plan in Cloud ways and…",
+     "default": "I am using Digital Ocean Plan in Cloud ways and I can confirm it is very good. Also, additional the backup with my hosting is awesome too."
+    },
+    {
+     "type": "image",
+     "name": "i12",
+     "label": "Image: author__three.png",
+     "default": "assets/images/author/author__three.png"
+    },
+    {
+     "type": "text",
+     "name": "t13",
+     "label": "Ashique Mahmud",
+     "default": "Ashique Mahmud"
+    },
+    {
+     "type": "text",
+     "name": "t14",
+     "label": "Managing Director",
+     "default": "Managing Director"
+    },
+    {
+     "type": "textarea",
+     "name": "t15",
+     "label": "I am using Digital Ocean Plan in Cloud ways and…",
+     "default": "I am using Digital Ocean Plan in Cloud ways and I can confirm it is very good. Also, additional the backup with my hosting is awesome too."
+    },
+    {
+     "type": "image",
+     "name": "i16",
+     "label": "Image: author__four.png",
+     "default": "assets/images/author/author__four.png"
+    },
+    {
+     "type": "text",
+     "name": "t17",
+     "label": "Samira Khan",
+     "default": "Samira Khan"
+    },
+    {
+     "type": "text",
+     "name": "t18",
+     "label": "Managing Director",
+     "default": "Managing Director"
+    }
+   ]
+  },
+  "shared_hosting_faq": {
+   "label": "Shared Hosting Faq",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Frequently asked questions",
+     "default": "Frequently asked questions"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Why buy a domain name from Hostixe?",
+     "default": "Why buy a domain name from Hostixe?"
+    },
+    {
+     "type": "textarea",
+     "name": "t3",
+     "label": "Above all else, we strive to deliver outstandin…",
+     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from Hostixe, we guarantee it will be handed over."
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "How does domain registration work?",
+     "default": "How does domain registration work?"
+    },
+    {
+     "type": "textarea",
+     "name": "t5",
+     "label": "Above all else, we strive to deliver outstandin…",
+     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from Hostixe, we guarantee it will be handed over."
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "Why is domain name registration required?",
+     "default": "Why is domain name registration required?"
+    },
+    {
+     "type": "textarea",
+     "name": "t7",
+     "label": "Above all else, we strive to deliver outstandin…",
+     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from Hostixe, we guarantee it will be handed over."
+    },
+    {
+     "type": "text",
+     "name": "t8",
+     "label": "Why is domain name registration required?",
+     "default": "Why is domain name registration required?"
+    },
+    {
+     "type": "textarea",
+     "name": "t9",
+     "label": "Above all else, we strive to deliver outstandin…",
+     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from Hostixe, we guarantee it will be handed over."
+    },
+    {
+     "type": "text",
+     "name": "t10",
+     "label": "Why is domain name registration required?",
+     "default": "Why is domain name registration required?"
+    },
+    {
+     "type": "textarea",
+     "name": "t11",
+     "label": "Above all else, we strive to deliver outstandin…",
+     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from Hostixe, we guarantee it will be handed over."
+    }
+   ]
+  },
+  "hostie_cta": {
+   "label": "Hostixe Cta",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Need help choosing a plan?",
+     "default": "Need help choosing a plan?"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Need help? We're always here for you.",
+     "default": "Need help? We're always here for you."
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "Go to Live chat Page",
+     "default": "Go to Live chat Page"
+    }
+   ]
+  }
+ }
+}

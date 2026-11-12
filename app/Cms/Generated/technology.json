@@ -1,0 +1,276 @@
+{
+ "label": "Technology",
+ "group": "Pages",
+ "sections": {
+  "seo": {
+   "label": "SEO",
+   "fields": [
+    {
+     "type": "text",
+     "name": "title",
+     "label": "Page title",
+     "default": "Support"
+    },
+    {
+     "type": "textarea",
+     "name": "description",
+     "label": "Meta description",
+     "default": ""
+    }
+   ]
+  },
+  "header_area": {
+   "label": "Header Area",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Technology",
+     "default": "Technology"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Premium Hosting Technologies",
+     "default": "Premium Hosting Technologies"
+    },
+    {
+     "type": "textarea",
+     "name": "t3",
+     "label": "Developing smart solutions in-house and adoptin…",
+     "default": "Developing smart solutions in-house and adopting the latest speed and security technologies is our passion."
+    },
+    {
+     "type": "image",
+     "name": "i4",
+     "label": "Image: banner__vps__image.svg",
+     "default": "assets/images/banner/banner__vps__image.svg"
+    },
+    {
+     "type": "image",
+     "name": "i5",
+     "label": "Image: banner__vps__image-sm1.svg",
+     "default": "assets/images/banner/banner__vps__image-sm1.svg"
+    }
+   ]
+  },
+  "cloud_feature": {
+   "label": "Cloud Feature",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "High-Performance Platform",
+     "default": "High-Performance Platform"
+    },
+    {
+     "type": "image",
+     "name": "i2",
+     "label": "Image: 1.svg",
+     "default": "assets/images/feature/cloud/1.svg"
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "Powerful Caching Technology",
+     "default": "Powerful Caching Technology"
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "All hosted sites get cached, which improves the…",
+     "default": "All hosted sites get cached, which improves their performance up to 5 times!"
+    },
+    {
+     "type": "image",
+     "name": "i5",
+     "label": "Image: php.svg",
+     "default": "assets/images/feature/cloud/php.svg"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "Ultrafast PHP Setup",
+     "default": "Ultrafast PHP Setup"
+    },
+    {
+     "type": "text",
+     "name": "t7",
+     "label": "We developed a custom PHP setup that cuts the T…",
+     "default": "We developed a custom PHP setup that cuts the TTFB (time to first byte) and makes"
+    },
+    {
+     "type": "image",
+     "name": "i8",
+     "label": "Image: sql.svg",
+     "default": "assets/images/feature/cloud/sql.svg"
+    },
+    {
+     "type": "text",
+     "name": "t9",
+     "label": "Custom MySQL Setup",
+     "default": "Custom MySQL Setup"
+    },
+    {
+     "type": "text",
+     "name": "t10",
+     "label": "If your site has outgrown the shared hosting so…",
+     "default": "If your site has outgrown the shared hosting solutions it’s time to move to the cloud."
+    },
+    {
+     "type": "image",
+     "name": "i11",
+     "label": "Image: resell.svg",
+     "default": "assets/images/feature/cloud/resell.svg"
+    },
+    {
+     "type": "text",
+     "name": "t12",
+     "label": "White-label Reselling",
+     "default": "White-label Reselling"
+    },
+    {
+     "type": "text",
+     "name": "t13",
+     "label": "If your site has outgrown the shared hosting so…",
+     "default": "If your site has outgrown the shared hosting solutions it’s time to move to the cloud."
+    },
+    {
+     "type": "image",
+     "name": "i14",
+     "label": "Image: backup.svg",
+     "default": "assets/images/feature/cloud/backup.svg"
+    },
+    {
+     "type": "text",
+     "name": "t15",
+     "label": "Automated Onsite Backups",
+     "default": "Automated Onsite Backups"
+    },
+    {
+     "type": "text",
+     "name": "t16",
+     "label": "If your site has outgrown the shared hosting so…",
+     "default": "If your site has outgrown the shared hosting solutions it’s time to move to the cloud."
+    },
+    {
+     "type": "image",
+     "name": "i17",
+     "label": "Image: speed-meter-2.svg",
+     "default": "assets/images/feature/cloud/speed-meter-2.svg"
+    },
+    {
+     "type": "text",
+     "name": "t18",
+     "label": "Top WordPress Performance",
+     "default": "Top WordPress Performance"
+    },
+    {
+     "type": "text",
+     "name": "t19",
+     "label": "If your site has outgrown the shared hosting so…",
+     "default": "If your site has outgrown the shared hosting solutions it’s time to move to the cloud."
+    }
+   ]
+  },
+  "performance_section": {
+   "label": "Performance Section",
+   "fields": [
+    {
+     "type": "image",
+     "name": "i1",
+     "label": "Image: performance.jpg",
+     "default": "assets/images/feature/performance.jpg"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "High-Performance Platform",
+     "default": "High-Performance Platform"
+    },
+    {
+     "type": "textarea",
+     "name": "t3",
+     "label": "We launched geographically distributed backups…",
+     "default": "We launched geographically distributed backups that minimize the risk of date loss and allows for fast data recovery even in case of a serious incident that may affect a whole."
+    },
+    {
+     "type": "url",
+     "name": "l4",
+     "label": "Link: /wprdpress-hosting",
+     "default": "/wprdpress-hosting"
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": "get started",
+     "default": "get started"
+    }
+   ]
+  },
+  "about_reseller_hosting": {
+   "label": "About Reseller Hosting",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Automatic Scaling on Cloud",
+     "default": "Automatic Scaling on Cloud"
+    },
+    {
+     "type": "textarea",
+     "name": "t2",
+     "label": "We develop unique technologies that facilitate…",
+     "default": "We develop unique technologies that facilitate our clients in building and managing their websites. Start with our in-house developed site control panel and go through a wide range of tools for WordPress"
+    },
+    {
+     "type": "url",
+     "name": "l3",
+     "label": "Link: /pricing",
+     "default": "/pricing"
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "View Plan",
+     "default": "View Plan"
+    },
+    {
+     "type": "image",
+     "name": "i5",
+     "label": "Image: image-1.png",
+     "default": "assets/images/about/resell/image-1.png"
+    },
+    {
+     "type": "image",
+     "name": "i6",
+     "label": "Image: scalling.jpg",
+     "default": "assets/images/feature/scalling.jpg"
+    }
+   ]
+  },
+  "hostie_cta": {
+   "label": "Hostixe Cta",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Need help choosing a plan?",
+     "default": "Need help choosing a plan?"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Need help? We're always here for you.",
+     "default": "Need help? We're always here for you."
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "Go to Live chat Page",
+     "default": "Go to Live chat Page"
+    }
+   ]
+  }
+ }
+}

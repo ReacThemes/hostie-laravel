@@ -1,0 +1,510 @@
+{
+ "label": "Pricing Package",
+ "group": "Pages",
+ "sections": {
+  "seo": {
+   "label": "SEO",
+   "fields": [
+    {
+     "type": "text",
+     "name": "title",
+     "label": "Page title",
+     "default": "Pricing Package"
+    },
+    {
+     "type": "textarea",
+     "name": "description",
+     "label": "Meta description",
+     "default": ""
+    }
+   ]
+  },
+  "header_area": {
+   "label": "Header Area",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Comparison Pricing",
+     "default": "Comparison Pricing"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Compare Hostixe Dedicated Hosting Plans",
+     "default": "Compare Hostixe Dedicated Hosting Plans"
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "24/7 Customer Support",
+     "default": "24/7 Customer Support"
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "Free Domain",
+     "default": "Free Domain"
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": "Free Website Migration",
+     "default": "Free Website Migration"
+    },
+    {
+     "type": "image",
+     "name": "i6",
+     "label": "Image: banner__pricing__image.svg",
+     "default": "assets/images/banner/pricing/banner__pricing__image.svg"
+    },
+    {
+     "type": "image",
+     "name": "i7",
+     "label": "Image: shape__star.svg",
+     "default": "assets/images/banner/pricing/shape__star.svg"
+    },
+    {
+     "type": "image",
+     "name": "i8",
+     "label": "Image: shape__dollar.svg",
+     "default": "assets/images/banner/pricing/shape__dollar.svg"
+    },
+    {
+     "type": "image",
+     "name": "i9",
+     "label": "Image: shape__dollar-2.svg",
+     "default": "assets/images/banner/pricing/shape__dollar-2.svg"
+    }
+   ]
+  },
+  "pricing_plan": {
+   "label": "Pricing Plan",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Unleash Online Growth Not Budgets.",
+     "default": "Unleash Online Growth Not Budgets."
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "shared hosting is the easiest, most economical",
+     "default": "shared hosting is the easiest, most economical"
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "monthly",
+     "default": "monthly"
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "yearly",
+     "default": "yearly"
+    },
+    {
+     "type": "image",
+     "name": "i5",
+     "label": "Image: offer__vactor.svg",
+     "default": "assets/images/pricing/offer__vactor.svg"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "20% save",
+     "default": "20% save"
+    }
+   ]
+  },
+  "pricing_plan_2": {
+   "label": "Pricing Plan",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Basic Plan",
+     "default": "Basic Plan"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Added privacy and security features",
+     "default": "Added privacy and security features"
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "Free Domain ($9.99 value)",
+     "default": "Free Domain ($9.99 value)"
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "Staging Environment",
+     "default": "Staging Environment"
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": "24/7/365 Support",
+     "default": "24/7/365 Support"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "Free Domain ($9.99 value)",
+     "default": "Free Domain ($9.99 value)"
+    },
+    {
+     "type": "text",
+     "name": "t7",
+     "label": "Price:",
+     "default": "Price:"
+    },
+    {
+     "type": "text",
+     "name": "t8",
+     "label": "12.36",
+     "default": "12.36"
+    },
+    {
+     "type": "text",
+     "name": "t9",
+     "label": "Premium Plan",
+     "default": "Premium Plan"
+    },
+    {
+     "type": "text",
+     "name": "t10",
+     "label": "Added privacy and security features",
+     "default": "Added privacy and security features"
+    },
+    {
+     "type": "text",
+     "name": "t11",
+     "label": "24/7 Real-time Monitoring",
+     "default": "24/7 Real-time Monitoring"
+    },
+    {
+     "type": "text",
+     "name": "t12",
+     "label": "Regular Security Patching",
+     "default": "Regular Security Patching"
+    },
+    {
+     "type": "text",
+     "name": "t13",
+     "label": "Unlimited Application Installation",
+     "default": "Unlimited Application Installation"
+    },
+    {
+     "type": "text",
+     "name": "t14",
+     "label": "Free Object Cache Pro",
+     "default": "Free Object Cache Pro"
+    },
+    {
+     "type": "text",
+     "name": "t15",
+     "label": "Price:",
+     "default": "Price:"
+    },
+    {
+     "type": "text",
+     "name": "t16",
+     "label": "99.36",
+     "default": "99.36"
+    },
+    {
+     "type": "text",
+     "name": "t17",
+     "label": "Cloud Startup",
+     "default": "Cloud Startup"
+    },
+    {
+     "type": "text",
+     "name": "t18",
+     "label": "Added privacy and security features",
+     "default": "Added privacy and security features"
+    },
+    {
+     "type": "text",
+     "name": "t19",
+     "label": "Free Object Cache Pro",
+     "default": "Free Object Cache Pro"
+    },
+    {
+     "type": "text",
+     "name": "t20",
+     "label": "HTTP/2 Enabled Servers",
+     "default": "HTTP/2 Enabled Servers"
+    },
+    {
+     "type": "text",
+     "name": "t21",
+     "label": "24/7/365 Support",
+     "default": "24/7/365 Support"
+    },
+    {
+     "type": "text",
+     "name": "t22",
+     "label": "Optimized With Advanced Caches",
+     "default": "Optimized With Advanced Caches"
+    },
+    {
+     "type": "text",
+     "name": "t23",
+     "label": "Price:",
+     "default": "Price:"
+    },
+    {
+     "type": "text",
+     "name": "t24",
+     "label": "55.36",
+     "default": "55.36"
+    },
+    {
+     "type": "text",
+     "name": "t25",
+     "label": "Basic Plan",
+     "default": "Basic Plan"
+    },
+    {
+     "type": "text",
+     "name": "t26",
+     "label": "Added privacy and security features",
+     "default": "Added privacy and security features"
+    },
+    {
+     "type": "text",
+     "name": "t27",
+     "label": "Free Domain ($9.99 value)",
+     "default": "Free Domain ($9.99 value)"
+    },
+    {
+     "type": "text",
+     "name": "t28",
+     "label": "Staging Environment",
+     "default": "Staging Environment"
+    },
+    {
+     "type": "text",
+     "name": "t29",
+     "label": "24/7/365 Support",
+     "default": "24/7/365 Support"
+    },
+    {
+     "type": "text",
+     "name": "t30",
+     "label": "Free Domain ($9.99 value)",
+     "default": "Free Domain ($9.99 value)"
+    },
+    {
+     "type": "text",
+     "name": "t31",
+     "label": "Price:",
+     "default": "Price:"
+    },
+    {
+     "type": "text",
+     "name": "t32",
+     "label": "144.36",
+     "default": "144.36"
+    },
+    {
+     "type": "text",
+     "name": "t33",
+     "label": "Premium Plan",
+     "default": "Premium Plan"
+    },
+    {
+     "type": "text",
+     "name": "t34",
+     "label": "Added privacy and security features",
+     "default": "Added privacy and security features"
+    },
+    {
+     "type": "text",
+     "name": "t35",
+     "label": "24/7 Real-time Monitoring",
+     "default": "24/7 Real-time Monitoring"
+    },
+    {
+     "type": "text",
+     "name": "t36",
+     "label": "Regular Security Patching",
+     "default": "Regular Security Patching"
+    },
+    {
+     "type": "text",
+     "name": "t37",
+     "label": "Unlimited Application Installation",
+     "default": "Unlimited Application Installation"
+    },
+    {
+     "type": "text",
+     "name": "t38",
+     "label": "Free Object Cache Pro",
+     "default": "Free Object Cache Pro"
+    },
+    {
+     "type": "text",
+     "name": "t39",
+     "label": "Price:",
+     "default": "Price:"
+    },
+    {
+     "type": "text",
+     "name": "t40",
+     "label": "1000.36",
+     "default": "1000.36"
+    },
+    {
+     "type": "text",
+     "name": "t41",
+     "label": "Cloud Startup",
+     "default": "Cloud Startup"
+    },
+    {
+     "type": "text",
+     "name": "t42",
+     "label": "Added privacy and security features",
+     "default": "Added privacy and security features"
+    },
+    {
+     "type": "text",
+     "name": "t43",
+     "label": "Free Object Cache Pro",
+     "default": "Free Object Cache Pro"
+    },
+    {
+     "type": "text",
+     "name": "t44",
+     "label": "HTTP/2 Enabled Servers",
+     "default": "HTTP/2 Enabled Servers"
+    },
+    {
+     "type": "text",
+     "name": "t45",
+     "label": "24/7/365 Support",
+     "default": "24/7/365 Support"
+    },
+    {
+     "type": "text",
+     "name": "t46",
+     "label": "Optimized With Advanced Caches",
+     "default": "Optimized With Advanced Caches"
+    },
+    {
+     "type": "text",
+     "name": "t47",
+     "label": "Price:",
+     "default": "Price:"
+    },
+    {
+     "type": "text",
+     "name": "t48",
+     "label": "448.36",
+     "default": "448.36"
+    }
+   ]
+  },
+  "shared_hosting_faq": {
+   "label": "Shared Hosting Faq",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Frequently asked questions",
+     "default": "Frequently asked questions"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Why buy a domain name from Hostixe?",
+     "default": "Why buy a domain name from Hostixe?"
+    },
+    {
+     "type": "textarea",
+     "name": "t3",
+     "label": "Above all else, we strive to deliver outstandin…",
+     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from Hostixe, we guarantee it will be handed over."
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "How does domain registration work?",
+     "default": "How does domain registration work?"
+    },
+    {
+     "type": "textarea",
+     "name": "t5",
+     "label": "Above all else, we strive to deliver outstandin…",
+     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from Hostixe, we guarantee it will be handed over."
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "Why is domain name registration required?",
+     "default": "Why is domain name registration required?"
+    },
+    {
+     "type": "textarea",
+     "name": "t7",
+     "label": "Above all else, we strive to deliver outstandin…",
+     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from Hostixe, we guarantee it will be handed over."
+    },
+    {
+     "type": "text",
+     "name": "t8",
+     "label": "Why is domain name registration required?",
+     "default": "Why is domain name registration required?"
+    },
+    {
+     "type": "textarea",
+     "name": "t9",
+     "label": "Above all else, we strive to deliver outstandin…",
+     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from Hostixe, we guarantee it will be handed over."
+    },
+    {
+     "type": "text",
+     "name": "t10",
+     "label": "Why is domain name registration required?",
+     "default": "Why is domain name registration required?"
+    },
+    {
+     "type": "textarea",
+     "name": "t11",
+     "label": "Above all else, we strive to deliver outstandin…",
+     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from Hostixe, we guarantee it will be handed over."
+    }
+   ]
+  },
+  "hostie_cta": {
+   "label": "Hostixe Cta",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Need help choosing a plan?",
+     "default": "Need help choosing a plan?"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Need help? We're always here for you.",
+     "default": "Need help? We're always here for you."
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "Go to Live chat Page",
+     "default": "Go to Live chat Page"
+    }
+   ]
+  }
+ }
+}

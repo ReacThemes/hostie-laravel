@@ -1,0 +1,441 @@
+{
+ "label": "Blog Grid",
+ "group": "Pages",
+ "sections": {
+  "seo": {
+   "label": "SEO",
+   "fields": [
+    {
+     "type": "text",
+     "name": "title",
+     "label": "Page title",
+     "default": "Blog Grid"
+    },
+    {
+     "type": "textarea",
+     "name": "description",
+     "label": "Meta description",
+     "default": ""
+    }
+   ]
+  },
+  "header_area": {
+   "label": "Header Area",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Blog & Article",
+     "default": "Blog & Article"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Latest News & Articale",
+     "default": "Latest News & Articale"
+    },
+    {
+     "type": "textarea",
+     "name": "t3",
+     "label": "You can also do this by logging into a server d…",
+     "default": "You can also do this by logging into a server directly, but the process requires some technical knowledge since a single mistake can break your entire site..."
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "View Details",
+     "default": "View Details"
+    },
+    {
+     "type": "image",
+     "name": "i5",
+     "label": "Image: banner__blog__image.svg",
+     "default": "assets/images/banner/banner__blog__image.svg"
+    },
+    {
+     "type": "image",
+     "name": "i6",
+     "label": "Image: banner__blog__image-sm1.svg",
+     "default": "assets/images/banner/banner__blog__image-sm1.svg"
+    },
+    {
+     "type": "image",
+     "name": "i7",
+     "label": "Image: banner__blog__image-sm2.svg",
+     "default": "assets/images/banner/banner__blog__image-sm2.svg"
+    }
+   ]
+  },
+  "hostie_latest_blog": {
+   "label": "Hostixe Latest Blog",
+   "fields": [
+    {
+     "type": "image",
+     "name": "i1",
+     "label": "Image: blog-4.png",
+     "default": "assets/images/blog/blog-4.png"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Web Hosting",
+     "default": "Web Hosting"
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "12 Oct, 2023",
+     "default": "12 Oct, 2023"
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "Expanding Horizons: Announcing the Availability…",
+     "default": "Expanding Horizons: Announcing the Availability of 13 New Data Center"
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": "Cloudways is excited to announce the addition 1…",
+     "default": "Cloudways is excited to announce the addition 16 new data centers Consisting..."
+    },
+    {
+     "type": "url",
+     "name": "l6",
+     "label": "Link: /blog-details",
+     "default": "/blog-details"
+    },
+    {
+     "type": "text",
+     "name": "t7",
+     "label": "Read More",
+     "default": "Read More"
+    },
+    {
+     "type": "image",
+     "name": "i8",
+     "label": "Image: blog-5.png",
+     "default": "assets/images/blog/blog-5.png"
+    },
+    {
+     "type": "text",
+     "name": "t9",
+     "label": "Cloud Hosting",
+     "default": "Cloud Hosting"
+    },
+    {
+     "type": "text",
+     "name": "t10",
+     "label": "12 Oct, 2023",
+     "default": "12 Oct, 2023"
+    },
+    {
+     "type": "text",
+     "name": "t11",
+     "label": "Introducing Edge Page Caching, Argo Smart Routi…",
+     "default": "Introducing Edge Page Caching, Argo Smart Routing and More"
+    },
+    {
+     "type": "text",
+     "name": "t12",
+     "label": "Cloudways is excited to announce the addition 1…",
+     "default": "Cloudways is excited to announce the addition 16 new data centers Consisting..."
+    },
+    {
+     "type": "url",
+     "name": "l13",
+     "label": "Link: /blog-details",
+     "default": "/blog-details"
+    },
+    {
+     "type": "text",
+     "name": "t14",
+     "label": "Read More",
+     "default": "Read More"
+    },
+    {
+     "type": "image",
+     "name": "i15",
+     "label": "Image: blog-12.png",
+     "default": "assets/images/blog/blog-12.png"
+    },
+    {
+     "type": "text",
+     "name": "t16",
+     "label": "Web Hosting",
+     "default": "Web Hosting"
+    },
+    {
+     "type": "text",
+     "name": "t17",
+     "label": "12 Oct, 2023",
+     "default": "12 Oct, 2023"
+    },
+    {
+     "type": "text",
+     "name": "t18",
+     "label": "Expanding Horizons: Announcing the Availability…",
+     "default": "Expanding Horizons: Announcing the Availability of 13 New Data Center"
+    },
+    {
+     "type": "text",
+     "name": "t19",
+     "label": "Cloudways is excited to announce the addition 1…",
+     "default": "Cloudways is excited to announce the addition 16 new data centers Consisting..."
+    },
+    {
+     "type": "url",
+     "name": "l20",
+     "label": "Link: /blog-details",
+     "default": "/blog-details"
+    },
+    {
+     "type": "text",
+     "name": "t21",
+     "label": "Read More",
+     "default": "Read More"
+    },
+    {
+     "type": "image",
+     "name": "i22",
+     "label": "Image: blog-13.png",
+     "default": "assets/images/blog/blog-13.png"
+    },
+    {
+     "type": "text",
+     "name": "t23",
+     "label": "Cloud Hosting",
+     "default": "Cloud Hosting"
+    },
+    {
+     "type": "text",
+     "name": "t24",
+     "label": "12 Oct, 2023",
+     "default": "12 Oct, 2023"
+    },
+    {
+     "type": "text",
+     "name": "t25",
+     "label": "Introducing Edge Page Caching, Argo Smart Routi…",
+     "default": "Introducing Edge Page Caching, Argo Smart Routing and More"
+    },
+    {
+     "type": "text",
+     "name": "t26",
+     "label": "Cloudways is excited to announce the addition 1…",
+     "default": "Cloudways is excited to announce the addition 16 new data centers Consisting..."
+    },
+    {
+     "type": "url",
+     "name": "l27",
+     "label": "Link: /blog-details",
+     "default": "/blog-details"
+    },
+    {
+     "type": "text",
+     "name": "t28",
+     "label": "Read More",
+     "default": "Read More"
+    },
+    {
+     "type": "image",
+     "name": "i29",
+     "label": "Image: blog-14.png",
+     "default": "assets/images/blog/blog-14.png"
+    },
+    {
+     "type": "text",
+     "name": "t30",
+     "label": "Web Hosting",
+     "default": "Web Hosting"
+    },
+    {
+     "type": "text",
+     "name": "t31",
+     "label": "12 Oct, 2023",
+     "default": "12 Oct, 2023"
+    },
+    {
+     "type": "text",
+     "name": "t32",
+     "label": "Expanding Horizons: Announcing the Availability…",
+     "default": "Expanding Horizons: Announcing the Availability of 13 New Data Center"
+    },
+    {
+     "type": "text",
+     "name": "t33",
+     "label": "Cloudways is excited to announce the addition 1…",
+     "default": "Cloudways is excited to announce the addition 16 new data centers Consisting..."
+    },
+    {
+     "type": "url",
+     "name": "l34",
+     "label": "Link: /blog-details",
+     "default": "/blog-details"
+    },
+    {
+     "type": "text",
+     "name": "t35",
+     "label": "Read More",
+     "default": "Read More"
+    },
+    {
+     "type": "image",
+     "name": "i36",
+     "label": "Image: blog-15.png",
+     "default": "assets/images/blog/blog-15.png"
+    },
+    {
+     "type": "text",
+     "name": "t37",
+     "label": "Cloud Hosting",
+     "default": "Cloud Hosting"
+    },
+    {
+     "type": "text",
+     "name": "t38",
+     "label": "12 Oct, 2023",
+     "default": "12 Oct, 2023"
+    },
+    {
+     "type": "text",
+     "name": "t39",
+     "label": "Introducing Edge Page Caching, Argo Smart Routi…",
+     "default": "Introducing Edge Page Caching, Argo Smart Routing and More"
+    },
+    {
+     "type": "text",
+     "name": "t40",
+     "label": "Cloudways is excited to announce the addition 1…",
+     "default": "Cloudways is excited to announce the addition 16 new data centers Consisting..."
+    },
+    {
+     "type": "url",
+     "name": "l41",
+     "label": "Link: /blog-details",
+     "default": "/blog-details"
+    },
+    {
+     "type": "text",
+     "name": "t42",
+     "label": "Read More",
+     "default": "Read More"
+    },
+    {
+     "type": "image",
+     "name": "i43",
+     "label": "Image: blog-16.png",
+     "default": "assets/images/blog/blog-16.png"
+    },
+    {
+     "type": "text",
+     "name": "t44",
+     "label": "Web Hosting",
+     "default": "Web Hosting"
+    },
+    {
+     "type": "text",
+     "name": "t45",
+     "label": "12 Oct, 2023",
+     "default": "12 Oct, 2023"
+    },
+    {
+     "type": "text",
+     "name": "t46",
+     "label": "Expanding Horizons: Announcing the Availability…",
+     "default": "Expanding Horizons: Announcing the Availability of 13 New Data Center"
+    },
+    {
+     "type": "text",
+     "name": "t47",
+     "label": "Cloudways is excited to announce the addition 1…",
+     "default": "Cloudways is excited to announce the addition 16 new data centers Consisting..."
+    },
+    {
+     "type": "url",
+     "name": "l48",
+     "label": "Link: /blog-details",
+     "default": "/blog-details"
+    },
+    {
+     "type": "text",
+     "name": "t49",
+     "label": "Read More",
+     "default": "Read More"
+    },
+    {
+     "type": "image",
+     "name": "i50",
+     "label": "Image: blog-17.png",
+     "default": "assets/images/blog/blog-17.png"
+    },
+    {
+     "type": "text",
+     "name": "t51",
+     "label": "Cloud Hosting",
+     "default": "Cloud Hosting"
+    },
+    {
+     "type": "text",
+     "name": "t52",
+     "label": "12 Oct, 2023",
+     "default": "12 Oct, 2023"
+    },
+    {
+     "type": "text",
+     "name": "t53",
+     "label": "Introducing Edge Page Caching, Argo Smart Routi…",
+     "default": "Introducing Edge Page Caching, Argo Smart Routing and More"
+    },
+    {
+     "type": "text",
+     "name": "t54",
+     "label": "Cloudways is excited to announce the addition 1…",
+     "default": "Cloudways is excited to announce the addition 16 new data centers Consisting..."
+    },
+    {
+     "type": "url",
+     "name": "l55",
+     "label": "Link: /blog-details",
+     "default": "/blog-details"
+    },
+    {
+     "type": "text",
+     "name": "t56",
+     "label": "Read More",
+     "default": "Read More"
+    },
+    {
+     "type": "text",
+     "name": "t57",
+     "label": "1",
+     "default": "1"
+    },
+    {
+     "type": "text",
+     "name": "t58",
+     "label": "2",
+     "default": "2"
+    },
+    {
+     "type": "text",
+     "name": "t59",
+     "label": "3",
+     "default": "3"
+    },
+    {
+     "type": "text",
+     "name": "t60",
+     "label": "8",
+     "default": "8"
+    },
+    {
+     "type": "text",
+     "name": "t61",
+     "label": "9",
+     "default": "9"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,324 @@
+{
+ "label": "Domain Registration",
+ "group": "Domain Pages",
+ "sections": {
+  "seo": {
+   "label": "SEO",
+   "fields": [
+    {
+     "type": "text",
+     "name": "title",
+     "label": "Page title",
+     "default": "Domain Registration"
+    },
+    {
+     "type": "textarea",
+     "name": "description",
+     "label": "Meta description",
+     "default": ""
+    }
+   ]
+  },
+  "hero_banner_one": {
+   "label": "Hero Banner One",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Register Your Domain",
+     "default": "Register Your Domain"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Enter the domain that you would like to transfe…",
+     "default": "Enter the domain that you would like to transfer to Hostixe"
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "Placeholder: find your domain name",
+     "default": "find your domain name"
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": ".com",
+     "default": ".com"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": ".net",
+     "default": ".net"
+    },
+    {
+     "type": "text",
+     "name": "t7",
+     "label": ".love",
+     "default": ".love"
+    },
+    {
+     "type": "text",
+     "name": "t8",
+     "label": ".pw",
+     "default": ".pw"
+    },
+    {
+     "type": "text",
+     "name": "t9",
+     "label": ".org",
+     "default": ".org"
+    },
+    {
+     "type": "text",
+     "name": "t10",
+     "label": ".org",
+     "default": ".org"
+    },
+    {
+     "type": "text",
+     "name": "t11",
+     "label": ".info",
+     "default": ".info"
+    },
+    {
+     "type": "text",
+     "name": "t12",
+     "label": ".info",
+     "default": ".info"
+    },
+    {
+     "type": "text",
+     "name": "t13",
+     "label": ".xyz",
+     "default": ".xyz"
+    },
+    {
+     "type": "text",
+     "name": "t14",
+     "label": "Search",
+     "default": "Search"
+    },
+    {
+     "type": "text",
+     "name": "t15",
+     "label": "Looking for a new domain name?",
+     "default": "Looking for a new domain name?"
+    },
+    {
+     "type": "text",
+     "name": "t16",
+     "label": "Try domain checker",
+     "default": "Try domain checker"
+    },
+    {
+     "type": "image",
+     "name": "i17",
+     "label": "Image: banner-bg-element.svg",
+     "default": "assets/images/banner/banner-bg-element.svg"
+    }
+   ]
+  },
+  "hostie_security_announcement_section": {
+   "label": "Hostixe Security Announcement Section",
+   "fields": [
+    {
+     "type": "image",
+     "name": "i1",
+     "label": "Image: hosting__feature__two.png",
+     "default": "assets/images/hosting/hosting__feature__two.png"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "feature",
+     "default": "feature"
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "Advanced Security Features",
+     "default": "Advanced Security Features"
+    },
+    {
+     "type": "textarea",
+     "name": "t4",
+     "label": "We’ll move your first website to Cloud ways fro…",
+     "default": "We’ll move your first website to Cloud ways from any web host for without breaking your live site hosted."
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": "Get unlimited SSL security certificates",
+     "default": "Get unlimited SSL security certificates"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "Protect your website from DDoS attacks",
+     "default": "Protect your website from DDoS attacks"
+    },
+    {
+     "type": "text",
+     "name": "t7",
+     "label": "Secure your files with automatic backups.",
+     "default": "Secure your files with automatic backups."
+    },
+    {
+     "type": "url",
+     "name": "l8",
+     "label": "Link: /pricing",
+     "default": "/pricing"
+    },
+    {
+     "type": "text",
+     "name": "t9",
+     "label": "get started",
+     "default": "get started"
+    }
+   ]
+  },
+  "support_area": {
+   "label": "Support Area",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "24/7 World-Class Support",
+     "default": "24/7 World-Class Support"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Ran into trouble? Contact our Customer Success…",
+     "default": "Ran into trouble? Contact our Customer Success team any time via live chat or email."
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "Receive professional WordPress support",
+     "default": "Receive professional WordPress support"
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "Our specialists are available round",
+     "default": "Our specialists are available round"
+    },
+    {
+     "type": "url",
+     "name": "l5",
+     "label": "Link: /support",
+     "default": "/support"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "Get Support",
+     "default": "Get Support"
+    },
+    {
+     "type": "image",
+     "name": "i7",
+     "label": "Image: support__image.svg",
+     "default": "assets/images/support/support__image.svg"
+    }
+   ]
+  },
+  "shared_hosting_faq": {
+   "label": "Shared Hosting Faq",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Frequently asked questions",
+     "default": "Frequently asked questions"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "How do I transfer a domain from one host to ano…",
+     "default": "How do I transfer a domain from one host to another?"
+    },
+    {
+     "type": "textarea",
+     "name": "t3",
+     "label": "Above all else, we strive to deliver outstandin…",
+     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from Hostixe, we guarantee it will be handed over."
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "How does domain registration work?",
+     "default": "How does domain registration work?"
+    },
+    {
+     "type": "textarea",
+     "name": "t5",
+     "label": "Above all else, we strive to deliver outstandin…",
+     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from Hostixe, we guarantee it will be handed over."
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "Why is domain name registration required?",
+     "default": "Why is domain name registration required?"
+    },
+    {
+     "type": "textarea",
+     "name": "t7",
+     "label": "Above all else, we strive to deliver outstandin…",
+     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from Hostixe, we guarantee it will be handed over."
+    },
+    {
+     "type": "text",
+     "name": "t8",
+     "label": "Why is domain name registration required?",
+     "default": "Why is domain name registration required?"
+    },
+    {
+     "type": "textarea",
+     "name": "t9",
+     "label": "Above all else, we strive to deliver outstandin…",
+     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from Hostixe, we guarantee it will be handed over."
+    },
+    {
+     "type": "text",
+     "name": "t10",
+     "label": "Why is domain name registration required?",
+     "default": "Why is domain name registration required?"
+    },
+    {
+     "type": "textarea",
+     "name": "t11",
+     "label": "Above all else, we strive to deliver outstandin…",
+     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from Hostixe, we guarantee it will be handed over."
+    }
+   ]
+  },
+  "hostie_cta": {
+   "label": "Hostixe Cta",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Need help choosing a plan?",
+     "default": "Need help choosing a plan?"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Need help? We're always here for you.",
+     "default": "Need help? We're always here for you."
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "Go to Live chat Page",
+     "default": "Go to Live chat Page"
+    }
+   ]
+  }
+ }
+}

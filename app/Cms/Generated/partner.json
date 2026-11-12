@@ -1,0 +1,349 @@
+{
+ "label": "Partner",
+ "group": "Pages",
+ "sections": {
+  "seo": {
+   "label": "SEO",
+   "fields": [
+    {
+     "type": "text",
+     "name": "title",
+     "label": "Page title",
+     "default": "Partner"
+    },
+    {
+     "type": "textarea",
+     "name": "description",
+     "label": "Meta description",
+     "default": ""
+    }
+   ]
+  },
+  "header_area": {
+   "label": "Header Area",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Partner",
+     "default": "Partner"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Join Our Partner Program",
+     "default": "Join Our Partner Program"
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "Up to 20% commissions",
+     "default": "Up to 20% commissions"
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "Simple and secure access management",
+     "default": "Simple and secure access management"
+    },
+    {
+     "type": "url",
+     "name": "l5",
+     "label": "Link: /pricing",
+     "default": "/pricing"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "Start Now",
+     "default": "Start Now"
+    },
+    {
+     "type": "image",
+     "name": "i7",
+     "label": "Image: banner__partner__image.svg",
+     "default": "assets/images/banner/banner__partner__image.svg"
+    },
+    {
+     "type": "image",
+     "name": "i8",
+     "label": "Image: banner__partner__image-sm1.svg",
+     "default": "assets/images/banner/banner__partner__image-sm1.svg"
+    },
+    {
+     "type": "image",
+     "name": "i9",
+     "label": "Image: banner__partner__image-sm2.svg",
+     "default": "assets/images/banner/banner__partner__image-sm2.svg"
+    },
+    {
+     "type": "image",
+     "name": "i10",
+     "label": "Image: banner__partner__image-sm3.svg",
+     "default": "assets/images/banner/banner__partner__image-sm3.svg"
+    },
+    {
+     "type": "image",
+     "name": "i11",
+     "label": "Image: banner__partner__image-sm4.svg",
+     "default": "assets/images/banner/banner__partner__image-sm4.svg"
+    },
+    {
+     "type": "image",
+     "name": "i12",
+     "label": "Image: banner__partner__image-sm5.svg",
+     "default": "assets/images/banner/banner__partner__image-sm5.svg"
+    },
+    {
+     "type": "text",
+     "name": "t13",
+     "label": "Earn Recurring Commissions",
+     "default": "Earn Recurring Commissions"
+    },
+    {
+     "type": "text",
+     "name": "t14",
+     "label": "Powerful and Unique Tools for Your Email Inbox",
+     "default": "Powerful and Unique Tools for Your Email Inbox"
+    },
+    {
+     "type": "text",
+     "name": "t15",
+     "label": "Get up to 20% commissions per sale.",
+     "default": "Get up to 20% commissions per sale."
+    },
+    {
+     "type": "text",
+     "name": "t16",
+     "label": "Earn recurring commissions when your clients re…",
+     "default": "Earn recurring commissions when your clients renew their services."
+    },
+    {
+     "type": "image",
+     "name": "i17",
+     "label": "Image: dashboard.png",
+     "default": "assets/images/feature/dashboard.png"
+    },
+    {
+     "type": "image",
+     "name": "i18",
+     "label": "Image: dashboard2.png",
+     "default": "assets/images/feature/dashboard2.png"
+    },
+    {
+     "type": "text",
+     "name": "t19",
+     "label": "Manage All Clients in One Dashboard",
+     "default": "Manage All Clients in One Dashboard"
+    },
+    {
+     "type": "text",
+     "name": "t20",
+     "label": "View all clients and their services in one dash…",
+     "default": "View all clients and their services in one dashboard."
+    },
+    {
+     "type": "text",
+     "name": "t21",
+     "label": "Save time with bulk management. (coming soon)",
+     "default": "Save time with bulk management. (coming soon)"
+    },
+    {
+     "type": "text",
+     "name": "t22",
+     "label": "Monitor performance via client reporting tools.…",
+     "default": "Monitor performance via client reporting tools. (coming soon)"
+    },
+    {
+     "type": "text",
+     "name": "t23",
+     "label": "Use our invoicing & billing system. (coming soo…",
+     "default": "Use our invoicing & billing system. (coming soon)"
+    }
+   ]
+  },
+  "support_area": {
+   "label": "Support Area",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "24/7 World-Class Support",
+     "default": "24/7 World-Class Support"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Ran into trouble? Contact our Customer Success…",
+     "default": "Ran into trouble? Contact our Customer Success team any time via live chat or email."
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "Receive professional WordPress support",
+     "default": "Receive professional WordPress support"
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "Our specialists are available round",
+     "default": "Our specialists are available round"
+    },
+    {
+     "type": "url",
+     "name": "l5",
+     "label": "Link: /support",
+     "default": "/support"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "Get Support",
+     "default": "Get Support"
+    },
+    {
+     "type": "image",
+     "name": "i7",
+     "label": "Image: support__image.svg",
+     "default": "assets/images/support/support__image.svg"
+    }
+   ]
+  },
+  "hostie_client_feedback_area": {
+   "label": "Hostixe Client Feedback Area",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Our Client Feedback",
+     "default": "Our Client Feedback"
+    },
+    {
+     "type": "textarea",
+     "name": "t2",
+     "label": "We’re honored and humbled by the great feedback…",
+     "default": "We’re honored and humbled by the great feedback we receive from our customers on a daily basis."
+    },
+    {
+     "type": "textarea",
+     "name": "t3",
+     "label": "I am using Digital Ocean Plan in Cloud ways and…",
+     "default": "I am using Digital Ocean Plan in Cloud ways and I can confirm it is very good. Also, additional the backup with my hosting is awesome too."
+    },
+    {
+     "type": "image",
+     "name": "i4",
+     "label": "Image: author__one.png",
+     "default": "assets/images/author/author__one.png"
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": "Zayed Khan",
+     "default": "Zayed Khan"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "Managing Director",
+     "default": "Managing Director"
+    },
+    {
+     "type": "textarea",
+     "name": "t7",
+     "label": "I am using Digital Ocean Plan in Cloud ways and…",
+     "default": "I am using Digital Ocean Plan in Cloud ways and I can confirm it is very good. Also, additional the backup with my hosting is awesome too."
+    },
+    {
+     "type": "image",
+     "name": "i8",
+     "label": "Image: author__two.png",
+     "default": "assets/images/author/author__two.png"
+    },
+    {
+     "type": "text",
+     "name": "t9",
+     "label": "Rubel Hossen",
+     "default": "Rubel Hossen"
+    },
+    {
+     "type": "text",
+     "name": "t10",
+     "label": "Managing Director",
+     "default": "Managing Director"
+    },
+    {
+     "type": "textarea",
+     "name": "t11",
+     "label": "I am using Digital Ocean Plan in Cloud ways and…",
+     "default": "I am using Digital Ocean Plan in Cloud ways and I can confirm it is very good. Also, additional the backup with my hosting is awesome too."
+    },
+    {
+     "type": "image",
+     "name": "i12",
+     "label": "Image: author__three.png",
+     "default": "assets/images/author/author__three.png"
+    },
+    {
+     "type": "text",
+     "name": "t13",
+     "label": "Ahmad Eamin",
+     "default": "Ahmad Eamin"
+    },
+    {
+     "type": "text",
+     "name": "t14",
+     "label": "Managing Director",
+     "default": "Managing Director"
+    },
+    {
+     "type": "textarea",
+     "name": "t15",
+     "label": "I am using Digital Ocean Plan in Cloud ways and…",
+     "default": "I am using Digital Ocean Plan in Cloud ways and I can confirm it is very good. Also, additional the backup with my hosting is awesome too."
+    },
+    {
+     "type": "image",
+     "name": "i16",
+     "label": "Image: author__four.png",
+     "default": "assets/images/author/author__four.png"
+    },
+    {
+     "type": "text",
+     "name": "t17",
+     "label": "Samira Khan",
+     "default": "Samira Khan"
+    },
+    {
+     "type": "text",
+     "name": "t18",
+     "label": "Digital Marketer",
+     "default": "Digital Marketer"
+    }
+   ]
+  },
+  "hostie_cta": {
+   "label": "Hostixe Cta",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Need help choosing a plan?",
+     "default": "Need help choosing a plan?"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Need help? We're always here for you.",
+     "default": "Need help? We're always here for you."
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "Go to Live chat Page",
+     "default": "Go to Live chat Page"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,508 @@
+{
+ "label": "Blog List",
+ "group": "Pages",
+ "sections": {
+  "seo": {
+   "label": "SEO",
+   "fields": [
+    {
+     "type": "text",
+     "name": "title",
+     "label": "Page title",
+     "default": "Blog List"
+    },
+    {
+     "type": "textarea",
+     "name": "description",
+     "label": "Meta description",
+     "default": ""
+    }
+   ]
+  },
+  "header_area": {
+   "label": "Header Area",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Blog & Article",
+     "default": "Blog & Article"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Latest News & Articale",
+     "default": "Latest News & Articale"
+    },
+    {
+     "type": "textarea",
+     "name": "t3",
+     "label": "You can also do this by logging into a server d…",
+     "default": "You can also do this by logging into a server directly, but the process requires some technical knowledge since a single mistake can break your entire site..."
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "View Details",
+     "default": "View Details"
+    },
+    {
+     "type": "image",
+     "name": "i5",
+     "label": "Image: banner__blog__image.svg",
+     "default": "assets/images/banner/banner__blog__image.svg"
+    },
+    {
+     "type": "image",
+     "name": "i6",
+     "label": "Image: banner__blog__image-sm1.svg",
+     "default": "assets/images/banner/banner__blog__image-sm1.svg"
+    },
+    {
+     "type": "image",
+     "name": "i7",
+     "label": "Image: banner__blog__image-sm2.svg",
+     "default": "assets/images/banner/banner__blog__image-sm2.svg"
+    },
+    {
+     "type": "image",
+     "name": "i8",
+     "label": "Image: blog-list-1.png",
+     "default": "assets/images/blog/blog-list-1.png"
+    },
+    {
+     "type": "text",
+     "name": "t9",
+     "label": "By",
+     "default": "By"
+    },
+    {
+     "type": "text",
+     "name": "t10",
+     "label": "Emran Hossen",
+     "default": "Emran Hossen"
+    },
+    {
+     "type": "text",
+     "name": "t11",
+     "label": "15 Jan, 2023",
+     "default": "15 Jan, 2023"
+    },
+    {
+     "type": "text",
+     "name": "t12",
+     "label": "Web Hosting",
+     "default": "Web Hosting"
+    },
+    {
+     "type": "text",
+     "name": "t13",
+     "label": "WooCommerce vs Shopify: Ecommerce Face-off (202…",
+     "default": "WooCommerce vs Shopify: Ecommerce Face-off (2023 Comparison)"
+    },
+    {
+     "type": "textarea",
+     "name": "t14",
+     "label": "According to a newly adopted definition of citi…",
+     "default": "According to a newly adopted definition of cities proposed by the European Commission and now shared by a number of major international organizations such as the OECD, the World Bank and UN-Habitat, an estimated 75% of the world's population live in urbanized areas..."
+    },
+    {
+     "type": "url",
+     "name": "l15",
+     "label": "Link: /blog-details",
+     "default": "/blog-details"
+    },
+    {
+     "type": "text",
+     "name": "t16",
+     "label": "read more",
+     "default": "read more"
+    },
+    {
+     "type": "image",
+     "name": "i17",
+     "label": "Image: blog-list-2.png",
+     "default": "assets/images/blog/blog-list-2.png"
+    },
+    {
+     "type": "text",
+     "name": "t18",
+     "label": "By",
+     "default": "By"
+    },
+    {
+     "type": "text",
+     "name": "t19",
+     "label": "Emran Hossen",
+     "default": "Emran Hossen"
+    },
+    {
+     "type": "text",
+     "name": "t20",
+     "label": "15 Jan, 2023",
+     "default": "15 Jan, 2023"
+    },
+    {
+     "type": "text",
+     "name": "t21",
+     "label": "Web Hosting",
+     "default": "Web Hosting"
+    },
+    {
+     "type": "text",
+     "name": "t22",
+     "label": "How to Add Product Tags, Attributes, and Catego…",
+     "default": "How to Add Product Tags, Attributes, and Categories to WooCommerce"
+    },
+    {
+     "type": "textarea",
+     "name": "t23",
+     "label": "According to a newly adopted definition of citi…",
+     "default": "According to a newly adopted definition of cities proposed by the European Commission and now shared by a number of major international organizations such as the OECD, the World Bank and UN-Habitat, an estimated 75% of the world's population live in urbanized areas..."
+    },
+    {
+     "type": "url",
+     "name": "l24",
+     "label": "Link: /blog-details",
+     "default": "/blog-details"
+    },
+    {
+     "type": "text",
+     "name": "t25",
+     "label": "read more",
+     "default": "read more"
+    },
+    {
+     "type": "image",
+     "name": "i26",
+     "label": "Image: blog-list-3.png",
+     "default": "assets/images/blog/blog-list-3.png"
+    },
+    {
+     "type": "text",
+     "name": "t27",
+     "label": "By",
+     "default": "By"
+    },
+    {
+     "type": "text",
+     "name": "t28",
+     "label": "Emran Hossen",
+     "default": "Emran Hossen"
+    },
+    {
+     "type": "text",
+     "name": "t29",
+     "label": "15 Jan, 2023",
+     "default": "15 Jan, 2023"
+    },
+    {
+     "type": "text",
+     "name": "t30",
+     "label": "Web Hosting",
+     "default": "Web Hosting"
+    },
+    {
+     "type": "text",
+     "name": "t31",
+     "label": "Announcing the Cloud ways Cron Optimizer for Wo…",
+     "default": "Announcing the Cloud ways Cron Optimizer for WordPress"
+    },
+    {
+     "type": "textarea",
+     "name": "t32",
+     "label": "According to a newly adopted definition of citi…",
+     "default": "According to a newly adopted definition of cities proposed by the European Commission and now shared by a number of major international organizations such as the OECD, the World Bank and UN-Habitat, an estimated 75% of the world's population live in urbanized areas..."
+    },
+    {
+     "type": "url",
+     "name": "l33",
+     "label": "Link: /blog-details",
+     "default": "/blog-details"
+    },
+    {
+     "type": "text",
+     "name": "t34",
+     "label": "read more",
+     "default": "read more"
+    },
+    {
+     "type": "text",
+     "name": "t35",
+     "label": "1",
+     "default": "1"
+    },
+    {
+     "type": "text",
+     "name": "t36",
+     "label": "2",
+     "default": "2"
+    },
+    {
+     "type": "text",
+     "name": "t37",
+     "label": "3",
+     "default": "3"
+    },
+    {
+     "type": "text",
+     "name": "t38",
+     "label": "8",
+     "default": "8"
+    },
+    {
+     "type": "text",
+     "name": "t39",
+     "label": "9",
+     "default": "9"
+    },
+    {
+     "type": "text",
+     "name": "t40",
+     "label": "Placeholder: Enter Keyword",
+     "default": "Enter Keyword"
+    },
+    {
+     "type": "text",
+     "name": "t41",
+     "label": "All Services",
+     "default": "All Services"
+    },
+    {
+     "type": "text",
+     "name": "t42",
+     "label": "Space Planning",
+     "default": "Space Planning"
+    },
+    {
+     "type": "text",
+     "name": "t43",
+     "label": "Interior design",
+     "default": "Interior design"
+    },
+    {
+     "type": "text",
+     "name": "t44",
+     "label": "Remodeling Services",
+     "default": "Remodeling Services"
+    },
+    {
+     "type": "text",
+     "name": "t45",
+     "label": "Urban Planning",
+     "default": "Urban Planning"
+    },
+    {
+     "type": "text",
+     "name": "t46",
+     "label": "Kitchen Cabinet",
+     "default": "Kitchen Cabinet"
+    },
+    {
+     "type": "text",
+     "name": "t47",
+     "label": "3d Visualization",
+     "default": "3d Visualization"
+    },
+    {
+     "type": "text",
+     "name": "t48",
+     "label": "Recent Post",
+     "default": "Recent Post"
+    },
+    {
+     "type": "image",
+     "name": "i49",
+     "label": "Image: blog-recent-1.png",
+     "default": "assets/images/blog/blog-recent-1.png"
+    },
+    {
+     "type": "text",
+     "name": "t50",
+     "label": "15 Jan, 2023",
+     "default": "15 Jan, 2023"
+    },
+    {
+     "type": "text",
+     "name": "t51",
+     "label": "We would love to share a similar experience",
+     "default": "We would love to share a similar experience"
+    },
+    {
+     "type": "image",
+     "name": "i52",
+     "label": "Image: blog-recent-2.png",
+     "default": "assets/images/blog/blog-recent-2.png"
+    },
+    {
+     "type": "text",
+     "name": "t53",
+     "label": "15 Jan, 2023",
+     "default": "15 Jan, 2023"
+    },
+    {
+     "type": "text",
+     "name": "t54",
+     "label": "We would love to share a similar experience",
+     "default": "We would love to share a similar experience"
+    },
+    {
+     "type": "image",
+     "name": "i55",
+     "label": "Image: blog-recent-3.png",
+     "default": "assets/images/blog/blog-recent-3.png"
+    },
+    {
+     "type": "text",
+     "name": "t56",
+     "label": "15 Jan, 2023",
+     "default": "15 Jan, 2023"
+    },
+    {
+     "type": "text",
+     "name": "t57",
+     "label": "We would love to share a similar experience",
+     "default": "We would love to share a similar experience"
+    },
+    {
+     "type": "text",
+     "name": "t58",
+     "label": "Gallery Post",
+     "default": "Gallery Post"
+    },
+    {
+     "type": "url",
+     "name": "l59",
+     "label": "Link: /blog-details",
+     "default": "/blog-details"
+    },
+    {
+     "type": "image",
+     "name": "i60",
+     "label": "Image: gallery-post-1.png",
+     "default": "assets/images/blog/gallery-post-1.png"
+    },
+    {
+     "type": "url",
+     "name": "l61",
+     "label": "Link: /blog-details",
+     "default": "/blog-details"
+    },
+    {
+     "type": "image",
+     "name": "i62",
+     "label": "Image: gallery-post-2.png",
+     "default": "assets/images/blog/gallery-post-2.png"
+    },
+    {
+     "type": "url",
+     "name": "l63",
+     "label": "Link: /blog-details",
+     "default": "/blog-details"
+    },
+    {
+     "type": "image",
+     "name": "i64",
+     "label": "Image: gallery-post-3.png",
+     "default": "assets/images/blog/gallery-post-3.png"
+    },
+    {
+     "type": "url",
+     "name": "l65",
+     "label": "Link: /blog-details",
+     "default": "/blog-details"
+    },
+    {
+     "type": "image",
+     "name": "i66",
+     "label": "Image: gallery-post-4.png",
+     "default": "assets/images/blog/gallery-post-4.png"
+    },
+    {
+     "type": "url",
+     "name": "l67",
+     "label": "Link: /blog-details",
+     "default": "/blog-details"
+    },
+    {
+     "type": "image",
+     "name": "i68",
+     "label": "Image: gallery-post-5.png",
+     "default": "assets/images/blog/gallery-post-5.png"
+    },
+    {
+     "type": "url",
+     "name": "l69",
+     "label": "Link: /blog-details",
+     "default": "/blog-details"
+    },
+    {
+     "type": "image",
+     "name": "i70",
+     "label": "Image: gallery-post-6.png",
+     "default": "assets/images/blog/gallery-post-6.png"
+    },
+    {
+     "type": "text",
+     "name": "t71",
+     "label": "popular tags",
+     "default": "popular tags"
+    },
+    {
+     "type": "text",
+     "name": "t72",
+     "label": "service",
+     "default": "service"
+    },
+    {
+     "type": "text",
+     "name": "t73",
+     "label": "Business",
+     "default": "Business"
+    },
+    {
+     "type": "text",
+     "name": "t74",
+     "label": "Growth",
+     "default": "Growth"
+    },
+    {
+     "type": "text",
+     "name": "t75",
+     "label": "Kitchen",
+     "default": "Kitchen"
+    },
+    {
+     "type": "text",
+     "name": "t76",
+     "label": "Interior Design",
+     "default": "Interior Design"
+    },
+    {
+     "type": "text",
+     "name": "t77",
+     "label": "Solution",
+     "default": "Solution"
+    },
+    {
+     "type": "text",
+     "name": "t78",
+     "label": "Urban",
+     "default": "Urban"
+    },
+    {
+     "type": "text",
+     "name": "t79",
+     "label": "Buildings",
+     "default": "Buildings"
+    },
+    {
+     "type": "text",
+     "name": "t80",
+     "label": "Architecture",
+     "default": "Architecture"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,237 @@
+{
+ "label": "Contact",
+ "group": "Pages",
+ "sections": {
+  "seo": {
+   "label": "SEO",
+   "fields": [
+    {
+     "type": "text",
+     "name": "title",
+     "label": "Page title",
+     "default": "Contact"
+    },
+    {
+     "type": "textarea",
+     "name": "description",
+     "label": "Meta description",
+     "default": ""
+    }
+   ]
+  },
+  "header_area": {
+   "label": "Header Area",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Blog & Article",
+     "default": "Blog & Article"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Contact Us",
+     "default": "Contact Us"
+    },
+    {
+     "type": "textarea",
+     "name": "t3",
+     "label": "You can also do this by logging into a server d…",
+     "default": "You can also do this by logging into a server directly, but the process requires some technical knowledge since a single mistake can break your entire site..."
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "View Details",
+     "default": "View Details"
+    },
+    {
+     "type": "image",
+     "name": "i5",
+     "label": "Image: banner__contact__image.svg",
+     "default": "assets/images/banner/banner__contact__image.svg"
+    },
+    {
+     "type": "image",
+     "name": "i6",
+     "label": "Image: banner__contact__image-sm1.svg",
+     "default": "assets/images/banner/banner__contact__image-sm1.svg"
+    },
+    {
+     "type": "image",
+     "name": "i7",
+     "label": "Image: banner__contact__image-sm2.svg",
+     "default": "assets/images/banner/banner__contact__image-sm2.svg"
+    },
+    {
+     "type": "image",
+     "name": "i8",
+     "label": "Image: banner__contact__image-sm3.svg",
+     "default": "assets/images/banner/banner__contact__image-sm3.svg"
+    },
+    {
+     "type": "image",
+     "name": "i9",
+     "label": "Image: banner__contact__image-sm4.svg",
+     "default": "assets/images/banner/banner__contact__image-sm4.svg"
+    }
+   ]
+  },
+  "contact_start": {
+   "label": "Contact Start",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "123 Main Street, New York, AV 10013",
+     "default": "123 Main Street, New York, AV 10013"
+    },
+    {
+     "type": "url",
+     "name": "l2",
+     "label": "Link: mailto:info@hostie.com",
+     "default": "mailto:info@hostie.com"
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "info@hostie.com",
+     "default": "info@hostie.com"
+    },
+    {
+     "type": "url",
+     "name": "l4",
+     "label": "Link: mailto:support@hostie.com",
+     "default": "mailto:support@hostie.com"
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": "support@hostie.com",
+     "default": "support@hostie.com"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "(555) 123-4567",
+     "default": "(555) 123-4567"
+    },
+    {
+     "type": "text",
+     "name": "t7",
+     "label": "(111) 125- 42174",
+     "default": "(111) 125- 42174"
+    },
+    {
+     "type": "text",
+     "name": "t8",
+     "label": "Mon-Fri: 9 AM – 6 PM Saturday: 9 AM – 4 PM",
+     "default": "Mon-Fri: 9 AM – 6 PM Saturday: 9 AM – 4 PM"
+    },
+    {
+     "type": "image",
+     "name": "i9",
+     "label": "Image: contact-form.png",
+     "default": "assets/images/contact/contact-form.png"
+    },
+    {
+     "type": "text",
+     "name": "t10",
+     "label": "Ask a Question",
+     "default": "Ask a Question"
+    },
+    {
+     "type": "textarea",
+     "name": "t11",
+     "label": "Schedule a call today and one of our experts to…",
+     "default": "Schedule a call today and one of our experts to help you decide which service is ideal for your business and budget."
+    },
+    {
+     "type": "image",
+     "name": "i12",
+     "label": "Image: contact__animated__arrow.svg",
+     "default": "assets/images/contact/contact__animated__arrow.svg"
+    },
+    {
+     "type": "text",
+     "name": "t13",
+     "label": "Send a message",
+     "default": "Send a message"
+    },
+    {
+     "type": "text",
+     "name": "t14",
+     "label": "Placeholder: what is your name?",
+     "default": "what is your name?"
+    },
+    {
+     "type": "text",
+     "name": "t15",
+     "label": "Placeholder: Email Address",
+     "default": "Email Address"
+    },
+    {
+     "type": "text",
+     "name": "t16",
+     "label": "Placeholder: Phone Number",
+     "default": "Phone Number"
+    },
+    {
+     "type": "text",
+     "name": "t17",
+     "label": "Select a state",
+     "default": "Select a state"
+    },
+    {
+     "type": "text",
+     "name": "t18",
+     "label": "Bangladesh",
+     "default": "Bangladesh"
+    },
+    {
+     "type": "text",
+     "name": "t19",
+     "label": "India",
+     "default": "India"
+    },
+    {
+     "type": "text",
+     "name": "t20",
+     "label": "Pakistan",
+     "default": "Pakistan"
+    },
+    {
+     "type": "text",
+     "name": "t21",
+     "label": "Nepal",
+     "default": "Nepal"
+    },
+    {
+     "type": "text",
+     "name": "t22",
+     "label": "Maldives",
+     "default": "Maldives"
+    },
+    {
+     "type": "text",
+     "name": "t23",
+     "label": "Placeholder: A brief description about your cons…",
+     "default": "A brief description about your consultation"
+    },
+    {
+     "type": "textarea",
+     "name": "t24",
+     "label": "By submitting your information you provide writ…",
+     "default": "By submitting your information you provide written consent to Hostixe and its family of brands contacting you."
+    },
+    {
+     "type": "text",
+     "name": "t25",
+     "label": "Submit Now",
+     "default": "Submit Now"
+    }
+   ]
+  }
+ }
+}

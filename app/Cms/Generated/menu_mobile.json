@@ -1,0 +1,35 @@
+{
+ "label": "Mobile Menu - social icons",
+ "group": "Menus",
+ "sections": {
+  "top": {
+   "label": "All items",
+   "fields": [
+    {
+     "type": "url",
+     "name": "l93",
+     "label": "Link: https://www.linkedin.com",
+     "default": "https://www.linkedin.com"
+    },
+    {
+     "type": "url",
+     "name": "l94",
+     "label": "Link: https://www.x.com",
+     "default": "https://www.x.com"
+    },
+    {
+     "type": "url",
+     "name": "l95",
+     "label": "Link: https://www.youtube.com",
+     "default": "https://www.youtube.com"
+    },
+    {
+     "type": "url",
+     "name": "l96",
+     "label": "Link: https://www.facebook.com",
+     "default": "https://www.facebook.com"
+    }
+   ]
+  }
+ }
+}

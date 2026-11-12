@@ -1,0 +1,64 @@
+{
+ "label": "Maintenance",
+ "group": "Pages",
+ "sections": {
+  "seo": {
+   "label": "SEO",
+   "fields": [
+    {
+     "type": "text",
+     "name": "title",
+     "label": "Page title",
+     "default": "Knowledgebase"
+    },
+    {
+     "type": "textarea",
+     "name": "description",
+     "label": "Meta description",
+     "default": ""
+    }
+   ]
+  },
+  "top": {
+   "label": "Top of page",
+   "fields": [
+    {
+     "type": "image",
+     "name": "i1",
+     "label": "Image: maintenance.svg",
+     "default": "assets/images/maintenance.svg"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Server is Under Maintenance",
+     "default": "Server is Under Maintenance"
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "We're sorry, the page you requested could not b…",
+     "default": "We're sorry, the page you requested could not be found"
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "please go back to the homepage",
+     "default": "please go back to the homepage"
+    },
+    {
+     "type": "url",
+     "name": "l5",
+     "label": "Link: /",
+     "default": "/"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "Back to Home",
+     "default": "Back to Home"
+    }
+   ]
+  }
+ }
+}

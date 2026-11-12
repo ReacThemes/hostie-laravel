@@ -1,0 +1,669 @@
+{
+ "label": "About",
+ "group": "Pages",
+ "sections": {
+  "seo": {
+   "label": "SEO",
+   "fields": [
+    {
+     "type": "text",
+     "name": "title",
+     "label": "Page title",
+     "default": "About"
+    },
+    {
+     "type": "textarea",
+     "name": "description",
+     "label": "Meta description",
+     "default": ""
+    }
+   ]
+  },
+  "header_area": {
+   "label": "Header Area",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "About Hostixe",
+     "default": "About Hostixe"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "A Unique Team Behind Your Online Success",
+     "default": "A Unique Team Behind Your Online Success"
+    },
+    {
+     "type": "textarea",
+     "name": "t3",
+     "label": "What makes Site Ground unique is our extraordin…",
+     "default": "What makes Site Ground unique is our extraordinary team of individuals who put their passion."
+    },
+    {
+     "type": "url",
+     "name": "l4",
+     "label": "Link: /pricing-comparision",
+     "default": "/pricing-comparision"
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": "View Plan",
+     "default": "View Plan"
+    },
+    {
+     "type": "url",
+     "name": "l6",
+     "label": "Link: /pricing",
+     "default": "/pricing"
+    },
+    {
+     "type": "text",
+     "name": "t7",
+     "label": "Starting @ $10.00/mo",
+     "default": "Starting @ $10.00/mo"
+    },
+    {
+     "type": "image",
+     "name": "i8",
+     "label": "Image: banner-hero-about.png",
+     "default": "assets/images/banner/banner-hero-about.png"
+    }
+   ]
+  },
+  "about_reseller_hosting": {
+   "label": "About Reseller Hosting",
+   "fields": [
+    {
+     "type": "image",
+     "name": "i1",
+     "label": "Image: image-1.png",
+     "default": "assets/images/about/resell/image-1.png"
+    },
+    {
+     "type": "image",
+     "name": "i2",
+     "label": "Image: image-2.png",
+     "default": "assets/images/about/resell/image-2.png"
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "About Reseller Hosting",
+     "default": "About Reseller Hosting"
+    },
+    {
+     "type": "textarea",
+     "name": "t4",
+     "label": "Our Reseller Plans let you start your own Hosti…",
+     "default": "Our Reseller Plans let you start your own Hosting Business by selling our white-labeled products."
+    },
+    {
+     "type": "image",
+     "name": "i5",
+     "label": "Image: support.svg",
+     "default": "assets/images/about/resell/support.svg"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "24/7 Guru Support",
+     "default": "24/7 Guru Support"
+    },
+    {
+     "type": "text",
+     "name": "t7",
+     "label": "Our custom control panel to use and removes the…",
+     "default": "Our custom control panel to use and removes the headache"
+    },
+    {
+     "type": "image",
+     "name": "i8",
+     "label": "Image: speed-meter.svg",
+     "default": "assets/images/about/resell/speed-meter.svg"
+    },
+    {
+     "type": "text",
+     "name": "t9",
+     "label": "Up To 20X Faster Turbo",
+     "default": "Up To 20X Faster Turbo"
+    },
+    {
+     "type": "text",
+     "name": "t10",
+     "label": "Our custom control panel to use and removes the…",
+     "default": "Our custom control panel to use and removes the headache"
+    },
+    {
+     "type": "url",
+     "name": "l11",
+     "label": "Link: /pricing",
+     "default": "/pricing"
+    },
+    {
+     "type": "text",
+     "name": "t12",
+     "label": "View Plan",
+     "default": "View Plan"
+    }
+   ]
+  },
+  "about_reseller_hosting_2": {
+   "label": "About Reseller Hosting",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "We invest in our employees’ happiness.",
+     "default": "We invest in our employees’ happiness."
+    },
+    {
+     "type": "textarea",
+     "name": "t2",
+     "label": "Happy people are eager to grow and make the imp…",
+     "default": "Happy people are eager to grow and make the impossible possible That's why we invest in our employees' happiness."
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "Unlimited MySQL Databases",
+     "default": "Unlimited MySQL Databases"
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "Full Unix Shell",
+     "default": "Full Unix Shell"
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": "Reseller & Sub Accounts",
+     "default": "Reseller & Sub Accounts"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "IPv6 Support",
+     "default": "IPv6 Support"
+    },
+    {
+     "type": "text",
+     "name": "t7",
+     "label": "Hostixe Control Panel",
+     "default": "Hostixe Control Panel"
+    },
+    {
+     "type": "text",
+     "name": "t8",
+     "label": "Access to Raw Log Files",
+     "default": "Access to Raw Log Files"
+    },
+    {
+     "type": "text",
+     "name": "t9",
+     "label": "Secure Shell (SSH) Access",
+     "default": "Secure Shell (SSH) Access"
+    },
+    {
+     "type": "text",
+     "name": "t10",
+     "label": "Unlimited SFTP Users",
+     "default": "Unlimited SFTP Users"
+    },
+    {
+     "type": "image",
+     "name": "i11",
+     "label": "Image: image-3.png",
+     "default": "assets/images/about/resell/image-3.png"
+    },
+    {
+     "type": "image",
+     "name": "i12",
+     "label": "Image: image-4.png",
+     "default": "assets/images/about/resell/image-4.png"
+    }
+   ]
+  },
+  "data_center_area": {
+   "label": "Data Center Area",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Data Centers All Around the World",
+     "default": "Data Centers All Around the World"
+    },
+    {
+     "type": "textarea",
+     "name": "t2",
+     "label": "Our web hosting, WordPress hosting, and cloud h…",
+     "default": "Our web hosting, WordPress hosting, and cloud hosting plans offer server locations in: USA, Germany Egypt , India, Chaina, Brazil, Canada, Russia, Australia and South Africa."
+    },
+    {
+     "type": "image",
+     "name": "i3",
+     "label": "Image: data__center.png",
+     "default": "assets/images/data__center.png"
+    },
+    {
+     "type": "image",
+     "name": "i4",
+     "label": "Image: flag-01.svg",
+     "default": "assets/images/flag-01.svg"
+    },
+    {
+     "type": "image",
+     "name": "i5",
+     "label": "Image: flag-02.svg",
+     "default": "assets/images/flag-02.svg"
+    },
+    {
+     "type": "image",
+     "name": "i6",
+     "label": "Image: flag-03.svg",
+     "default": "assets/images/flag-03.svg"
+    },
+    {
+     "type": "image",
+     "name": "i7",
+     "label": "Image: flag-04.svg",
+     "default": "assets/images/flag-04.svg"
+    },
+    {
+     "type": "image",
+     "name": "i8",
+     "label": "Image: flag-05.svg",
+     "default": "assets/images/flag-05.svg"
+    },
+    {
+     "type": "image",
+     "name": "i9",
+     "label": "Image: flag-06.svg",
+     "default": "assets/images/flag-06.svg"
+    },
+    {
+     "type": "image",
+     "name": "i10",
+     "label": "Image: flag-07.svg",
+     "default": "assets/images/flag-07.svg"
+    },
+    {
+     "type": "image",
+     "name": "i11",
+     "label": "Image: flag-08.svg",
+     "default": "assets/images/flag-08.svg"
+    },
+    {
+     "type": "image",
+     "name": "i12",
+     "label": "Image: flag-09.svg",
+     "default": "assets/images/flag-09.svg"
+    },
+    {
+     "type": "image",
+     "name": "i13",
+     "label": "Image: flag-10.svg",
+     "default": "assets/images/flag-10.svg"
+    }
+   ]
+  },
+  "counter_up_area": {
+   "label": "Counter Up Area",
+   "fields": [
+    {
+     "type": "image",
+     "name": "i1",
+     "label": "Image: counter-01.svg",
+     "default": "assets/images/about/counter-01.svg"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "200",
+     "default": "200"
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "People choose A2",
+     "default": "People choose A2"
+    },
+    {
+     "type": "image",
+     "name": "i4",
+     "label": "Image: counter-02.svg",
+     "default": "assets/images/about/counter-02.svg"
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": "125",
+     "default": "125"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "k",
+     "default": "k"
+    },
+    {
+     "type": "text",
+     "name": "t7",
+     "label": "Active Services helping",
+     "default": "Active Services helping"
+    },
+    {
+     "type": "image",
+     "name": "i8",
+     "label": "Image: counter-03.svg",
+     "default": "assets/images/about/counter-03.svg"
+    },
+    {
+     "type": "text",
+     "name": "t9",
+     "label": "110",
+     "default": "110"
+    },
+    {
+     "type": "text",
+     "name": "t10",
+     "label": "k",
+     "default": "k"
+    },
+    {
+     "type": "text",
+     "name": "t11",
+     "label": "People utilizing a2",
+     "default": "People utilizing a2"
+    },
+    {
+     "type": "image",
+     "name": "i12",
+     "label": "Image: counter-04.svg",
+     "default": "assets/images/about/counter-04.svg"
+    },
+    {
+     "type": "text",
+     "name": "t13",
+     "label": "17",
+     "default": "17"
+    },
+    {
+     "type": "text",
+     "name": "t14",
+     "label": "m+",
+     "default": "m+"
+    },
+    {
+     "type": "text",
+     "name": "t15",
+     "label": "Domains management",
+     "default": "Domains management"
+    }
+   ]
+  },
+  "team_area": {
+   "label": "Team Area",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Part of our team",
+     "default": "Part of our team"
+    },
+    {
+     "type": "textarea",
+     "name": "t2",
+     "label": "Over the last 19 years, Site Ground has grown t…",
+     "default": "Over the last 19 years, Site Ground has grown to more than A considerable number of our people started working"
+    },
+    {
+     "type": "image",
+     "name": "i3",
+     "label": "Image: team-01.jpg",
+     "default": "assets/images/team/team-01.jpg"
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "Jhone Doe",
+     "default": "Jhone Doe"
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": "CEO",
+     "default": "CEO"
+    },
+    {
+     "type": "image",
+     "name": "i6",
+     "label": "Image: team-02.jpg",
+     "default": "assets/images/team/team-02.jpg"
+    },
+    {
+     "type": "text",
+     "name": "t7",
+     "label": "Peterson Jefer",
+     "default": "Peterson Jefer"
+    },
+    {
+     "type": "text",
+     "name": "t8",
+     "label": "Marketing",
+     "default": "Marketing"
+    },
+    {
+     "type": "image",
+     "name": "i9",
+     "label": "Image: team-03.jpg",
+     "default": "assets/images/team/team-03.jpg"
+    },
+    {
+     "type": "text",
+     "name": "t10",
+     "label": "Machiel Anderson",
+     "default": "Machiel Anderson"
+    },
+    {
+     "type": "text",
+     "name": "t11",
+     "label": "Digital Markter",
+     "default": "Digital Markter"
+    },
+    {
+     "type": "image",
+     "name": "i12",
+     "label": "Image: team-04.jpg",
+     "default": "assets/images/team/team-04.jpg"
+    },
+    {
+     "type": "text",
+     "name": "t13",
+     "label": "Nikolay Todorov",
+     "default": "Nikolay Todorov"
+    },
+    {
+     "type": "text",
+     "name": "t14",
+     "label": "Creative Design",
+     "default": "Creative Design"
+    },
+    {
+     "type": "image",
+     "name": "i15",
+     "label": "Image: team-05.jpg",
+     "default": "assets/images/team/team-05.jpg"
+    },
+    {
+     "type": "text",
+     "name": "t16",
+     "label": "Masum Sakib",
+     "default": "Masum Sakib"
+    },
+    {
+     "type": "text",
+     "name": "t17",
+     "label": "WordPress Dev",
+     "default": "WordPress Dev"
+    },
+    {
+     "type": "image",
+     "name": "i18",
+     "label": "Image: team-06.jpg",
+     "default": "assets/images/team/team-06.jpg"
+    },
+    {
+     "type": "text",
+     "name": "t19",
+     "label": "Al Amin Bali",
+     "default": "Al Amin Bali"
+    },
+    {
+     "type": "text",
+     "name": "t20",
+     "label": "Designer",
+     "default": "Designer"
+    }
+   ]
+  },
+  "hostie_client_feedback_area": {
+   "label": "Hostixe Client Feedback Area",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Our Client Feedback",
+     "default": "Our Client Feedback"
+    },
+    {
+     "type": "textarea",
+     "name": "t2",
+     "label": "We’re honored and humbled by the great feedback…",
+     "default": "We’re honored and humbled by the great feedback we receive from our customers on a daily basis."
+    },
+    {
+     "type": "textarea",
+     "name": "t3",
+     "label": "I am using Digital Ocean Plan in Cloud ways and…",
+     "default": "I am using Digital Ocean Plan in Cloud ways and I can confirm it is very good. Also, additional the backup with my hosting is awesome too."
+    },
+    {
+     "type": "image",
+     "name": "i4",
+     "label": "Image: author__one.png",
+     "default": "assets/images/author/author__one.png"
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": "Zayed Khan",
+     "default": "Zayed Khan"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "Managing Director",
+     "default": "Managing Director"
+    },
+    {
+     "type": "textarea",
+     "name": "t7",
+     "label": "I am using Digital Ocean Plan in Cloud ways and…",
+     "default": "I am using Digital Ocean Plan in Cloud ways and I can confirm it is very good. Also, additional the backup with my hosting is awesome too."
+    },
+    {
+     "type": "image",
+     "name": "i8",
+     "label": "Image: author.png",
+     "default": "assets/images/testimonials/author.png"
+    },
+    {
+     "type": "text",
+     "name": "t9",
+     "label": "Rubel Hossen",
+     "default": "Rubel Hossen"
+    },
+    {
+     "type": "text",
+     "name": "t10",
+     "label": "Web Developer",
+     "default": "Web Developer"
+    },
+    {
+     "type": "textarea",
+     "name": "t11",
+     "label": "I am using Digital Ocean Plan in Cloud ways and…",
+     "default": "I am using Digital Ocean Plan in Cloud ways and I can confirm it is very good. Also, additional the backup with my hosting is awesome too."
+    },
+    {
+     "type": "image",
+     "name": "i12",
+     "label": "Image: author-2.png",
+     "default": "assets/images/testimonials/author-2.png"
+    },
+    {
+     "type": "text",
+     "name": "t13",
+     "label": "Rubel Khan",
+     "default": "Rubel Khan"
+    },
+    {
+     "type": "text",
+     "name": "t14",
+     "label": "Web Developer",
+     "default": "Web Developer"
+    },
+    {
+     "type": "textarea",
+     "name": "t15",
+     "label": "I am using Digital Ocean Plan in Cloud ways and…",
+     "default": "I am using Digital Ocean Plan in Cloud ways and I can confirm it is very good. Also, additional the backup with my hosting is awesome too."
+    },
+    {
+     "type": "image",
+     "name": "i16",
+     "label": "Image: author-3.png",
+     "default": "assets/images/testimonials/author-3.png"
+    },
+    {
+     "type": "text",
+     "name": "t17",
+     "label": "Samira Khan",
+     "default": "Samira Khan"
+    },
+    {
+     "type": "text",
+     "name": "t18",
+     "label": "Managing Director",
+     "default": "Managing Director"
+    }
+   ]
+  },
+  "hostie_cta": {
+   "label": "Hostixe Cta",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Need help choosing a plan?",
+     "default": "Need help choosing a plan?"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Need help? We're always here for you.",
+     "default": "Need help? We're always here for you."
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "Go to Live chat Page",
+     "default": "Go to Live chat Page"
+    }
+   ]
+  }
+ }
+}

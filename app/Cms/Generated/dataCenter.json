@@ -1,0 +1,347 @@
+{
+ "label": "Data Center",
+ "group": "Pages",
+ "sections": {
+  "seo": {
+   "label": "SEO",
+   "fields": [
+    {
+     "type": "text",
+     "name": "title",
+     "label": "Page title",
+     "default": "Data Center"
+    },
+    {
+     "type": "textarea",
+     "name": "description",
+     "label": "Meta description",
+     "default": ""
+    }
+   ]
+  },
+  "header_area": {
+   "label": "Header Area",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Data Center",
+     "default": "Data Center"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Modern And Green Data Centers",
+     "default": "Modern And Green Data Centers"
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "High redundancy & availability",
+     "default": "High redundancy & availability"
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "Fast connectivity and low latency",
+     "default": "Fast connectivity and low latency"
+    },
+    {
+     "type": "image",
+     "name": "i5",
+     "label": "Image: banner__vps__image.svg",
+     "default": "assets/images/banner/banner__vps__image.svg"
+    },
+    {
+     "type": "image",
+     "name": "i6",
+     "label": "Image: banner__vps__image-sm1.svg",
+     "default": "assets/images/banner/banner__vps__image-sm1.svg"
+    }
+   ]
+  },
+  "hostie_feature_area": {
+   "label": "Hostixe Feature Area",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Hostixe Email Key Features",
+     "default": "Hostixe Email Key Features"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Powerful and Unique Tools for Your Email Inbox",
+     "default": "Powerful and Unique Tools for Your Email Inbox"
+    },
+    {
+     "type": "image",
+     "name": "i3",
+     "label": "Image: feature-12.svg",
+     "default": "assets/images/feature/feature-12.svg"
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "High redundancy",
+     "default": "High redundancy"
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": "Maintain and access all of your accounts in one…",
+     "default": "Maintain and access all of your accounts in one place."
+    },
+    {
+     "type": "image",
+     "name": "i6",
+     "label": "Image: feature-13.svg",
+     "default": "assets/images/feature/feature-13.svg"
+    },
+    {
+     "type": "text",
+     "name": "t7",
+     "label": "Multi-layered security",
+     "default": "Multi-layered security"
+    },
+    {
+     "type": "text",
+     "name": "t8",
+     "label": "So your conversations continue no matter where…",
+     "default": "So your conversations continue no matter where you are."
+    },
+    {
+     "type": "image",
+     "name": "i9",
+     "label": "Image: feature-14.svg",
+     "default": "assets/images/feature/feature-14.svg"
+    },
+    {
+     "type": "text",
+     "name": "t10",
+     "label": "Green-friendly hosting",
+     "default": "Green-friendly hosting"
+    },
+    {
+     "type": "text",
+     "name": "t11",
+     "label": "Don't start from scratch: bring along existing…",
+     "default": "Don't start from scratch: bring along existing emails"
+    },
+    {
+     "type": "image",
+     "name": "i12",
+     "label": "Image: feature-15.svg",
+     "default": "assets/images/feature/feature-15.svg"
+    },
+    {
+     "type": "text",
+     "name": "t13",
+     "label": "Fast connectivity",
+     "default": "Fast connectivity"
+    },
+    {
+     "type": "text",
+     "name": "t14",
+     "label": "Mistakes happen and you can fix them. Undo a se…",
+     "default": "Mistakes happen and you can fix them. Undo a sent email"
+    }
+   ]
+  },
+  "cdn_network": {
+   "label": "Cdn Network",
+   "fields": [
+    {
+     "type": "image",
+     "name": "i1",
+     "label": "Image: cdn.jpg",
+     "default": "assets/images/feature/cdn.jpg"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Global CDN network",
+     "default": "Global CDN network"
+    },
+    {
+     "type": "textarea",
+     "name": "t3",
+     "label": "SiteGround customers enjoy free in-house built…",
+     "default": "SiteGround customers enjoy free in-house built CDN service that significantly speeds up the loading speed for all your site visitors across the globe With our CDN your site content is cached"
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "Our CDN locations includes Tokyo (Japan)",
+     "default": "Our CDN locations includes Tokyo (Japan)"
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": "Warsaw (Poland), Hamina (Finland), London (Engl…",
+     "default": "Warsaw (Poland), Hamina (Finland), London (England)"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "Madrid (Spain), Eemshaven (Netherlands), Paris…",
+     "default": "Madrid (Spain), Eemshaven (Netherlands), Paris (France)"
+    }
+   ]
+  },
+  "support_area": {
+   "label": "Support Area",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "24/7 World-Class Support",
+     "default": "24/7 World-Class Support"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Ran into trouble? Contact our Customer Success…",
+     "default": "Ran into trouble? Contact our Customer Success team any time via live chat or email."
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "Receive professional WordPress support",
+     "default": "Receive professional WordPress support"
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "Our specialists are available round",
+     "default": "Our specialists are available round"
+    },
+    {
+     "type": "url",
+     "name": "l5",
+     "label": "Link: /support",
+     "default": "/support"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "Get Support",
+     "default": "Get Support"
+    },
+    {
+     "type": "image",
+     "name": "i7",
+     "label": "Image: support__image.svg",
+     "default": "assets/images/support/support__image.svg"
+    }
+   ]
+  },
+  "data_center_area": {
+   "label": "Data Center Area",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Globally distributed infrastructure",
+     "default": "Globally distributed infrastructure"
+    },
+    {
+     "type": "textarea",
+     "name": "t2",
+     "label": "Our web hosting, WordPress hosting, and cloud h…",
+     "default": "Our web hosting, WordPress hosting, and cloud hosting plans offer server locations in: USA, Germany Egypt , India, Chaina, Brazil, Canada, Russia, Australia and South Africa."
+    },
+    {
+     "type": "image",
+     "name": "i3",
+     "label": "Image: data__center.png",
+     "default": "assets/images/data__center.png"
+    },
+    {
+     "type": "image",
+     "name": "i4",
+     "label": "Image: flag-01.svg",
+     "default": "assets/images/flag-01.svg"
+    },
+    {
+     "type": "image",
+     "name": "i5",
+     "label": "Image: flag-02.svg",
+     "default": "assets/images/flag-02.svg"
+    },
+    {
+     "type": "image",
+     "name": "i6",
+     "label": "Image: flag-03.svg",
+     "default": "assets/images/flag-03.svg"
+    },
+    {
+     "type": "image",
+     "name": "i7",
+     "label": "Image: flag-04.svg",
+     "default": "assets/images/flag-04.svg"
+    },
+    {
+     "type": "image",
+     "name": "i8",
+     "label": "Image: flag-05.svg",
+     "default": "assets/images/flag-05.svg"
+    },
+    {
+     "type": "image",
+     "name": "i9",
+     "label": "Image: flag-06.svg",
+     "default": "assets/images/flag-06.svg"
+    },
+    {
+     "type": "image",
+     "name": "i10",
+     "label": "Image: flag-07.svg",
+     "default": "assets/images/flag-07.svg"
+    },
+    {
+     "type": "image",
+     "name": "i11",
+     "label": "Image: flag-08.svg",
+     "default": "assets/images/flag-08.svg"
+    },
+    {
+     "type": "image",
+     "name": "i12",
+     "label": "Image: flag-09.svg",
+     "default": "assets/images/flag-09.svg"
+    },
+    {
+     "type": "image",
+     "name": "i13",
+     "label": "Image: flag-10.svg",
+     "default": "assets/images/flag-10.svg"
+    }
+   ]
+  },
+  "hostie_cta": {
+   "label": "Hostixe Cta",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Need help choosing a plan?",
+     "default": "Need help choosing a plan?"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Need help? We're always here for you.",
+     "default": "Need help? We're always here for you."
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "Go to Live chat Page",
+     "default": "Go to Live chat Page"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,161 @@
+<?php
+
+namespace App\Cms\Pages;
+
+use App\Cms\F;
+
+class GlobalPage
+{
+    public static function definition(): array
+    {
+        return [
+            'label' => 'Site Settings (Header & Footer)',
+            'icon' => 'heroicon-o-cog-6-tooth',
+            'sections' => [
+                'brand' => F::section('Brand & Logos', [
+                    F::text('site_name', 'Site name', 'Hostixe'),
+                    F::image('logo_light', 'Logo (light / on dark header)', 'assets/images/logo/logo-1.svg'),
+                    F::image('logo_dark', 'Logo (dark / on white header)', 'assets/images/logo/logo-4.svg'),
+                    F::image('footer_logo', 'Footer logo', 'assets/images/logo/footer__two__logo.svg'),
+                ]),
+
+                'menu' => F::section('Menu – New Pages', [
+                    F::text('custom_label', 'Menu title for pages you create in Custom Pages', 'More'),
+                ], 'Custom pages marked "Show in menu" appear under this menu title.'),
+
+                'seo' => F::section('SEO & Social Sharing', [
+                    F::text('site_title', 'Site title (shown before every page title)', 'Hostixe - Web Hosting'),
+                    F::textarea('description', 'Default meta description', 'Your Ultimate Solution for Web Hosting & WHMCS'),
+                    F::text('keywords', 'Meta keywords', 'Hosting, Domain, Transfer, Buy Domain, WHMCS'),
+                    F::image('og_image', 'Social sharing image', 'assets/images/banner/banner__two__shape.svg'),
+                    F::image('favicon', 'Favicon', 'assets/images/fav.png'),
+                ]),
+
+                'blog' => F::section('Blog Labels', [
+                    F::text('read_more', '"Read more" button text', 'Read More'),
+                    F::text('empty_text', 'Text when there are no posts', 'No posts found.'),
+                    F::text('search_placeholder', 'Sidebar search placeholder', 'Enter Keyword'),
+                    F::text('categories_title', 'Sidebar categories title', 'Categories'),
+                    F::text('recent_title', 'Sidebar recent posts title', 'Recent Post'),
+                    F::text('tags_title', 'Sidebar tags title', 'popular tags'),
+                ]),
+
+                'tracking' => F::section('Tracking & Scripts', [
+                    F::text('meta_pixel_id', 'Meta (Facebook) Pixel ID', '', ['regex' => '/^\d{5,20}$/', 'help' => 'Numbers only, e.g. 123456789012345']),
+                    F::text('ga4_id', 'Google Analytics 4 Measurement ID', '', ['regex' => '/^G-[A-Z0-9]{4,15}$/', 'help' => 'Looks like G-XXXXXXXXXX']),
+                    F::text('gtm_id', 'Google Tag Manager Container ID', '', ['regex' => '/^GTM-[A-Z0-9]{4,10}$/', 'help' => 'Looks like GTM-XXXXXXX. If you use Tag Manager, add GA4 / Pixel inside it and leave those fields empty to avoid counting visits twice.']),
+                    F::text('tiktok_pixel_id', 'TikTok Pixel ID', '', ['regex' => '/^[A-Z0-9]{8,32}$/', 'help' => 'Letters and numbers, e.g. C1A2B3D4E5F6G7H8']),
+                    F::textarea('head_code', 'Custom code for the <head>', '', ['rows' => 6, 'mono' => true, 'help' => 'Paste any other script here (Hotjar, Clarity, verification meta tags...). Added to every public page.']),
+                    F::textarea('body_code', 'Custom code for the end of <body>', '', ['rows' => 6, 'mono' => true, 'help' => 'Scripts that must load at the bottom of the page, such as a live chat widget.']),
+                    F::toggle('exclude_admins', 'Do not track logged-in admins', true, ['help' => 'Keeps your own visits out of the statistics while you are logged in to the admin.']),
+                    F::toggle('consent_required', 'Ask visitors for cookie consent before tracking (GDPR)', false, ['help' => 'When on, nothing above loads until the visitor clicks Accept.']),
+                    F::text('consent_text', 'Cookie banner text', 'We use cookies to understand how our website is used and to improve your experience.'),
+                    F::text('consent_accept', 'Accept button', 'Accept'),
+                    F::text('consent_decline', 'Decline button', 'Decline'),
+                ], 'Paste your tracking IDs and they load on every public page automatically. Leave a field empty to switch that tracker off. Everything is skipped inside the admin panel.'),
+
+                'email' => F::section('Email Server (SMTP)', [
+                    F::toggle('enabled', 'Use these email settings', false, ['help' => 'Off = the site uses the MAIL_ values from the .env file. Turn on after filling in your mailbox details below.']),
+                    F::text('host', 'SMTP host', '', ['help' => 'Hostinger: smtp.hostinger.com']),
+                    F::text('port', 'SMTP port', '465', ['help' => '465 for SSL, 587 for TLS']),
+                    F::select('encryption', 'Encryption', ['ssl' => 'SSL (port 465)', 'tls' => 'TLS (port 587)'], 'ssl'),
+                    F::text('username', 'Username (full email address)', ''),
+                    ['type' => 'password', 'name' => 'password', 'label' => 'Password', 'default' => '', 'help' => 'Stored encrypted. Leave blank to keep the saved password.'],
+                    F::text('from_address', 'Send emails from (address)', '', ['help' => 'Usually the same as the username.']),
+                    F::text('from_name', 'Send emails from (name)', 'Hostixe'),
+                ], 'Your mailbox details so the contact form can send email. After saving, press "Send test email" at the top of this page.'),
+
+                'whmcs' => F::section('WHMCS / Billing Connection', [
+                    F::text('base_url', 'Your WHMCS URL', 'https://portal.hostixe.com', ['help' => 'Example: https://billing.yourdomain.com  (no trailing slash needed)']),
+                    F::text('cart_path', 'Domain search / order page', 'cart.php', ['help' => 'WHMCS page that receives domain search, register and transfer requests.']),
+                    F::toggle('new_tab', 'Open WHMCS in a new tab after a search', false),
+                    F::text('login_path', 'Client login page', 'clientarea.php', ['help' => 'The site\'s Sign In link goes here.']),
+                    F::text('register_path', 'Client register page', 'register.php', ['help' => 'The site\'s Sign Up link goes here.']),
+                    F::text('reset_path', 'Forgot password page', 'pwreset.php'),
+                ], 'Every domain search, register and transfer form on the site sends visitors here. Sign In, Sign Up and Forgot password also go to your WHMCS. In any link field you can also write {whmcs}/clientarea.php to point a link at your WHMCS.'),
+
+                'header_top' => F::section('Header – Top Bar', [
+                    F::text('email', 'Email', 'contact@hostie.com'),
+                    F::text('promo_before', 'Promo text (before highlight)', 'Hosting Flash Sale: Starting at'),
+                    F::text('promo_highlight', 'Promo highlight', '$2.59/mo'),
+                    F::text('promo_after', 'Promo text (after highlight)', 'for a limited time'),
+                    F::text('chat_label', 'Live chat label', 'Live Chat'),
+                    F::url('chat_url', 'Live chat link', '#'),
+                    F::text('login_label', 'Login label', 'Login'),
+                ]),
+
+                'header' => F::section('Header – Main', [
+                    F::text('button_label', 'Client area button label', 'Client Area'),
+                    F::url('button_url', 'Client area button link', '{whmcs}/'),
+                    F::toggle('button_new_tab', 'Open button in new tab', true),
+                ]),
+
+                'contact_form' => F::section('Contact Form & Email', [
+                    F::text('recipient', 'Send contact messages to (email)', '', ['help' => 'REQUIRED: the inbox that should receive messages. If left empty, the "send emails from" address of your email server is used.']),
+                    F::text('subject_prefix', 'Email subject prefix', '[Hostixe Contact]'),
+                    F::textarea('success_message', 'Success message shown to visitor', 'Thank you! Your message has been sent. We will get back to you shortly.'),
+                    F::toggle('auto_reply', 'Send the visitor an automatic confirmation email', false),
+                    F::textarea('auto_reply_text', 'Confirmation email text', "Hi {name},\n\nThanks for contacting us. We received your message and will reply as soon as possible.\n\n— The team"),
+                ], 'Messages are always saved in Admin → Contact Messages, and also emailed to the address below.'),
+
+                'footer' => F::section('Footer', [
+                    F::textarea('address', 'Address (one line per row)', "1811 Silverside Rd, Wilmington\nDE 19810, USA"),
+                    F::text('phone_label', 'Phone (display)', '+806 (000) 88 99'),
+                    F::text('phone_link', 'Phone (dial number)', '8060008899'),
+                    F::text('email', 'Email', 'info@hostie.com'),
+
+                    F::text('col1_title', 'Column 1 title', 'Company'),
+                    F::repeater('col1_links', 'Column 1 links', [
+                        F::text('label', 'Label'),
+                        F::url('url', 'Link'),
+                    ], [
+                        ['label' => 'About Us', 'url' => '/about'],
+                        ['label' => 'News Feed', 'url' => '/blog'],
+                        ['label' => 'Contact', 'url' => '/contact'],
+                        ['label' => 'Affiliate Program', 'url' => '/affiliate'],
+                        ['label' => 'Our Technology', 'url' => '/technology'],
+                    ]),
+
+                    F::text('col2_title', 'Column 2 title', 'Hosting'),
+                    F::repeater('col2_links', 'Column 2 links', [
+                        F::text('label', 'Label'),
+                        F::url('url', 'Link'),
+                    ], [
+                        ['label' => 'Domain Checker', 'url' => '/domain-checker'],
+                        ['label' => 'Domain Transfer', 'url' => '/domain-transfer'],
+                        ['label' => 'Domain Registration', 'url' => '/domain-register'],
+                        ['label' => 'Data Centers', 'url' => '/data-center'],
+                        ['label' => 'Whois', 'url' => '/whois'],
+                    ]),
+
+                    F::text('newsletter_title', 'Newsletter title', 'Join Our Newsletter'),
+                    F::text('newsletter_text', 'Newsletter text', "We'll send you news and offers."),
+                    F::text('newsletter_placeholder', 'Newsletter placeholder', 'Enter mail'),
+
+                    F::text('social_title', 'Social title', 'social media'),
+                    F::repeater('social', 'Social links', [
+                        F::text('icon', 'Icon class (Font Awesome)', 'fa-brands fa-facebook-f'),
+                        F::url('url', 'Link'),
+                    ], [
+                        ['icon' => 'fa-brands fa-facebook-f', 'url' => '#'],
+                        ['icon' => 'fa-brands fa-instagram', 'url' => '#'],
+                        ['icon' => 'fa-brands fa-linkedin', 'url' => '#'],
+                        ['icon' => 'fa-brands fa-x-twitter', 'url' => '#'],
+                        ['icon' => 'fa-brands fa-behance', 'url' => '#'],
+                    ]),
+
+                    F::text('copyright', 'Copyright text', '© Copyright 2024. All Rights Reserved.'),
+                    F::repeater('payments', 'Payment icons', [
+                        F::image('image', 'Icon'),
+                    ], [
+                        ['image' => 'assets/images/payment/visa.svg'],
+                        ['image' => 'assets/images/payment/master-card.svg'],
+                        ['image' => 'assets/images/payment/paypal.svg'],
+                        ['image' => 'assets/images/payment/american-express.svg'],
+                        ['image' => 'assets/images/payment/wise.svg'],
+                    ]),
+                ]),
+            ],
+        ];
+    }
+}

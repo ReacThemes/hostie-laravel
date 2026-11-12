@@ -1,0 +1,533 @@
+{
+ "label": "Domain Transfer",
+ "group": "Domain Pages",
+ "sections": {
+  "seo": {
+   "label": "SEO",
+   "fields": [
+    {
+     "type": "text",
+     "name": "title",
+     "label": "Page title",
+     "default": "Domain Transfer"
+    },
+    {
+     "type": "textarea",
+     "name": "description",
+     "label": "Meta description",
+     "default": ""
+    }
+   ]
+  },
+  "hero_banner_one": {
+   "label": "Hero Banner One",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "We Made Domain Transfer Easy",
+     "default": "We Made Domain Transfer Easy"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Enter the domain that you would like to transfe…",
+     "default": "Enter the domain that you would like to transfer to Hostixe"
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "Placeholder: Enter the domain you want to transf…",
+     "default": "Enter the domain you want to transfer"
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": "Transfer",
+     "default": "Transfer"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "Looking for a new domain name?",
+     "default": "Looking for a new domain name?"
+    },
+    {
+     "type": "url",
+     "name": "l7",
+     "label": "Link: /domain-checker",
+     "default": "/domain-checker"
+    },
+    {
+     "type": "text",
+     "name": "t8",
+     "label": "Try domain checker",
+     "default": "Try domain checker"
+    },
+    {
+     "type": "image",
+     "name": "i9",
+     "label": "Image: banner-bg-element.svg",
+     "default": "assets/images/banner/banner-bg-element.svg"
+    }
+   ]
+  },
+  "services": {
+   "label": "Services",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "4 reasons to use our domain transfer service",
+     "default": "4 reasons to use our domain transfer service"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "No Time Lost",
+     "default": "No Time Lost"
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "We guarantee it you don't have to worry about i…",
+     "default": "We guarantee it you don't have to worry about it."
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "Domain Management",
+     "default": "Domain Management"
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": "Hostinger offers a wide variety tools to satisf…",
+     "default": "Hostinger offers a wide variety tools to satisfy advanced user"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "Stay online",
+     "default": "Stay online"
+    },
+    {
+     "type": "text",
+     "name": "t7",
+     "label": "Experience no downtime when you transfer your s…",
+     "default": "Experience no downtime when you transfer your site."
+    },
+    {
+     "type": "text",
+     "name": "t8",
+     "label": "Free Privacy Protection",
+     "default": "Free Privacy Protection"
+    },
+    {
+     "type": "text",
+     "name": "t9",
+     "label": "Free WHOIS privacy protection included with eve…",
+     "default": "Free WHOIS privacy protection included with every eligible."
+    }
+   ]
+  },
+  "transfer_price": {
+   "label": "Transfer Price",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Check Our Domain Transfer Prices",
+     "default": "Check Our Domain Transfer Prices"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Domains",
+     "default": "Domains"
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "Transfer / Renewal Price",
+     "default": "Transfer / Renewal Price"
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "Privacy Protection",
+     "default": "Privacy Protection"
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": ".com",
+     "default": ".com"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "8.99",
+     "default": "8.99"
+    },
+    {
+     "type": "text",
+     "name": "t7",
+     "label": "/year",
+     "default": "/year"
+    },
+    {
+     "type": "text",
+     "name": "t8",
+     "label": "Renewal Price",
+     "default": "Renewal Price"
+    },
+    {
+     "type": "text",
+     "name": "t9",
+     "label": "16.99",
+     "default": "16.99"
+    },
+    {
+     "type": "text",
+     "name": "t10",
+     "label": "/year",
+     "default": "/year"
+    },
+    {
+     "type": "text",
+     "name": "t11",
+     "label": ".net",
+     "default": ".net"
+    },
+    {
+     "type": "text",
+     "name": "t12",
+     "label": "7.99",
+     "default": "7.99"
+    },
+    {
+     "type": "text",
+     "name": "t13",
+     "label": "/year",
+     "default": "/year"
+    },
+    {
+     "type": "text",
+     "name": "t14",
+     "label": "Renewal Price",
+     "default": "Renewal Price"
+    },
+    {
+     "type": "text",
+     "name": "t15",
+     "label": "15.99",
+     "default": "15.99"
+    },
+    {
+     "type": "text",
+     "name": "t16",
+     "label": "/year",
+     "default": "/year"
+    },
+    {
+     "type": "text",
+     "name": "t17",
+     "label": ".xyz",
+     "default": ".xyz"
+    },
+    {
+     "type": "text",
+     "name": "t18",
+     "label": "6.99",
+     "default": "6.99"
+    },
+    {
+     "type": "text",
+     "name": "t19",
+     "label": "/year",
+     "default": "/year"
+    },
+    {
+     "type": "text",
+     "name": "t20",
+     "label": "Renewal Price",
+     "default": "Renewal Price"
+    },
+    {
+     "type": "text",
+     "name": "t21",
+     "label": "6.99",
+     "default": "6.99"
+    },
+    {
+     "type": "text",
+     "name": "t22",
+     "label": "/year",
+     "default": "/year"
+    },
+    {
+     "type": "text",
+     "name": "t23",
+     "label": ".online",
+     "default": ".online"
+    },
+    {
+     "type": "text",
+     "name": "t24",
+     "label": "5.99",
+     "default": "5.99"
+    },
+    {
+     "type": "text",
+     "name": "t25",
+     "label": "/year",
+     "default": "/year"
+    },
+    {
+     "type": "text",
+     "name": "t26",
+     "label": "Renewal Price",
+     "default": "Renewal Price"
+    },
+    {
+     "type": "text",
+     "name": "t27",
+     "label": "3.99",
+     "default": "3.99"
+    },
+    {
+     "type": "text",
+     "name": "t28",
+     "label": "/year",
+     "default": "/year"
+    },
+    {
+     "type": "text",
+     "name": "t29",
+     "label": ".pw",
+     "default": ".pw"
+    },
+    {
+     "type": "text",
+     "name": "t30",
+     "label": "4.99",
+     "default": "4.99"
+    },
+    {
+     "type": "text",
+     "name": "t31",
+     "label": "/year",
+     "default": "/year"
+    },
+    {
+     "type": "text",
+     "name": "t32",
+     "label": "Renewal Price",
+     "default": "Renewal Price"
+    },
+    {
+     "type": "text",
+     "name": "t33",
+     "label": "20.99",
+     "default": "20.99"
+    },
+    {
+     "type": "text",
+     "name": "t34",
+     "label": "/year",
+     "default": "/year"
+    },
+    {
+     "type": "text",
+     "name": "t35",
+     "label": "How to transfer your domain",
+     "default": "How to transfer your domain"
+    },
+    {
+     "type": "text",
+     "name": "t36",
+     "label": "Better service, support, and savings in 3 easy…",
+     "default": "Better service, support, and savings in 3 easy steps"
+    },
+    {
+     "type": "text",
+     "name": "t37",
+     "label": "Complete your check",
+     "default": "Complete your check"
+    },
+    {
+     "type": "textarea",
+     "name": "t38",
+     "label": "Enter your domain name into the search bar and…",
+     "default": "Enter your domain name into the search bar and make sure it meets our transfer requirements."
+    },
+    {
+     "type": "text",
+     "name": "t39",
+     "label": "Prepare it for transfer",
+     "default": "Prepare it for transfer"
+    },
+    {
+     "type": "textarea",
+     "name": "t40",
+     "label": "Look at your domain type requirements and get y…",
+     "default": "Look at your domain type requirements and get your authorization code ready. domain prepare if transfer."
+    },
+    {
+     "type": "text",
+     "name": "t41",
+     "label": "Complete your check",
+     "default": "Complete your check"
+    },
+    {
+     "type": "textarea",
+     "name": "t42",
+     "label": "Add it to the cart and make your payment. Your…",
+     "default": "Add it to the cart and make your payment. Your transfer will complete within 30 minutes to 6 days."
+    }
+   ]
+  },
+  "support_area": {
+   "label": "Support Area",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "24/7 World-Class Support",
+     "default": "24/7 World-Class Support"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Ran into trouble? Contact our Customer Success…",
+     "default": "Ran into trouble? Contact our Customer Success team any time via live chat or email."
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "Receive professional WordPress support",
+     "default": "Receive professional WordPress support"
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "Our specialists are available round",
+     "default": "Our specialists are available round"
+    },
+    {
+     "type": "url",
+     "name": "l5",
+     "label": "Link: /support",
+     "default": "/support"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "Get Support",
+     "default": "Get Support"
+    },
+    {
+     "type": "image",
+     "name": "i7",
+     "label": "Image: support__image.svg",
+     "default": "assets/images/support/support__image.svg"
+    }
+   ]
+  },
+  "shared_hosting_faq": {
+   "label": "Shared Hosting Faq",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Frequently asked questions",
+     "default": "Frequently asked questions"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "How do I transfer a domain from one host to ano…",
+     "default": "How do I transfer a domain from one host to another?"
+    },
+    {
+     "type": "textarea",
+     "name": "t3",
+     "label": "Above all else, we strive to deliver outstandin…",
+     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from Hostixe, we guarantee it will be handed over."
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "How does domain registration work?",
+     "default": "How does domain registration work?"
+    },
+    {
+     "type": "textarea",
+     "name": "t5",
+     "label": "Above all else, we strive to deliver outstandin…",
+     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from Hostixe, we guarantee it will be handed over."
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "Why is domain name registration required?",
+     "default": "Why is domain name registration required?"
+    },
+    {
+     "type": "textarea",
+     "name": "t7",
+     "label": "Above all else, we strive to deliver outstandin…",
+     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from Hostixe, we guarantee it will be handed over."
+    },
+    {
+     "type": "text",
+     "name": "t8",
+     "label": "Why is domain name registration required?",
+     "default": "Why is domain name registration required?"
+    },
+    {
+     "type": "textarea",
+     "name": "t9",
+     "label": "Above all else, we strive to deliver outstandin…",
+     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from Hostixe, we guarantee it will be handed over."
+    },
+    {
+     "type": "text",
+     "name": "t10",
+     "label": "Why is domain name registration required?",
+     "default": "Why is domain name registration required?"
+    },
+    {
+     "type": "textarea",
+     "name": "t11",
+     "label": "Above all else, we strive to deliver outstandin…",
+     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from Hostixe, we guarantee it will be handed over."
+    }
+   ]
+  },
+  "hostie_cta": {
+   "label": "Hostixe Cta",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Need help choosing a plan?",
+     "default": "Need help choosing a plan?"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Need help? We're always here for you.",
+     "default": "Need help? We're always here for you."
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "Go to Live chat Page",
+     "default": "Go to Live chat Page"
+    }
+   ]
+  }
+ }
+}
