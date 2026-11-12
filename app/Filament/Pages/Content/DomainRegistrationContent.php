@@ -10,7 +10,7 @@ class DomainRegistrationContent extends CmsPage
 
     protected static string|\UnitEnum|null $navigationGroup = 'Domain Pages';
 
-    protected static string|\BackedEnum|null $navigationIcon = 'heroicon-o-document-text';
+    protected static string|\BackedEnum|null $navigationIcon = 'heroicon-o-globe-alt';
 
     protected static ?string $slug = 'content/domain/domainRegistration';
 }

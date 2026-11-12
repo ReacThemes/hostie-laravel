@@ -10,7 +10,7 @@ class WordpressHostingContent extends CmsPage
 
     protected static string|\UnitEnum|null $navigationGroup = 'Hosting Pages';
 
-    protected static string|\BackedEnum|null $navigationIcon = 'heroicon-o-document-text';
+    protected static string|\BackedEnum|null $navigationIcon = 'heroicon-o-rocket-launch';
 
     protected static ?string $slug = 'content/hosting/wordpressHosting';
 }

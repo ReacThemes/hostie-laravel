@@ -10,7 +10,7 @@ class BusinessMailContent extends CmsPage
 
     protected static string|\UnitEnum|null $navigationGroup = 'Pages';
 
-    protected static string|\BackedEnum|null $navigationIcon = 'heroicon-o-document-text';
+    protected static string|\BackedEnum|null $navigationIcon = 'heroicon-o-envelope';
 
     protected static ?string $slug = 'content/pages/businessMail';
 }

@@ -7,7 +7,10 @@ use Filament\Http\Middleware\AuthenticateSession;
 use Filament\Http\Middleware\DisableBladeIconComponents;
 use Filament\Http\Middleware\DispatchServingFilamentEvent;
 use Filament\Pages\Dashboard;
+use Filament\Navigation\NavigationGroup;
 use Filament\Panel;
+use Filament\View\PanelsRenderHook;
+use Filament\Support\Enums\Width;
 use Filament\PanelProvider;
 use Filament\Support\Colors\Color;
 use Illuminate\Cookie\Middleware\AddQueuedCookiesToResponse;
@@ -29,8 +32,26 @@ class AdminPanelProvider extends PanelProvider
             ->brandName('Hostixe')
             ->profile()
             ->colors([
-                'primary' => Color::Amber,
+                'primary' => Color::hex('#f59e0b'),
+                'gray' => Color::Slate,
             ])
+            ->font('Inter')
+            ->sidebarCollapsibleOnDesktop()
+            ->sidebarWidth('17rem')
+            ->maxContentWidth(Width::Full)
+            ->spa()
+            ->navigationGroups([
+                NavigationGroup::make('Menus')->icon('heroicon-o-bars-3-bottom-left'),
+                NavigationGroup::make('Content')->icon('heroicon-o-pencil-square'),
+                NavigationGroup::make('Blog')->icon('heroicon-o-newspaper'),
+                NavigationGroup::make('Inbox')->icon('heroicon-o-inbox'),
+                NavigationGroup::make('Pages')->icon('heroicon-o-document-duplicate')->collapsed(),
+                NavigationGroup::make('Hosting Pages')->icon('heroicon-o-server-stack')->collapsed(),
+                NavigationGroup::make('Domain Pages')->icon('heroicon-o-globe-alt')->collapsed(),
+                NavigationGroup::make('Other Layouts')->icon('heroicon-o-squares-2x2')->collapsed(),
+                NavigationGroup::make('Team')->icon('heroicon-o-users'),
+            ])
+            ->renderHook(PanelsRenderHook::HEAD_END, fn (): string => view('filament.admin-theme')->render())
             ->discoverResources(in: app_path('Filament/Resources'), for: 'App\Filament\Resources')
             ->discoverPages(in: app_path('Filament/Pages'), for: 'App\Filament\Pages')
             ->pages([

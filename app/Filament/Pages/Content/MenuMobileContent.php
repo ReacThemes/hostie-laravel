@@ -10,7 +10,7 @@ class MenuMobileContent extends CmsPage
 
     protected static string|\UnitEnum|null $navigationGroup = 'Menus';
 
-    protected static string|\BackedEnum|null $navigationIcon = 'heroicon-o-bars-3';
+    protected static string|\BackedEnum|null $navigationIcon = 'heroicon-o-device-phone-mobile';
 
     protected static ?string $slug = 'content/layout/menu_mobile';
 }

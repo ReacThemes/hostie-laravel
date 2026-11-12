@@ -10,7 +10,7 @@ class GameDetailsContent extends CmsPage
 
     protected static string|\UnitEnum|null $navigationGroup = 'Pages';
 
-    protected static string|\BackedEnum|null $navigationIcon = 'heroicon-o-document-text';
+    protected static string|\BackedEnum|null $navigationIcon = 'heroicon-o-puzzle-piece';
 
     protected static ?string $slug = 'content/pages/gameDetails';
 }

@@ -10,7 +10,7 @@ class CloudHostingContent extends CmsPage
 
     protected static string|\UnitEnum|null $navigationGroup = 'Hosting Pages';
 
-    protected static string|\BackedEnum|null $navigationIcon = 'heroicon-o-document-text';
+    protected static string|\BackedEnum|null $navigationIcon = 'heroicon-o-cloud';
 
     protected static ?string $slug = 'content/hosting/cloudHosting';
 }

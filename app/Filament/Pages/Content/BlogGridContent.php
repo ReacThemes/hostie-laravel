@@ -10,7 +10,7 @@ class BlogGridContent extends CmsPage
 
     protected static string|\UnitEnum|null $navigationGroup = 'Pages';
 
-    protected static string|\BackedEnum|null $navigationIcon = 'heroicon-o-document-text';
+    protected static string|\BackedEnum|null $navigationIcon = 'heroicon-o-squares-2x2';
 
     protected static ?string $slug = 'content/pages/blogGrid';
 }

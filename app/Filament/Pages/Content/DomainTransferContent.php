@@ -10,7 +10,7 @@ class DomainTransferContent extends CmsPage
 
     protected static string|\UnitEnum|null $navigationGroup = 'Domain Pages';
 
-    protected static string|\BackedEnum|null $navigationIcon = 'heroicon-o-document-text';
+    protected static string|\BackedEnum|null $navigationIcon = 'heroicon-o-arrows-right-left';
 
     protected static ?string $slug = 'content/domain/domainTransfer';
 }

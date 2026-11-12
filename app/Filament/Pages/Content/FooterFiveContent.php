@@ -10,7 +10,7 @@ class FooterFiveContent extends CmsPage
 
     protected static string|\UnitEnum|null $navigationGroup = 'Other Layouts';
 
-    protected static string|\BackedEnum|null $navigationIcon = 'heroicon-o-bars-3';
+    protected static string|\BackedEnum|null $navigationIcon = 'heroicon-o-rectangle-group';
 
     protected static ?string $slug = 'content/layout/footer_five';
 }
