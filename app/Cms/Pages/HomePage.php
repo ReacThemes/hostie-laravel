@@ -72,7 +72,7 @@ class HomePage
                         ['icon' => 'assets/images/service/two/vps.svg', 'title' => 'VPS Hosting', 'description' => $desc, 'url' => '/vps-hosting'],
                         ['icon' => 'assets/images/service/two/dedicated.svg', 'title' => 'Dedicated Hosting', 'description' => $desc, 'url' => '/dedicated-hosting'],
                         ['icon' => 'assets/images/service/two/email.svg', 'title' => 'Email Hosting', 'description' => $desc, 'url' => '/business-mail'],
-                        ['icon' => 'assets/images/service/two/ecommerce.svg', 'title' => 'Eccommerce Hosting', 'description' => $desc, 'url' => '/wprdpress-hosting'],
+                        ['icon' => 'assets/images/service/two/ecommerce.svg', 'title' => 'Eccommerce Hosting', 'description' => $desc, 'url' => '/wordpress-hosting'],
                         ['icon' => 'assets/images/service/two/cloud.svg', 'title' => 'Cloud Hosting', 'description' => $desc, 'url' => '/cloud-hosting'],
                         ['icon' => 'assets/images/service/two/cloud-2.svg', 'title' => 'Reseller Hosting', 'description' => $desc, 'url' => '/reseller-hosting'],
                     ]),

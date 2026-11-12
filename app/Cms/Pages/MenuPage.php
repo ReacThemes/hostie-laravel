@@ -207,7 +207,7 @@ class MenuPage
                                     ],
                                     [
                                         'label' => 'WordPress Hosting',
-                                        'url' => '/wprdpress-hosting',
+                                        'url' => '/wordpress-hosting',
                                         'description' => 'WordPress Hosting speed',
                                         'icon' => 'assets/images/mega-menu/23.svg',
                                     ],

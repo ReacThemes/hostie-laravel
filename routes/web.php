@@ -21,7 +21,7 @@ Route::get('/', [HomeController::class, 'index'])->name('home');
 // Hosting Pages Routing
 Route::controller(HostingPageController::class)->group(function () {
     Route::get('shared-hosting', 'sharedHosting')->name('sharedHosting');
-    Route::get('wprdpress-hosting', 'WordPressHosting')->name('WordPressHosting');
+    Route::get('wordpress-hosting', 'WordPressHosting')->name('WordPressHosting');
     Route::get('vps-hosting', 'vpsHosting')->name('vpsHosting');
     Route::get('reseller-hosting', 'resellerHosting')->name('resellerHosting');
     Route::get('dedicated-hosting', 'dedicatedHosting')->name('dedicatedHosting');
@@ -93,6 +93,9 @@ Route::view('contact', 'Frontend.Pages.contact', ['bodyClass' => ''])->name('con
 Route::post('contact', [ContactController::class, 'store'])->middleware('throttle:5,10')->name('contact.send');
 
 Route::post('newsletter', [NewsletterController::class, 'store'])->middleware('throttle:6,1')->name('newsletter.subscribe');
+
+// old template typo kept as a permanent redirect
+Route::redirect('wprdpress-hosting', '/wordpress-hosting', 301);
 
 // Must stay LAST: serves pages created in Admin → Custom Pages at /{slug}
 Route::get('{slug}', [CustomPageController::class, 'show'])->where('slug', '[a-z0-9]+(?:-[a-z0-9]+)*')->name('custom.page');

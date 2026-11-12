@@ -20,7 +20,7 @@ class HostingPageController extends Controller
     // WordPressHosting 
     public function WordPressHosting(){
         $bodyClass = 'wordpress-hosting page-template';
-        return view('Frontend.Hosting.WordPressHosting', compact('bodyClass'));
+        return view('Frontend.Hosting.wordpressHosting', compact('bodyClass'));
     }
     // vpsHosting 
     public function vpsHosting(){

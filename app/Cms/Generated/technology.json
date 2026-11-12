@@ -197,8 +197,8 @@
     {
      "type": "url",
      "name": "l4",
-     "label": "Link: /wprdpress-hosting",
-     "default": "/wprdpress-hosting"
+     "label": "Link: /wordpress-hosting",
+     "default": "/wordpress-hosting"
     },
     {
      "type": "text",
