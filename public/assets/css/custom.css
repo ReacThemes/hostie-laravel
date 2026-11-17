@@ -45,3 +45,23 @@
   .pricing-table-area, .tab__content { overflow-x: auto; -webkit-overflow-scrolling: touch; }
   .pricing-table-area table.table, .tab__content table.table { min-width: 560px; }
 }
+
+/* Hero/banner text must never be wider than the screen */
+@media (max-width: 768px) {
+  .rts-hosting-banner__content,
+  .rts-hosting-banner__content.about__banner,
+  .rts-hosting-banner__content .slogan,
+  .rts-hosting-banner__content.about__banner .slogan { width: 100%; max-width: 100%; }
+  img, svg, video { max-width: 100%; }
+}
+
+/* Hero illustrations: no desktop offsets on phones/tablets */
+@media (max-width: 992px) {
+  .rts-hosting-banner__image.blog,
+  .rts-hosting-banner__image.faq { right: 0; left: 0; text-align: center; }
+}
+@media (max-width: 992px) {
+  .rts-hosting-banner__image.blog { width: 100%; max-width: 360px; margin-left: auto; margin-right: auto; }
+  .rts-hosting-banner__image.blog .shape.one { right: -20px; top: -30px; max-width: 42%; }
+  .rts-hosting-banner__image.blog .shape.two { right: -10px; }
+}
