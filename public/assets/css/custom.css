@@ -23,20 +23,6 @@
 .feature__card--content { text-align: center; }
 .feature__card--content .icon { display: flex; justify-content: center; align-items: center; margin-left: auto; margin-right: auto; }
 
-/* ---- Error & Maintenance pages now show the header and footer ---- */
-.page-top-band { background: var(--color-primary); height: 150px; }
-.page-fill { background: var(--color-primary); padding-top: 120px; }
-.rts-error-section { height: auto; min-height: 70vh; padding: 60px 0; }
-.maintenance-home .rts-error-section { min-height: 60vh; padding: 20px 0 80px; }
-.maintenance-home .rts-error-section .section-inner img { max-width: 100%; height: auto; }
-.footer-on-light { background: #fff; }
-
-@media (max-width: 768px) {
-  .rts-hosting-banner__content .slogan,
-  .rts-hosting-banner__content.about__banner .slogan { width: 100%; max-width: 100%; }
-  img, svg, video { max-width: 100%; }
-}
-
 /* Maintenance page is full-screen, no header/footer */
 .maintenance-standalone { background: var(--color-primary); }
 .maintenance-standalone .rts-error-section { height: 100vh; min-height: 100vh; padding: 0; }
