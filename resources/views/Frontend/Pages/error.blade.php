@@ -1,6 +1,11 @@
 @extends('Frontend.Layouts.app')
 @section('title', cms('error.seo.title'))
 @section('content')
+    <!-- HEADER AREA -->
+        @include('Frontend.Includes.Headers.headerOne')
+    <!-- HEADER AREA END -->
+    <div class="page-top-band"></div>
+
     <div class="rts-error-section">
         <div class="section-inner">
             <img src="{{ cms_img(cms('error.top.i1')) }}" alt="">
@@ -13,4 +18,8 @@
             </div>
         </div>
     </div>
+
+    <!-- FOOTER AREA -->
+    <div class="footer-on-light">@include('Frontend.Includes.Footers.footerTwo')</div>
+    <!-- FOOTER AREA END -->
 @endsection

@@ -30,7 +30,7 @@
             </div>
         </div>
         <div class="banner-shape-area">
-            <img class="three" src="{{('assets/images/banner/banner-bg-element.svg')}}" alt="">
+            <img class="three" src="{{ asset('assets/images/banner/banner-bg-element.svg') }}" alt="">
         </div>
     </section>
     <!-- HERO BANNER ONE END -->

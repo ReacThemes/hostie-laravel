@@ -38,3 +38,5 @@
 <link rel="preload stylesheet" href="{{asset('assets/css/plugins/fontawesome.min.css')}}" as="style">
 <!-- Custom css -->
 <link rel="preload stylesheet" href="{{asset('assets/scss/style.css')}}" as="style">
+<!-- Hostixe overrides (mobile fixes, icon alignment) -->
+<link rel="stylesheet" href="{{ asset('assets/css/custom.css') }}?v=1">
