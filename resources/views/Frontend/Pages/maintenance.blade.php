@@ -1,11 +1,7 @@
 @extends('Frontend.Layouts.app')
 @section('title', cms('maintenance.seo.title'))
 @section('content')
-    <!-- HEADER AREA -->
-        @include('Frontend.Includes.Headers.headerOne')
-    <!-- HEADER AREA END -->
-
-    <div class="maintenance-home page-fill">
+    <div class="maintenance-home maintenance-standalone">
     <div class="rts-error-section maintenance">
         <div class="section-inner">
             <img src="{{ cms_img(cms('maintenance.top.i1')) }}" width="600" alt="image">
@@ -19,8 +15,4 @@
         </div>
     </div>
     </div>
-
-    <!-- FOOTER AREA -->
-    <div class="footer-on-light">@include('Frontend.Includes.Footers.footerTwo')</div>
-    <!-- FOOTER AREA END -->
 @endsection

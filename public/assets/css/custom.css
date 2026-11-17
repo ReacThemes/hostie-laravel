@@ -36,3 +36,7 @@
   .rts-hosting-banner__content.about__banner .slogan { width: 100%; max-width: 100%; }
   img, svg, video { max-width: 100%; }
 }
+
+/* Maintenance page is full-screen, no header/footer */
+.maintenance-standalone { background: var(--color-primary); }
+.maintenance-standalone .rts-error-section { height: 100vh; min-height: 100vh; padding: 0; }
