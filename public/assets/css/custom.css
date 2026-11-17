@@ -26,3 +26,22 @@
 /* Maintenance page is full-screen, no header/footer */
 .maintenance-standalone { background: var(--color-primary); }
 .maintenance-standalone .rts-error-section { height: 100vh; min-height: 100vh; padding: 0; }
+
+@media (max-width: 768px) {
+  .rts-ds-two__wrapper .domain-search input,
+  .rts-ds-two__wrapper .domain-search .domain-btn,
+  .domain-form input,
+  .domain-form button { box-sizing: border-box; }
+  .rts-ds-two__wrapper .domain-search .domain-btn,
+  .domain-form button[type=submit] { width: auto; min-width: 160px; align-self: center; }
+}
+
+/* Tabs wrap and wide tables scroll on phones */
+@media (max-width: 768px) {
+  .rts-pricing-plan__tab .tab__button,
+  .rts-pricing-plan .plan__tab .tab__button,
+  .rts-pricing-plan .plan__tab--shadow .tab__button { height: auto; min-width: 0; max-width: 100%; border-radius: 20px; }
+  .rts-pricing-plan__tab .tab__button__item { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; padding: 6px; }
+  .pricing-table-area, .tab__content { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .pricing-table-area table.table, .tab__content table.table { min-width: 560px; }
+}
