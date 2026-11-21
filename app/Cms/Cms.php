@@ -47,10 +47,30 @@ class Cms
         return $def ? self::fieldDefaults($def['fields']) : [];
     }
 
-    public static function fieldDefaults(array $fields): array
+    /** Data fields only: layout wrappers (section / tabs / heading) are flattened away. */
+    public static function dataFields(array $fields): array
     {
         $out = [];
         foreach ($fields as $f) {
+            $type = $f['type'] ?? '';
+            if ($type === 'section') {
+                $out = array_merge($out, self::dataFields($f['fields'] ?? []));
+            } elseif ($type === 'tabs') {
+                foreach ($f['tabs'] ?? [] as $tab) {
+                    $out = array_merge($out, self::dataFields($tab['fields'] ?? []));
+                }
+            } elseif ($type !== 'heading') {
+                $out[] = $f;
+            }
+        }
+
+        return $out;
+    }
+
+    public static function fieldDefaults(array $fields): array
+    {
+        $out = [];
+        foreach (self::dataFields($fields) as $f) {
             $out[$f['name']] = $f['default'] ?? null;
         }
 

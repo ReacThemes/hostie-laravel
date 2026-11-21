@@ -72,7 +72,7 @@ abstract class CmsPage extends Page
         $state = [];
         foreach (array_keys(static::sections()) as $key) {
             $state[$key] = Cms::section(static::$cmsPage, $key);
-            foreach (Cms::definition(static::$cmsPage)['sections'][$key]['fields'] as $f) {
+            foreach (Cms::dataFields(Cms::definition(static::$cmsPage)['sections'][$key]['fields']) as $f) {
                 if ($f['type'] === 'password') {
                     $state[$key][$f['name']] = '';
                 }
@@ -139,6 +139,32 @@ abstract class CmsPage extends Page
     {
         $out = [];
         foreach ($fields as $f) {
+            if (($f['type'] ?? '') === 'heading') {
+                $out[] = Placeholder::make('h_' . md5($f['title']))->hiddenLabel()
+                    ->content(new HtmlString('<div style="font-size:1.35rem;font-weight:800;letter-spacing:-.01em">' . e($f['title']) . '</div>'));
+
+                continue;
+            }
+            if (($f['type'] ?? '') === 'section') {
+                $out[] = Section::make($f['title'])
+                    ->description($f['description'] ?? null)
+                    ->columns($f['columns'] ?? 1)
+                    ->schema(self::components($f['fields']))
+                    ->extraAttributes(['class' => 'cms-block']);
+
+                continue;
+            }
+            if (($f['type'] ?? '') === 'tabs') {
+                $out[] = Tabs::make('tabs_' . md5(json_encode(array_column($f['tabs'], 'label'))))
+                    ->tabs(array_map(
+                        fn ($t) => Tab::make($t['label'])->schema(self::components($t['fields'])),
+                        $f['tabs']
+                    ))
+                    ->columnSpanFull();
+
+                continue;
+            }
+
             $name = $f['name'];
             $label = $f['label'];
 
@@ -148,12 +174,15 @@ abstract class CmsPage extends Page
                 'textarea' => Textarea::make($name)->label($label)->rows($f['rows'] ?? 3)
                     ->when(! empty($f['mono']), fn ($c) => $c->extraInputAttributes(['style' => 'font-family:ui-monospace,monospace;font-size:13px', 'spellcheck' => 'false'])),
                 'password' => TextInput::make($name)->label($label)->password()->revealable()->autocomplete('new-password'),
+                'hidden' => Hidden::make($name),
                 'toggle' => Toggle::make($name)->label($label),
                 'select' => Select::make($name)->label($label)->options($f['options'])->native(false),
                 'image' => self::imageField($name, $label),
                 'repeater' => Repeater::make($name)
                     ->label($label)
                     ->schema(self::components($f['fields']))
+                    ->columns($f['columns'] ?? 1)
+                    ->addActionLabel($f['add'] ?? null)
                     ->collapsible()
                     ->collapsed($f['collapsed'] ?? count($f['default'] ?? []) > 3)
                     ->cloneable()
@@ -218,7 +247,7 @@ abstract class CmsPage extends Page
     protected static function prepare(array $fields, array $values, array $existing = []): array
     {
         $clean = [];
-        foreach ($fields as $f) {
+        foreach (Cms::dataFields($fields) as $f) {
             $name = $f['name'];
             $value = $values[$name] ?? ($f['default'] ?? null);
 
