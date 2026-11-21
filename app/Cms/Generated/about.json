@@ -61,8 +61,8 @@
     {
      "type": "text",
      "name": "t7",
-     "label": "Starting @ $10.00/mo",
-     "default": "Starting @ $10.00/mo"
+     "label": "Starting @ ৳10.00/mo",
+     "default": "Starting @ ৳10.00/mo"
     },
     {
      "type": "image",

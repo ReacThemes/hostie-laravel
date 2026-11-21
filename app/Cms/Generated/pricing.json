@@ -509,8 +509,8 @@
     {
      "type": "text",
      "name": "t67",
-     "label": "Free Domain ($9.99 value)",
-     "default": "Free Domain ($9.99 value)"
+     "label": "Free Domain (৳9.99 value)",
+     "default": "Free Domain (৳9.99 value)"
     },
     {
      "type": "text",
@@ -982,8 +982,8 @@
     {
      "type": "text",
      "name": "t67",
-     "label": "Free Domain ($9.99 value)",
-     "default": "Free Domain ($9.99 value)"
+     "label": "Free Domain (৳9.99 value)",
+     "default": "Free Domain (৳9.99 value)"
     },
     {
      "type": "text",

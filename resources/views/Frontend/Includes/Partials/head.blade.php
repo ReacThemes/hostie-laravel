@@ -36,6 +36,7 @@
 <link rel="preload stylesheet" href="{{asset('assets/css/plugins.min.css')}}" as="style">
 <!-- fontawesome css -->
 <link rel="preload stylesheet" href="{{asset('assets/css/plugins/fontawesome.min.css')}}" as="style">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@500;700&display=swap&text=%E0%A7%B3" rel="stylesheet">
 <!-- Custom css -->
 <link rel="preload stylesheet" href="{{asset('assets/scss/style.css')}}" as="style">
 <!-- Hostixe overrides (mobile fixes, icon alignment) -->

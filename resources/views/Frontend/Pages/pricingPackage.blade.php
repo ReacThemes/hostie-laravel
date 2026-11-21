@@ -112,7 +112,7 @@
                                     </ul>
                                 </div>
                                 <button class="buy__plan btn__two">
-                                    {{ cms('pricingPackage.pricing_plan_2.t7') }} <span rt-currency-symbol>$</span><span rt-price>{{ cms('pricingPackage.pricing_plan_2.t8') }}</span></span>
+                                    {{ cms('pricingPackage.pricing_plan_2.t7') }} <span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('pricingPackage.pricing_plan_2.t8') }}</span></span>
                                 </button>
                             </div>
                         </div>
@@ -154,7 +154,7 @@
                                     </ul>
                                 </div>
                                 <button class="buy__plan btn__two">
-                                    {{ cms('pricingPackage.pricing_plan_2.t15') }} <span rt-currency-symbol>$</span><span rt-price>{{ cms('pricingPackage.pricing_plan_2.t16') }}</span></span>
+                                    {{ cms('pricingPackage.pricing_plan_2.t15') }} <span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('pricingPackage.pricing_plan_2.t16') }}</span></span>
                                 </button>
                             </div>
                         </div>
@@ -201,7 +201,7 @@
                                     </ul>
                                 </div>
                                 <button class="buy__plan btn__two">
-                                    {{ cms('pricingPackage.pricing_plan_2.t23') }} <span rt-currency-symbol>$</span><span rt-price>{{ cms('pricingPackage.pricing_plan_2.t24') }}</span></span>
+                                    {{ cms('pricingPackage.pricing_plan_2.t23') }} <span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('pricingPackage.pricing_plan_2.t24') }}</span></span>
                                 </button>
                             </div>
                         </div>
@@ -254,7 +254,7 @@
                                     </ul>
                                 </div>
                                 <button class="buy__plan btn__two">
-                                    {{ cms('pricingPackage.pricing_plan_2.t31') }} <span rt-currency-symbol>$</span><span rt-price>{{ cms('pricingPackage.pricing_plan_2.t32') }}</span></span>
+                                    {{ cms('pricingPackage.pricing_plan_2.t31') }} <span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('pricingPackage.pricing_plan_2.t32') }}</span></span>
                                 </button>
                             </div>
                         </div>
@@ -296,7 +296,7 @@
                                     </ul>
                                 </div>
                                 <button class="buy__plan btn__two">
-                                    {{ cms('pricingPackage.pricing_plan_2.t39') }} <span rt-currency-symbol>$</span><span rt-price>{{ cms('pricingPackage.pricing_plan_2.t40') }}</span></span>
+                                    {{ cms('pricingPackage.pricing_plan_2.t39') }} <span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('pricingPackage.pricing_plan_2.t40') }}</span></span>
                                 </button>
                             </div>
                         </div>
@@ -343,7 +343,7 @@
                                     </ul>
                                 </div>
                                 <button class="buy__plan btn__two">
-                                    {{ cms('pricingPackage.pricing_plan_2.t47') }} <span rt-currency-symbol>$</span><span rt-price>{{ cms('pricingPackage.pricing_plan_2.t48') }}</span></span>
+                                    {{ cms('pricingPackage.pricing_plan_2.t47') }} <span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('pricingPackage.pricing_plan_2.t48') }}</span></span>
                                 </button>
                             </div>
                         </div>

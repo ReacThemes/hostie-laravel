@@ -65,6 +65,11 @@ class GlobalPage
                     F::text('from_name', 'Send emails from (name)', 'Hostixe'),
                 ], 'Your mailbox details so the contact form can send email. After saving, press "Send test email" at the top of this page.'),
 
+                'currency' => F::section('Currency', [
+                    F::text('symbol', 'Currency symbol', '৳', ['help' => 'Shown before every price on the site. Use ৳ for Taka, or type BDT / Tk.']),
+                    F::text('code', 'Currency code', 'BDT'),
+                ], 'The site uses one currency. Type prices as plain numbers in every pricing section (for example 499) and the symbol above is added automatically.'),
+
                 'whmcs' => F::section('WHMCS / Billing Connection', [
                     F::text('base_url', 'Your WHMCS URL', 'https://portal.hostixe.com', ['help' => 'Example: https://billing.yourdomain.com  (no trailing slash needed)']),
                     F::text('cart_path', 'Domain search / order page', 'cart.php', ['help' => 'WHMCS page that receives domain search, register and transfer requests.']),
@@ -77,7 +82,7 @@ class GlobalPage
                 'header_top' => F::section('Header – Top Bar', [
                     F::text('email', 'Email', 'contact@hostie.com'),
                     F::text('promo_before', 'Promo text (before highlight)', 'Hosting Flash Sale: Starting at'),
-                    F::text('promo_highlight', 'Promo highlight', '$2.59/mo'),
+                    F::text('promo_highlight', 'Promo highlight', '৳2.59/mo'),
                     F::text('promo_after', 'Promo text (after highlight)', 'for a limited time'),
                     F::text('chat_label', 'Live chat label', 'Live Chat'),
                     F::url('chat_url', 'Live chat link', '#'),

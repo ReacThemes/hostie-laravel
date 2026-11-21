@@ -80,17 +80,17 @@
                                 </div>
                                 <p class="card-plan__desc">{{ cms('pricingComparision.pricing_plan.t3') }}</p>
                                 <div class="card-plan__offer">
-                                    <span class="past-price"><span rt-currency-symbol>$</span><span rt-price>{{ cms('pricingComparision.pricing_plan.t4') }}</span></span></span>
+                                    <span class="past-price"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('pricingComparision.pricing_plan.t4') }}</span></span></span>
                                     <span class="offer-given">{{ cms('pricingComparision.pricing_plan.t5') }}</span>
                                 </div>
                                 <h5 class="card-plan__price">
-                                    <sup rt-currency-symbol>$</sup> <span rt-price>{{ cms('pricingComparision.pricing_plan.t6') }}</span></span><sub>{{ cms('pricingComparision.pricing_plan.t7') }}</sub>
+                                    <sup class="currency-symbol">{{ cms('global.currency.symbol') }}</sup> <span rt-price>{{ cms('pricingComparision.pricing_plan.t6') }}</span></span><sub>{{ cms('pricingComparision.pricing_plan.t7') }}</sub>
                                 </h5>
                                 <div class="card-plan__cartbtn">
                                     <a href="#">{{ cms('pricingComparision.pricing_plan.t8') }}</a>
                                 </div>
                                 <p class="card-plan__renew-price">
-                                    <span rt-currency-symbol>$</span> <span rt-price>{{ cms('pricingComparision.pricing_plan.t9') }}</span> {{ cms('pricingComparision.pricing_plan.t10') }}
+                                    <span class="currency-symbol">{{ cms('global.currency.symbol') }}</span> <span rt-price>{{ cms('pricingComparision.pricing_plan.t9') }}</span> {{ cms('pricingComparision.pricing_plan.t10') }}
                                 </p>
                                 <div class="card-plan__feature">
                                     <ul class="card-plan__feature--list">
@@ -174,17 +174,17 @@
                                 </div>
                                 <p class="card-plan__desc">{{ cms('pricingComparision.pricing_plan.t28') }}</p>
                                  <div class="card-plan__offer">
-                                    <span class="past-price"> <span rt-currency-symbol>$</span><span rt-price>{{ cms('pricingComparision.pricing_plan.t29') }}</span></span>
+                                    <span class="past-price"> <span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('pricingComparision.pricing_plan.t29') }}</span></span>
                                     <span class="offer-given">{{ cms('pricingComparision.pricing_plan.t30') }}</span>
                                 </div>
                                 <h5 class="card-plan__price">
-                                    <sup rt-currency-symbol>$</sup> <span rt-price>{{ cms('pricingComparision.pricing_plan.t31') }}</span></span> <sub>{{ cms('pricingComparision.pricing_plan.t32') }}</sub>
+                                    <sup class="currency-symbol">{{ cms('global.currency.symbol') }}</sup> <span rt-price>{{ cms('pricingComparision.pricing_plan.t31') }}</span></span> <sub>{{ cms('pricingComparision.pricing_plan.t32') }}</sub>
                                 </h5>
                                 <div class="card-plan__cartbtn">
                                     <a href="#">{{ cms('pricingComparision.pricing_plan.t33') }}</a>
                                 </div>
                                 <p class="card-plan__renew-price">
-                                    <span rt-currency-symbol>$</span> <span rt-price>{{ cms('pricingComparision.pricing_plan.t34') }}</span> {{ cms('pricingComparision.pricing_plan.t35') }}
+                                    <span class="currency-symbol">{{ cms('global.currency.symbol') }}</span> <span rt-price>{{ cms('pricingComparision.pricing_plan.t34') }}</span> {{ cms('pricingComparision.pricing_plan.t35') }}
                                 </p>
                                 <div class="card-plan__feature">
                                     <ul class="card-plan__feature--list">
@@ -269,17 +269,17 @@
                                 </div>
                                 <p class="card-plan__desc">{{ cms('pricingComparision.pricing_plan.t54') }}</p>
                                 <div class="card-plan__offer">
-                                    <span class="past-price"><span rt-currency-symbol>$</span><span rt-price>{{ cms('pricingComparision.pricing_plan.t55') }}</span></span>
+                                    <span class="past-price"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('pricingComparision.pricing_plan.t55') }}</span></span>
                                     <span class="offer-given">{{ cms('pricingComparision.pricing_plan.t56') }}</span>
                                 </div>
                                 <h5 class="card-plan__price">
-                                    <sup rt-currency-symbol>$</sup> <span rt-price>{{ cms('pricingComparision.pricing_plan.t57') }}</span></span> <sub>{{ cms('pricingComparision.pricing_plan.t58') }}</sub>
+                                    <sup class="currency-symbol">{{ cms('global.currency.symbol') }}</sup> <span rt-price>{{ cms('pricingComparision.pricing_plan.t57') }}</span></span> <sub>{{ cms('pricingComparision.pricing_plan.t58') }}</sub>
                                 </h5>
                                 <div class="card-plan__cartbtn">
                                     <a href="#">{{ cms('pricingComparision.pricing_plan.t59') }}</a>
                                 </div>
                                 <p class="card-plan__renew-price">
-                                    <span rt-currency-symbol>$</span> <span rt-price>{{ cms('pricingComparision.pricing_plan.t60') }}</span> {{ cms('pricingComparision.pricing_plan.t61') }}
+                                    <span class="currency-symbol">{{ cms('global.currency.symbol') }}</span> <span rt-price>{{ cms('pricingComparision.pricing_plan.t60') }}</span> {{ cms('pricingComparision.pricing_plan.t61') }}
                                 </p>
                                 <div class="card-plan__feature">
                                     <ul class="card-plan__feature--list">
@@ -364,17 +364,17 @@
                                 </div>
                                 <p class="card-plan__desc">{{ cms('pricingComparision.pricing_plan.t79') }}</p>
                                 <div class="card-plan__offer">
-                                    <span class="past-price"> <span rt-currency-symbol>$</span><span rt-price>{{ cms('pricingComparision.pricing_plan.t80') }}</span></span>
+                                    <span class="past-price"> <span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('pricingComparision.pricing_plan.t80') }}</span></span>
                                     <span class="offer-given">{{ cms('pricingComparision.pricing_plan.t81') }}</span>
                                 </div>
                                 <h5 class="card-plan__price">
-                                    <sup rt-currency-symbol>$</sup> <span rt-price>{{ cms('pricingComparision.pricing_plan.t82') }}</span></span> <sub>{{ cms('pricingComparision.pricing_plan.t83') }}</sub>
+                                    <sup class="currency-symbol">{{ cms('global.currency.symbol') }}</sup> <span rt-price>{{ cms('pricingComparision.pricing_plan.t82') }}</span></span> <sub>{{ cms('pricingComparision.pricing_plan.t83') }}</sub>
                                 </h5>
                                 <div class="card-plan__cartbtn">
                                     <a href="#">{{ cms('pricingComparision.pricing_plan.t84') }}</a>
                                 </div>
                                 <p class="card-plan__renew-price">
-                                    <span rt-currency-symbol>$</span> <span rt-price>{{ cms('pricingComparision.pricing_plan.t85') }}</span> {{ cms('pricingComparision.pricing_plan.t86') }}
+                                    <span class="currency-symbol">{{ cms('global.currency.symbol') }}</span> <span rt-price>{{ cms('pricingComparision.pricing_plan.t85') }}</span> {{ cms('pricingComparision.pricing_plan.t86') }}
                                 </p>
                                 <div class="card-plan__feature">
                                     <ul class="card-plan__feature--list">
@@ -468,13 +468,13 @@
                                     <span class="offer-given">{{ cms('pricingComparision.pricing_plan_2.t5') }}</span>
                                 </div>
                                 <h5 class="card-plan__price">
-                                    <sup rt-currency-symbol>$</sup> <span rt-price>{{ cms('pricingComparision.pricing_plan_2.t6') }}</span></span> <sub>{{ cms('pricingComparision.pricing_plan_2.t7') }}</sub>
+                                    <sup class="currency-symbol">{{ cms('global.currency.symbol') }}</sup> <span rt-price>{{ cms('pricingComparision.pricing_plan_2.t6') }}</span></span> <sub>{{ cms('pricingComparision.pricing_plan_2.t7') }}</sub>
                                 </h5>
                                 <div class="card-plan__cartbtn">
                                     <a href="#">{{ cms('pricingComparision.pricing_plan_2.t8') }}</a>
                                 </div>
                                 <p class="card-plan__renew-price">
-                                    <span rt-currency-symbol>$</span> <span rt-price>{{ cms('pricingComparision.pricing_plan_2.t9') }}</span> {{ cms('pricingComparision.pricing_plan_2.t10') }}
+                                    <span class="currency-symbol">{{ cms('global.currency.symbol') }}</span> <span rt-price>{{ cms('pricingComparision.pricing_plan_2.t9') }}</span> {{ cms('pricingComparision.pricing_plan_2.t10') }}
                                 </p>
                                 <div class="card-plan__feature">
                                     <ul class="card-plan__feature--list">
@@ -558,17 +558,17 @@
                                 </div>
                                 <p class="card-plan__desc">{{ cms('pricingComparision.pricing_plan_2.t28') }}</p>
                                 <div class="card-plan__offer">
-                                    <span class="past-price"> <span rt-currency-symbol>$</span> <span rt-price>{{ cms('pricingComparision.pricing_plan_2.t29') }}</span></span></span>
+                                    <span class="past-price"> <span class="currency-symbol">{{ cms('global.currency.symbol') }}</span> <span rt-price>{{ cms('pricingComparision.pricing_plan_2.t29') }}</span></span></span>
                                     <span class="offer-given">{{ cms('pricingComparision.pricing_plan_2.t30') }}</span>
                                 </div>
                                 <h5 class="card-plan__price">
-                                    <sup rt-currency-symbol>$</sup> <span rt-price>{{ cms('pricingComparision.pricing_plan_2.t31') }}</span> <sub>{{ cms('pricingComparision.pricing_plan_2.t32') }}</sub>
+                                    <sup class="currency-symbol">{{ cms('global.currency.symbol') }}</sup> <span rt-price>{{ cms('pricingComparision.pricing_plan_2.t31') }}</span> <sub>{{ cms('pricingComparision.pricing_plan_2.t32') }}</sub>
                                 </h5>
                                 <div class="card-plan__cartbtn">
                                     <a href="#">{{ cms('pricingComparision.pricing_plan_2.t33') }}</a>
                                 </div>
                                 <p class="card-plan__renew-price">
-                                    <span rt-currency-symbol>$</span> <span rt-price>{{ cms('pricingComparision.pricing_plan_2.t34') }}</span> {{ cms('pricingComparision.pricing_plan_2.t35') }}
+                                    <span class="currency-symbol">{{ cms('global.currency.symbol') }}</span> <span rt-price>{{ cms('pricingComparision.pricing_plan_2.t34') }}</span> {{ cms('pricingComparision.pricing_plan_2.t35') }}
                                 </p>
                                 <div class="card-plan__feature">
                                     <ul class="card-plan__feature--list">
@@ -653,17 +653,17 @@
                                 </div>
                                 <p class="card-plan__desc">{{ cms('pricingComparision.pricing_plan_2.t54') }}</p>
                                 <div class="card-plan__offer">
-                                    <span class="past-price"><span rt-currency-symbol>$</span><span rt-price>{{ cms('pricingComparision.pricing_plan_2.t55') }}</span></span>
+                                    <span class="past-price"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('pricingComparision.pricing_plan_2.t55') }}</span></span>
                                     <span class="offer-given">{{ cms('pricingComparision.pricing_plan_2.t56') }}</span>
                                 </div>
                                 <h5 class="card-plan__price">
-                                    <sup rt-currency-symbol>$</sup> <span rt-price>{{ cms('pricingComparision.pricing_plan_2.t57') }}</span> <sub>{{ cms('pricingComparision.pricing_plan_2.t58') }}</sub>
+                                    <sup class="currency-symbol">{{ cms('global.currency.symbol') }}</sup> <span rt-price>{{ cms('pricingComparision.pricing_plan_2.t57') }}</span> <sub>{{ cms('pricingComparision.pricing_plan_2.t58') }}</sub>
                                 </h5>
                                 <div class="card-plan__cartbtn">
                                     <a href="#">{{ cms('pricingComparision.pricing_plan_2.t59') }}</a>
                                 </div>
                                 <p class="card-plan__renew-price">
-                                    <span rt-currency-symbol>$</span> <span rt-price>{{ cms('pricingComparision.pricing_plan_2.t60') }}</span> {{ cms('pricingComparision.pricing_plan_2.t61') }}
+                                    <span class="currency-symbol">{{ cms('global.currency.symbol') }}</span> <span rt-price>{{ cms('pricingComparision.pricing_plan_2.t60') }}</span> {{ cms('pricingComparision.pricing_plan_2.t61') }}
                                 </p>
                                 <div class="card-plan__feature">
                                     <ul class="card-plan__feature--list">
@@ -747,17 +747,17 @@
                                 </div>
                                 <p class="card-plan__desc">{{ cms('pricingComparision.pricing_plan_2.t79') }}</p>
                                 <div class="card-plan__offer">
-                                    <span class="past-price"> <span rt-currency-symbol>$</span><span rt-price>{{ cms('pricingComparision.pricing_plan_2.t80') }}</span></span>
+                                    <span class="past-price"> <span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('pricingComparision.pricing_plan_2.t80') }}</span></span>
                                     <span class="offer-given">{{ cms('pricingComparision.pricing_plan_2.t81') }}</span>
                                 </div>
                                 <h5 class="card-plan__price">
-                                    <sup rt-currency-symbol>$</sup> <span rt-price>{{ cms('pricingComparision.pricing_plan_2.t82') }}</span> <sub>{{ cms('pricingComparision.pricing_plan_2.t83') }}</sub>
+                                    <sup class="currency-symbol">{{ cms('global.currency.symbol') }}</sup> <span rt-price>{{ cms('pricingComparision.pricing_plan_2.t82') }}</span> <sub>{{ cms('pricingComparision.pricing_plan_2.t83') }}</sub>
                                 </h5>
                                 <div class="card-plan__cartbtn">
                                     <a href="#">{{ cms('pricingComparision.pricing_plan_2.t84') }}</a>
                                 </div>
                                 <p class="card-plan__renew-price">
-                                    <span rt-currency-symbol>$</span> <span rt-price>{{ cms('pricingComparision.pricing_plan_2.t85') }}</span> {{ cms('pricingComparision.pricing_plan_2.t86') }}
+                                    <span class="currency-symbol">{{ cms('global.currency.symbol') }}</span> <span rt-price>{{ cms('pricingComparision.pricing_plan_2.t85') }}</span> {{ cms('pricingComparision.pricing_plan_2.t86') }}
                                 </p>
                                 <div class="card-plan__feature">
                                     <ul class="card-plan__feature--list">

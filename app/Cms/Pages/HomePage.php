@@ -102,10 +102,10 @@ class HomePage
                             'name' => 'Basic Plan', 'description' => 'Added privacy and security features', 'icon' => 'basic', 'featured' => false,
                             'price_monthly' => '12.36', 'price_yearly' => '144.36',
                             'features' => [
-                                ['text' => 'Free Domain ($9.99 value)', 'included' => true],
+                                ['text' => 'Free Domain (৳9.99 value)', 'included' => true],
                                 ['text' => 'Staging Environment', 'included' => true],
                                 ['text' => '24/7/365 Support', 'included' => true],
-                                ['text' => 'Free Domain ($9.99 value)', 'included' => false],
+                                ['text' => 'Free Domain (৳9.99 value)', 'included' => false],
                             ],
                         ],
                         [

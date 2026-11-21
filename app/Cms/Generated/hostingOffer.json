@@ -143,8 +143,8 @@
     {
      "type": "text",
      "name": "t4",
-     "label": "$6.63",
-     "default": "$6.63"
+     "label": "৳6.63",
+     "default": "৳6.63"
     },
     {
      "type": "text",
@@ -287,8 +287,8 @@
     {
      "type": "text",
      "name": "t28",
-     "label": "$12.63",
-     "default": "$12.63"
+     "label": "৳12.63",
+     "default": "৳12.63"
     },
     {
      "type": "text",
@@ -437,8 +437,8 @@
     {
      "type": "text",
      "name": "t53",
-     "label": "$19.63",
-     "default": "$19.63"
+     "label": "৳19.63",
+     "default": "৳19.63"
     },
     {
      "type": "text",
@@ -581,8 +581,8 @@
     {
      "type": "text",
      "name": "t77",
-     "label": "$29.63",
-     "default": "$29.63"
+     "label": "৳29.63",
+     "default": "৳29.63"
     },
     {
      "type": "text",
@@ -730,8 +730,8 @@
     {
      "type": "text",
      "name": "t4",
-     "label": "$79.63",
-     "default": "$79.63"
+     "label": "৳79.63",
+     "default": "৳79.63"
     },
     {
      "type": "text",
@@ -874,8 +874,8 @@
     {
      "type": "text",
      "name": "t28",
-     "label": "$151.63",
-     "default": "$151.63"
+     "label": "৳151.63",
+     "default": "৳151.63"
     },
     {
      "type": "text",
@@ -1024,8 +1024,8 @@
     {
      "type": "text",
      "name": "t53",
-     "label": "$235.63",
-     "default": "$235.63"
+     "label": "৳235.63",
+     "default": "৳235.63"
     },
     {
      "type": "text",
@@ -1168,8 +1168,8 @@
     {
      "type": "text",
      "name": "t77",
-     "label": "$353.63",
-     "default": "$353.63"
+     "label": "৳353.63",
+     "default": "৳353.63"
     },
     {
      "type": "text",

@@ -85,7 +85,7 @@
                             @foreach ($domain['tlds'] as $tld)
                                 <div class="single-list">
                                     <div class="name">{{ $tld['name'] }}</div>
-                                    <span class="price">{{ $domain['price_prefix'] }} <span rt-currency-symbol>$</span> <span rt-price>{{ $tld['price'] }}</span></span>
+                                    <span class="price">{{ $domain['price_prefix'] }} <span class="currency-symbol">{{ cms('global.currency.symbol') }}</span> <span rt-price>{{ $tld['price'] }}</span></span>
                                 </div>
                             @endforeach
                         </div>
@@ -201,7 +201,7 @@
                                             </ul>
                                         </div>
                                         <button class="buy__plan btn__two">
-                                            {{ $pricing['price_prefix'] }} <span rt-currency-symbol>$</span><span rt-price>{{ $plan['price_' . $tab] }}</span>
+                                            {{ $pricing['price_prefix'] }} <span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ $plan['price_' . $tab] }}</span>
                                         </button>
                                     </div>
                                 </div>

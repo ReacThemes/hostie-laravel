@@ -55,8 +55,8 @@
     {
      "type": "text",
      "name": "t6",
-     "label": "Starting @ $10.00/mo",
-     "default": "Starting @ $10.00/mo"
+     "label": "Starting @ ৳10.00/mo",
+     "default": "Starting @ ৳10.00/mo"
     },
     {
      "type": "image",

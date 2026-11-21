@@ -61,8 +61,8 @@
     {
      "type": "text",
      "name": "t7",
-     "label": "Starting @ $10.00/mo",
-     "default": "Starting @ $10.00/mo"
+     "label": "Starting @ ৳10.00/mo",
+     "default": "Starting @ ৳10.00/mo"
     },
     {
      "type": "image",
@@ -238,8 +238,8 @@
     {
      "type": "text",
      "name": "t10",
-     "label": "$167.00/mo",
-     "default": "$167.00/mo"
+     "label": "৳167.00/mo",
+     "default": "৳167.00/mo"
     },
     {
      "type": "text",
@@ -274,8 +274,8 @@
     {
      "type": "text",
      "name": "t16",
-     "label": "$199.00/mo",
-     "default": "$199.00/mo"
+     "label": "৳199.00/mo",
+     "default": "৳199.00/mo"
     },
     {
      "type": "text",
@@ -310,8 +310,8 @@
     {
      "type": "text",
      "name": "t22",
-     "label": "$299.00/mo",
-     "default": "$299.00/mo"
+     "label": "৳299.00/mo",
+     "default": "৳299.00/mo"
     },
     {
      "type": "text",
@@ -346,8 +346,8 @@
     {
      "type": "text",
      "name": "t28",
-     "label": "$399.00/mo",
-     "default": "$399.00/mo"
+     "label": "৳399.00/mo",
+     "default": "৳399.00/mo"
     },
     {
      "type": "text",
@@ -382,8 +382,8 @@
     {
      "type": "text",
      "name": "t34",
-     "label": "$499.00/mo",
-     "default": "$499.00/mo"
+     "label": "৳499.00/mo",
+     "default": "৳499.00/mo"
     },
     {
      "type": "text",
@@ -418,8 +418,8 @@
     {
      "type": "text",
      "name": "t40",
-     "label": "$599.00/mo",
-     "default": "$599.00/mo"
+     "label": "৳599.00/mo",
+     "default": "৳599.00/mo"
     },
     {
      "type": "text",
@@ -454,8 +454,8 @@
     {
      "type": "text",
      "name": "t46",
-     "label": "$299.00/mo",
-     "default": "$299.00/mo"
+     "label": "৳299.00/mo",
+     "default": "৳299.00/mo"
     },
     {
      "type": "text",
@@ -490,8 +490,8 @@
     {
      "type": "text",
      "name": "t52",
-     "label": "$399.00/mo",
-     "default": "$399.00/mo"
+     "label": "৳399.00/mo",
+     "default": "৳399.00/mo"
     },
     {
      "type": "text",
@@ -561,8 +561,8 @@
     {
      "type": "text",
      "name": "t10",
-     "label": "$367.00/mo",
-     "default": "$367.00/mo"
+     "label": "৳367.00/mo",
+     "default": "৳367.00/mo"
     },
     {
      "type": "text",
@@ -597,8 +597,8 @@
     {
      "type": "text",
      "name": "t16",
-     "label": "$499.00/mo",
-     "default": "$499.00/mo"
+     "label": "৳499.00/mo",
+     "default": "৳499.00/mo"
     },
     {
      "type": "text",
@@ -633,8 +633,8 @@
     {
      "type": "text",
      "name": "t22",
-     "label": "$599.00/mo",
-     "default": "$599.00/mo"
+     "label": "৳599.00/mo",
+     "default": "৳599.00/mo"
     },
     {
      "type": "text",
@@ -669,8 +669,8 @@
     {
      "type": "text",
      "name": "t28",
-     "label": "$499.00/mo",
-     "default": "$499.00/mo"
+     "label": "৳499.00/mo",
+     "default": "৳499.00/mo"
     },
     {
      "type": "text",
@@ -705,8 +705,8 @@
     {
      "type": "text",
      "name": "t34",
-     "label": "$699.00/mo",
-     "default": "$699.00/mo"
+     "label": "৳699.00/mo",
+     "default": "৳699.00/mo"
     },
     {
      "type": "text",
@@ -741,8 +741,8 @@
     {
      "type": "text",
      "name": "t40",
-     "label": "$899.00/mo",
-     "default": "$899.00/mo"
+     "label": "৳899.00/mo",
+     "default": "৳899.00/mo"
     },
     {
      "type": "text",
@@ -777,8 +777,8 @@
     {
      "type": "text",
      "name": "t46",
-     "label": "$499.00/mo",
-     "default": "$499.00/mo"
+     "label": "৳499.00/mo",
+     "default": "৳499.00/mo"
     },
     {
      "type": "text",
@@ -813,8 +813,8 @@
     {
      "type": "text",
      "name": "t52",
-     "label": "$599.00/mo",
-     "default": "$599.00/mo"
+     "label": "৳599.00/mo",
+     "default": "৳599.00/mo"
     },
     {
      "type": "text",

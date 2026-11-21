@@ -65,3 +65,6 @@
   .rts-hosting-banner__image.blog .shape.one { right: -20px; top: -30px; max-width: 42%; }
   .rts-hosting-banner__image.blog .shape.two { right: -10px; }
 }
+
+/* Taka sign (৳) is not in Inter / Plus Jakarta Sans, so use a Bengali-capable font for it */
+.currency-symbol { font-family: "Noto Sans Bengali", "Hind Siliguri", "Nirmala UI", sans-serif; font-weight: inherit; }

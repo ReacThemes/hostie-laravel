@@ -33,11 +33,11 @@
                         <div class="banner-content-tag" data-sal-delay="400" data-sal-duration="800">
                             <p class="desc">{{ cms('domainChecker.hero_banner_one.t9') }}</p>
                             <ul class="tag-list">
-                                <li><span>{{ cms('domainChecker.hero_banner_one.t10') }}</span><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.hero_banner_one.t11') }}</span> </li>
-                                <li><span>{{ cms('domainChecker.hero_banner_one.t12') }}</span><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.hero_banner_one.t13') }}</span> </li>
-                                <li><span>{{ cms('domainChecker.hero_banner_one.t14') }}</span><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.hero_banner_one.t15') }}</span> </li>
-                                <li><span>{{ cms('domainChecker.hero_banner_one.t16') }}</span><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.hero_banner_one.t17') }}</span> </li>
-                                <li><span>{{ cms('domainChecker.hero_banner_one.t18') }}</span><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.hero_banner_one.t19') }}</span> </li>
+                                <li><span>{{ cms('domainChecker.hero_banner_one.t10') }}</span><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.hero_banner_one.t11') }}</span> </li>
+                                <li><span>{{ cms('domainChecker.hero_banner_one.t12') }}</span><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.hero_banner_one.t13') }}</span> </li>
+                                <li><span>{{ cms('domainChecker.hero_banner_one.t14') }}</span><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.hero_banner_one.t15') }}</span> </li>
+                                <li><span>{{ cms('domainChecker.hero_banner_one.t16') }}</span><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.hero_banner_one.t17') }}</span> </li>
+                                <li><span>{{ cms('domainChecker.hero_banner_one.t18') }}</span><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.hero_banner_one.t19') }}</span> </li>
                             </ul>
                         </div>
                     </div>
@@ -68,8 +68,8 @@
                             <div class="content">
                                 <p class="desc">{{ cms('domainChecker.domain_pricing.t4') }}</p>
                                 <div class="price-area">
-                                    <span class="pre"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.domain_pricing.t5') }}</span></span>
-                                    <span class="now"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.domain_pricing.t6') }}</span></span>
+                                    <span class="pre"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.domain_pricing.t5') }}</span></span>
+                                    <span class="now"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.domain_pricing.t6') }}</span></span>
                                 </div>
                                 <div class="button-area">
                                     <a href="#" class="pricing-btn rts-btn">{{ cms('domainChecker.domain_pricing.t7') }}</a>
@@ -84,8 +84,8 @@
                             <div class="content">
                                 <p class="desc">{{ cms('domainChecker.domain_pricing.t10') }}</p>
                                 <div class="price-area">
-                                    <span class="pre"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.domain_pricing.t11') }}</span></span>
-                                    <span class="now"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.domain_pricing.t12') }}</span></span>
+                                    <span class="pre"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.domain_pricing.t11') }}</span></span>
+                                    <span class="now"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.domain_pricing.t12') }}</span></span>
                                 </div>
                                 <div class="button-area">
                                     <a href="#" class="pricing-btn rts-btn">{{ cms('domainChecker.domain_pricing.t13') }}</a>
@@ -100,8 +100,8 @@
                             <div class="content">
                                 <p class="desc">{{ cms('domainChecker.domain_pricing.t16') }}</p>
                                 <div class="price-area">
-                                    <span class="pre"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.domain_pricing.t17') }}</span></span>
-                                    <span class="now"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.domain_pricing.t18') }}</span></span>
+                                    <span class="pre"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.domain_pricing.t17') }}</span></span>
+                                    <span class="now"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.domain_pricing.t18') }}</span></span>
                                 </div>
                                 <div class="button-area">
                                     <a href="#" class="pricing-btn rts-btn">{{ cms('domainChecker.domain_pricing.t19') }}</a>
@@ -116,8 +116,8 @@
                             <div class="content">
                                 <p class="desc">{{ cms('domainChecker.domain_pricing.t22') }}</p>
                                 <div class="price-area">
-                                    <span class="pre"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.domain_pricing.t23') }}</span></span>
-                                    <span class="now"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.domain_pricing.t24') }}</span></span>
+                                    <span class="pre"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.domain_pricing.t23') }}</span></span>
+                                    <span class="now"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.domain_pricing.t24') }}</span></span>
                                 </div>
                                 <div class="button-area">
                                     <a href="#" class="pricing-btn rts-btn">{{ cms('domainChecker.domain_pricing.t25') }}</a>
@@ -132,8 +132,8 @@
                             <div class="content">
                                 <p class="desc">{{ cms('domainChecker.domain_pricing.t28') }}</p>
                                 <div class="price-area">
-                                    <span class="pre"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.domain_pricing.t29') }}</span></span>
-                                    <span class="now"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.domain_pricing.t30') }}</span></span>
+                                    <span class="pre"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.domain_pricing.t29') }}</span></span>
+                                    <span class="now"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.domain_pricing.t30') }}</span></span>
                                 </div>
                                 <div class="button-area">
                                     <a href="#" class="pricing-btn rts-btn">{{ cms('domainChecker.domain_pricing.t31') }}</a>
@@ -148,8 +148,8 @@
                             <div class="content">
                                 <p class="desc">{{ cms('domainChecker.domain_pricing.t34') }}</p>
                                 <div class="price-area">
-                                    <span class="pre"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.domain_pricing.t35') }}</span></span>
-                                    <span class="now"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.domain_pricing.t36') }}</span></span>
+                                    <span class="pre"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.domain_pricing.t35') }}</span></span>
+                                    <span class="now"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.domain_pricing.t36') }}</span></span>
                                 </div>
                                 <div class="button-area">
                                     <a href="#" class="pricing-btn rts-btn">{{ cms('domainChecker.domain_pricing.t37') }}</a>
@@ -164,8 +164,8 @@
                             <div class="content">
                                 <p class="desc">{{ cms('domainChecker.domain_pricing.t40') }}</p>
                                 <div class="price-area">
-                                    <span class="pre"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.domain_pricing.t41') }}</span></span>
-                                    <span class="now"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.domain_pricing.t42') }}</span></span>
+                                    <span class="pre"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.domain_pricing.t41') }}</span></span>
+                                    <span class="now"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.domain_pricing.t42') }}</span></span>
                                 </div>
                                 <div class="button-area">
                                     <a href="#" class="pricing-btn rts-btn">{{ cms('domainChecker.domain_pricing.t43') }}</a>
@@ -180,8 +180,8 @@
                             <div class="content">
                                 <p class="desc">{{ cms('domainChecker.domain_pricing.t46') }}</p>
                                 <div class="price-area">
-                                    <span class="pre"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.domain_pricing.t47') }}</span></span>
-                                    <span class="now"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.domain_pricing.t48') }}</span></span>
+                                    <span class="pre"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.domain_pricing.t47') }}</span></span>
+                                    <span class="now"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.domain_pricing.t48') }}</span></span>
                                 </div>
                                 <div class="button-area">
                                     <a href="#" class="pricing-btn rts-btn">{{ cms('domainChecker.domain_pricing.t49') }}</a>
@@ -234,39 +234,39 @@
                             <tbody class="table__content">
                                 <tr>
                                     <td class="package">{{ cms('domainChecker.pricing_plan.t5') }}</td>
-                                    <td class="process"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan.t6') }}</span></td>
-                                    <td class="ram"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan.t7') }}</span></td>
-                                    <td class="storage"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan.t8') }}</span></td>
+                                    <td class="process"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan.t6') }}</span></td>
+                                    <td class="ram"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan.t7') }}</span></td>
+                                    <td class="storage"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan.t8') }}</span></td>
                                 </tr>
                                 <tr>
                                     <td class="package">{{ cms('domainChecker.pricing_plan.t9') }}</td>
-                                    <td class="process"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan.t10') }}</span></td>
-                                    <td class="ram"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan.t11') }}</span></td>
-                                    <td class="storage"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan.t12') }}</span></td>
+                                    <td class="process"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan.t10') }}</span></td>
+                                    <td class="ram"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan.t11') }}</span></td>
+                                    <td class="storage"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan.t12') }}</span></td>
                                 </tr>
                                 <tr>
                                     <td class="package">{{ cms('domainChecker.pricing_plan.t13') }}</td>
-                                    <td class="process"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan.t14') }}</span></td>
-                                    <td class="ram"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan.t15') }}</span></td>
-                                    <td class="storage"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan.t16') }}</span></td>
+                                    <td class="process"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan.t14') }}</span></td>
+                                    <td class="ram"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan.t15') }}</span></td>
+                                    <td class="storage"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan.t16') }}</span></td>
                                 </tr>
                                 <tr>
                                     <td class="package">{{ cms('domainChecker.pricing_plan.t17') }}</td>
-                                    <td class="process"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan.t18') }}</span></td>
-                                    <td class="ram"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan.t19') }}</span></td>
-                                    <td class="storage"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan.t20') }}</span></td>
+                                    <td class="process"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan.t18') }}</span></td>
+                                    <td class="ram"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan.t19') }}</span></td>
+                                    <td class="storage"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan.t20') }}</span></td>
                                 </tr>
                                 <tr>
                                     <td class="package">{{ cms('domainChecker.pricing_plan.t21') }}</td>
-                                    <td class="process"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan.t22') }}</span></td>
-                                    <td class="ram"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan.t23') }}</span></td>
-                                    <td class="storage"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan.t24') }}</span></td>
+                                    <td class="process"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan.t22') }}</span></td>
+                                    <td class="ram"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan.t23') }}</span></td>
+                                    <td class="storage"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan.t24') }}</span></td>
                                 </tr>
                                 <tr>
                                     <td class="package">{{ cms('domainChecker.pricing_plan.t25') }}</td>
-                                    <td class="process"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan.t26') }}</span></td>
-                                    <td class="ram"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan.t27') }}</span></td>
-                                    <td class="storage"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan.t28') }}</span></td>
+                                    <td class="process"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan.t26') }}</span></td>
+                                    <td class="ram"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan.t27') }}</span></td>
+                                    <td class="storage"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan.t28') }}</span></td>
                                 </tr>
                             </tbody>
                         </table>
@@ -285,39 +285,39 @@
                             <tbody class="table__content">
                                 <tr>
                                     <td class="package">{{ cms('domainChecker.pricing_plan_2.t5') }}</td>
-                                    <td class="process"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan_2.t6') }}</span></td>
-                                    <td class="ram"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan_2.t7') }}</span></td>
-                                    <td class="storage"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan_2.t8') }}</span></td>
+                                    <td class="process"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan_2.t6') }}</span></td>
+                                    <td class="ram"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan_2.t7') }}</span></td>
+                                    <td class="storage"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan_2.t8') }}</span></td>
                                 </tr>
                                 <tr>
                                     <td class="package">{{ cms('domainChecker.pricing_plan_2.t9') }}</td>
-                                    <td class="process"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan_2.t10') }}</span></td>
-                                    <td class="ram"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan_2.t11') }}</span></td>
-                                    <td class="storage"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan_2.t12') }}</span></td>
+                                    <td class="process"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan_2.t10') }}</span></td>
+                                    <td class="ram"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan_2.t11') }}</span></td>
+                                    <td class="storage"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan_2.t12') }}</span></td>
                                 </tr>
                                 <tr>
                                     <td class="package">{{ cms('domainChecker.pricing_plan_2.t13') }}</td>
-                                    <td class="process"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan_2.t14') }}</span></td>
-                                    <td class="ram"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan_2.t15') }}</span></td>
-                                    <td class="storage"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan_2.t16') }}</span></td>
+                                    <td class="process"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan_2.t14') }}</span></td>
+                                    <td class="ram"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan_2.t15') }}</span></td>
+                                    <td class="storage"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan_2.t16') }}</span></td>
                                 </tr>
                                 <tr>
                                     <td class="package">{{ cms('domainChecker.pricing_plan_2.t17') }}</td>
-                                    <td class="process"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan_2.t18') }}</span></td>
-                                    <td class="ram"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan_2.t19') }}</span></td>
-                                    <td class="storage"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan_2.t20') }}</span></td>
+                                    <td class="process"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan_2.t18') }}</span></td>
+                                    <td class="ram"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan_2.t19') }}</span></td>
+                                    <td class="storage"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan_2.t20') }}</span></td>
                                 </tr>
                                 <tr>
                                     <td class="package">{{ cms('domainChecker.pricing_plan_2.t21') }}</td>
-                                    <td class="process"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan_2.t22') }}</span></td>
-                                    <td class="ram"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan_2.t23') }}</span></td>
-                                    <td class="storage"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan_2.t24') }}</span></td>
+                                    <td class="process"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan_2.t22') }}</span></td>
+                                    <td class="ram"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan_2.t23') }}</span></td>
+                                    <td class="storage"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan_2.t24') }}</span></td>
                                 </tr>
                                 <tr>
                                     <td class="package">{{ cms('domainChecker.pricing_plan_2.t25') }}</td>
-                                    <td class="process"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan_2.t26') }}</span></td>
-                                    <td class="ram"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan_2.t27') }}</span></td>
-                                    <td class="storage"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan_2.t28') }}</span></td>
+                                    <td class="process"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan_2.t26') }}</span></td>
+                                    <td class="ram"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan_2.t27') }}</span></td>
+                                    <td class="storage"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan_2.t28') }}</span></td>
                                 </tr>
                             </tbody>
                         </table>
@@ -336,39 +336,39 @@
                             <tbody class="table__content">
                                 <tr>
                                     <td class="package">{{ cms('domainChecker.pricing_plan_3.t5') }}</td>
-                                    <td class="process"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan_3.t6') }}</span></td>
-                                    <td class="ram"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan_3.t7') }}</span></td>
-                                    <td class="storage"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan_3.t8') }}</span></td>
+                                    <td class="process"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan_3.t6') }}</span></td>
+                                    <td class="ram"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan_3.t7') }}</span></td>
+                                    <td class="storage"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan_3.t8') }}</span></td>
                                 </tr>
                                 <tr>
                                     <td class="package">{{ cms('domainChecker.pricing_plan_3.t9') }}</td>
-                                    <td class="process"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan_3.t10') }}</span></td>
-                                    <td class="ram"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan_3.t11') }}</span></td>
-                                    <td class="storage"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan_3.t12') }}</span></td>
+                                    <td class="process"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan_3.t10') }}</span></td>
+                                    <td class="ram"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan_3.t11') }}</span></td>
+                                    <td class="storage"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan_3.t12') }}</span></td>
                                 </tr>
                                 <tr>
                                     <td class="package">{{ cms('domainChecker.pricing_plan_3.t13') }}</td>
-                                    <td class="process"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan_3.t14') }}</span></td>
-                                    <td class="ram"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan_3.t15') }}</span></td>
-                                    <td class="storage"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan_3.t16') }}</span></td>
+                                    <td class="process"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan_3.t14') }}</span></td>
+                                    <td class="ram"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan_3.t15') }}</span></td>
+                                    <td class="storage"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan_3.t16') }}</span></td>
                                 </tr>
                                 <tr>
                                     <td class="package">{{ cms('domainChecker.pricing_plan_3.t17') }}</td>
-                                    <td class="process"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan_3.t18') }}</span></td>
-                                    <td class="ram"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan_3.t19') }}</span></td>
-                                    <td class="storage"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan_3.t20') }}</span></td>
+                                    <td class="process"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan_3.t18') }}</span></td>
+                                    <td class="ram"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan_3.t19') }}</span></td>
+                                    <td class="storage"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan_3.t20') }}</span></td>
                                 </tr>
                                 <tr>
                                     <td class="package">{{ cms('domainChecker.pricing_plan_3.t21') }}</td>
-                                    <td class="process"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan_3.t22') }}</span></td>
-                                    <td class="ram"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan_3.t23') }}</span></td>
-                                    <td class="storage"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan_3.t24') }}</span></td>
+                                    <td class="process"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan_3.t22') }}</span></td>
+                                    <td class="ram"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan_3.t23') }}</span></td>
+                                    <td class="storage"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan_3.t24') }}</span></td>
                                 </tr>
                                 <tr>
                                     <td class="package">{{ cms('domainChecker.pricing_plan_3.t25') }}</td>
-                                    <td class="process"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan_3.t26') }}</span></td>
-                                    <td class="ram"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan_3.t27') }}</span></td>
-                                    <td class="storage"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan_3.t28') }}</span></td>
+                                    <td class="process"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan_3.t26') }}</span></td>
+                                    <td class="ram"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan_3.t27') }}</span></td>
+                                    <td class="storage"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan_3.t28') }}</span></td>
                                 </tr>
                             </tbody>
                         </table>
@@ -387,39 +387,39 @@
                             <tbody class="table__content">
                                 <tr>
                                     <td class="package">{{ cms('domainChecker.pricing_plan_4.t5') }}</td>
-                                    <td class="process"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan_4.t6') }}</span></td>
-                                    <td class="ram"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan_4.t7') }}</span></td>
-                                    <td class="storage"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan_4.t8') }}</span></td>
+                                    <td class="process"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan_4.t6') }}</span></td>
+                                    <td class="ram"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan_4.t7') }}</span></td>
+                                    <td class="storage"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan_4.t8') }}</span></td>
                                 </tr>
                                 <tr>
                                     <td class="package">{{ cms('domainChecker.pricing_plan_4.t9') }}</td>
-                                    <td class="process"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan_4.t10') }}</span></td>
-                                    <td class="ram"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan_4.t11') }}</span></td>
-                                    <td class="storage"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan_4.t12') }}</span></td>
+                                    <td class="process"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan_4.t10') }}</span></td>
+                                    <td class="ram"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan_4.t11') }}</span></td>
+                                    <td class="storage"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan_4.t12') }}</span></td>
                                 </tr>
                                 <tr>
                                     <td class="package">{{ cms('domainChecker.pricing_plan_4.t13') }}</td>
-                                    <td class="process"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan_4.t14') }}</span></td>
-                                    <td class="ram"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan_4.t15') }}</span></td>
-                                    <td class="storage"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan_4.t16') }}</span></td>
+                                    <td class="process"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan_4.t14') }}</span></td>
+                                    <td class="ram"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan_4.t15') }}</span></td>
+                                    <td class="storage"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan_4.t16') }}</span></td>
                                 </tr>
                                 <tr>
                                     <td class="package">{{ cms('domainChecker.pricing_plan_4.t17') }}</td>
-                                    <td class="process"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan_4.t18') }}</span></td>
-                                    <td class="ram"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan_4.t19') }}</span></td>
-                                    <td class="storage"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan_4.t20') }}</span></td>
+                                    <td class="process"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan_4.t18') }}</span></td>
+                                    <td class="ram"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan_4.t19') }}</span></td>
+                                    <td class="storage"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan_4.t20') }}</span></td>
                                 </tr>
                                 <tr>
                                     <td class="package">{{ cms('domainChecker.pricing_plan_4.t21') }}</td>
-                                    <td class="process"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan_4.t22') }}</span></td>
-                                    <td class="ram"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan_4.t23') }}</span></td>
-                                    <td class="storage"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan_4.t24') }}</span></td>
+                                    <td class="process"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan_4.t22') }}</span></td>
+                                    <td class="ram"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan_4.t23') }}</span></td>
+                                    <td class="storage"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan_4.t24') }}</span></td>
                                 </tr>
                                 <tr>
                                     <td class="package">{{ cms('domainChecker.pricing_plan_4.t25') }}</td>
-                                    <td class="process"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan_4.t26') }}</span></td>
-                                    <td class="ram"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan_4.t27') }}</span></td>
-                                    <td class="storage"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan_4.t28') }}</span></td>
+                                    <td class="process"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan_4.t26') }}</span></td>
+                                    <td class="ram"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan_4.t27') }}</span></td>
+                                    <td class="storage"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan_4.t28') }}</span></td>
                                 </tr>
                             </tbody>
                         </table>
@@ -438,39 +438,39 @@
                             <tbody class="table__content">
                                 <tr>
                                     <td class="package">{{ cms('domainChecker.pricing_plan_5.t5') }}</td>
-                                    <td class="process"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan_5.t6') }}</span></td>
-                                    <td class="ram"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan_5.t7') }}</span></td>
-                                    <td class="storage"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan_5.t8') }}</span></td>
+                                    <td class="process"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan_5.t6') }}</span></td>
+                                    <td class="ram"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan_5.t7') }}</span></td>
+                                    <td class="storage"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan_5.t8') }}</span></td>
                                 </tr>
                                 <tr>
                                     <td class="package">{{ cms('domainChecker.pricing_plan_5.t9') }}</td>
-                                    <td class="process"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan_5.t10') }}</span></td>
-                                    <td class="ram"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan_5.t11') }}</span></td>
-                                    <td class="storage"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan_5.t12') }}</span></td>
+                                    <td class="process"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan_5.t10') }}</span></td>
+                                    <td class="ram"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan_5.t11') }}</span></td>
+                                    <td class="storage"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan_5.t12') }}</span></td>
                                 </tr>
                                 <tr>
                                     <td class="package">{{ cms('domainChecker.pricing_plan_5.t13') }}</td>
-                                    <td class="process"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan_5.t14') }}</span></td>
-                                    <td class="ram"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan_5.t15') }}</span></td>
-                                    <td class="storage"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan_5.t16') }}</span></td>
+                                    <td class="process"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan_5.t14') }}</span></td>
+                                    <td class="ram"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan_5.t15') }}</span></td>
+                                    <td class="storage"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan_5.t16') }}</span></td>
                                 </tr>
                                 <tr>
                                     <td class="package">{{ cms('domainChecker.pricing_plan_5.t17') }}</td>
-                                    <td class="process"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan_5.t18') }}</span></td>
-                                    <td class="ram"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan_5.t19') }}</span></td>
-                                    <td class="storage"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan_5.t20') }}</span></td>
+                                    <td class="process"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan_5.t18') }}</span></td>
+                                    <td class="ram"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan_5.t19') }}</span></td>
+                                    <td class="storage"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan_5.t20') }}</span></td>
                                 </tr>
                                 <tr>
                                     <td class="package">{{ cms('domainChecker.pricing_plan_5.t21') }}</td>
-                                    <td class="process"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan_5.t22') }}</span></td>
-                                    <td class="ram"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan_5.t23') }}</span></td>
-                                    <td class="storage"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan_5.t24') }}</span></td>
+                                    <td class="process"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan_5.t22') }}</span></td>
+                                    <td class="ram"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan_5.t23') }}</span></td>
+                                    <td class="storage"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan_5.t24') }}</span></td>
                                 </tr>
                                 <tr>
                                     <td class="package">{{ cms('domainChecker.pricing_plan_5.t25') }}</td>
-                                    <td class="process"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan_5.t26') }}</span></td>
-                                    <td class="ram"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan_5.t27') }}</span></td>
-                                    <td class="storage"><span rt-currency-symbol>$</span><span rt-price>{{ cms('domainChecker.pricing_plan_5.t28') }}</span></td>
+                                    <td class="process"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan_5.t26') }}</span></td>
+                                    <td class="ram"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan_5.t27') }}</span></td>
+                                    <td class="storage"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('domainChecker.pricing_plan_5.t28') }}</span></td>
                                 </tr>
                             </tbody>
                         </table>
