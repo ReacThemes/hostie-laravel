@@ -17,7 +17,10 @@ class GlobalPage
                     F::image('logo_light', 'Logo (light / on dark header)', 'assets/images/logo/logo-1.svg'),
                     F::image('logo_dark', 'Logo (dark / on white header)', 'assets/images/logo/logo-4.svg'),
                     F::image('footer_logo', 'Footer logo', 'assets/images/logo/footer__two__logo.svg'),
-                ]),
+                    F::text('logo_width', 'Header logo width on desktop (px)', '', ['help' => 'Example: 160. Leave empty to keep the original size.']),
+                    F::text('logo_width_mobile', 'Header logo width on mobile (px)', '', ['help' => 'Example: 120. Leave empty to use the desktop width.']),
+                    F::text('footer_logo_width', 'Footer logo width (px)', '', ['help' => 'Example: 160. Leave empty to keep the original size.']),
+                ], 'Upload your logo, then set how wide it should appear. Height follows automatically.'),
 
                 'menu' => F::section('Menu – New Pages', [
                     F::text('custom_label', 'Menu title for pages you create in Custom Pages', 'More'),

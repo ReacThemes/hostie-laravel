@@ -1,4 +1,4 @@
-@php $b = cms('global.brand'); $ht = cms('global.header_top'); $hm = cms('global.header'); @endphp
+@php $b = cms('global.brand'); $lw = max(0, min(600, (int) ($b['logo_width'] ?? 0))); $lwm = max(0, min(600, (int) ($b['logo_width_mobile'] ?? 0))); $ht = cms('global.header_top'); $hm = cms('global.header'); @endphp
 <header class="rts-header style-one header__default">
     <!-- HEADER TOP AREA -->
     <div class="rts-ht rts-ht__bg">
@@ -29,6 +29,12 @@
             <div class="rts-header__wrapper">
                 <!-- FOR LOGO -->
                 <div class="rts-header__logo">
+                    @if ($lw || $lwm)
+                        <style>
+                            .rts-header__logo .site-logo img { height: auto; @if($lw) width: {{ $lw }}px; @endif max-width: 100%; }
+                            @if ($lwm) @media (max-width: 768px) { .rts-header__logo .site-logo img { width: {{ $lwm }}px; } } @endif
+                        </style>
+                    @endif
                     <a href="{{ route('home') }}" class="site-logo">
                         <img class="logo-white" src="{{ cms_img($b['logo_light']) }}" alt="{{ $b['site_name'] }}">
                         <img class="logo-dark" src="{{ cms_img($b['logo_dark']) }}" alt="{{ $b['site_name'] }}">
