@@ -75,3 +75,37 @@
 :root { --color-primary: #0566e0; } /* was #0774ff: white text on it was 4.2:1, now 5.3:1 */
 .card-plan.active .card-plan__feature--list-trigered .text,
 .card-plan__feature--list-trigered.active .text { color: #946c00; }
+
+/* Footer payment images: never crop; a single wide banner fills the available width */
+.rts-footer__copyright-two .payment__method ul li img {
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+}
+.rts-footer__copyright-two .payment__method:has(li:only-child) {
+  flex: 1 1 auto;
+  min-width: 0;
+  max-width: 1000px;
+  margin-left: 30px;
+}
+.rts-footer__copyright-two .payment__method ul li:only-child {
+  width: 100%;
+}
+.rts-footer__copyright-two .payment__method ul li:only-child img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+@media (max-width: 991px) {
+  .rts-footer__copyright-two__wrapper:has(.payment__method li:only-child) {
+    display: block;
+    text-align: center;
+  }
+  .rts-footer__copyright-two__wrapper:has(.payment__method li:only-child) .copyright {
+    margin-bottom: 20px;
+  }
+  .rts-footer__copyright-two .payment__method:has(li:only-child) {
+    max-width: none;
+    margin-left: 0;
+  }
+}
