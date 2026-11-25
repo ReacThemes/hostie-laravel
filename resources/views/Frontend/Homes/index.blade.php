@@ -50,7 +50,7 @@
                 </div>
                 <div class="col-xl-5 offset-xl-1 col-lg-5 col-md-10">
                     <div class="rts-hero-two__images mobile-margin-top-100">
-                        <img src="{{ cms_img($hero['illustration']) }}" alt="">
+                        <img src="{{ cms_img($hero['illustration']) }}" alt="" fetchpriority="high">
                         <img class="shape-image one left-right-top-bottom" src="{{ asset ('assets/images/banner/two/hero__two__illustration-sm1.svg') }}" alt="">
                         <img class="shape-image two" src="{{ asset ('assets/images/banner/two/hero__two__illustration-sm2.svg') }}" alt="">
                         <img class="shape-image three" src="{{ asset ('assets/images/banner/two/hero__two__illustration-sm3.svg') }}" alt="">

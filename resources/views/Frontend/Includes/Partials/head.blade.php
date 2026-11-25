@@ -14,15 +14,15 @@
 <!-- for open graph social media -->
 <meta property="og:title" content="{{ $fullTitle }}">
 <meta property="og:description" content="{{ $metaDesc }}">
-<meta property="og:image" content="{{ cms_img($seo['og_image']) }}">
+<meta property="og:image" content="{{ cms_img($seo['og_image'], original: true) }}">
 <meta property="og:url" content="{{ url()->current() }}">
 <!-- for twitter sharing -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{{ $fullTitle }}">
 <meta name="twitter:description" content="{{ $metaDesc }}">
-<meta name="twitter:image" content="{{ cms_img($seo['og_image']) }}">
+<meta name="twitter:image" content="{{ cms_img($seo['og_image'], original: true) }}">
 <!-- favicon -->
-<link rel="shortcut icon" type="image/x-icon" href="{{ cms_img($seo['favicon']) }}">
+<link rel="shortcut icon" type="image/x-icon" href="{{ cms_img($seo['favicon'], original: true) }}">
 
 <title>{{ $fullTitle }}</title>
 <!-- Fonts used above the fold (self-hosted) -->

@@ -51,6 +51,15 @@ class OptimizeHtml
 
         $html = $cut === false ? $this->lazyAfter($html, self::EAGER_IMAGES) : $menuLazy($head) . $lazy($rest);
 
+        // The big hero picture on inner pages is usually the LCP element: fetch it first.
+        if (! str_contains($html, 'fetchpriority=')) {
+            $html = preg_replace('/(rts-hosting-banner__image\b[^>]*>(?:(?!<img\b|<\/section>).)*<img\b)/is', '$1 fetchpriority="high"', $html, 1) ?? $html;
+        }
+
+        // ...and never lazy-load that picture, whatever the page structure is.
+        $html = preg_replace('/(<img[^>]*fetchpriority="high"[^>]*?) loading="lazy" decoding="async"/i', '$1', $html) ?? $html;
+        $html = preg_replace('/<img loading="lazy" decoding="async"([^>]*fetchpriority="high")/i', '<img$1', $html) ?? $html;
+
         $html = $this->accessibility($html);
 
         $response->setContent($html);

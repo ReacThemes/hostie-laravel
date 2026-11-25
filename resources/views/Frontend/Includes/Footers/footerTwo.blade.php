@@ -7,7 +7,7 @@
                 <div class="rts-footer__widget footer__widget w-230">
                     <a href="#" class="footer__logo">
                         @php $flw = max(0, min(600, (int) ($b['footer_logo_width'] ?? 0))); @endphp
-                        <img src="{{ cms_img($b['footer_logo']) }}" alt="footer_logo" @if($flw) style="width:{{ $flw }}px;max-width:100%;height:auto" @endif>
+                        <img src="{{ cms_img($b['footer_logo'], $flw ? 2 * $flw : 1400) }}" alt="footer_logo" @if($flw) style="width:{{ $flw }}px;max-width:100%;height:auto" @endif>
                     </a>
                     <p class="brand-desc address">{!! nl2br(e($f['address'])) !!}</p>
                     <div class="separator site-default-border"></div>

@@ -113,7 +113,7 @@ class Cms
     }
 
     /** Resolve an image value: bundled template asset or an uploaded file. */
-    public static function image(?string $path): string
+    public static function image(?string $path, int $maxWidth = 1400, bool $original = false): string
     {
         if (! $path) {
             return '';
@@ -125,8 +125,74 @@ class Cms
             return asset($path);
         }
 
+        if (! $original) {
+            $path = self::optimized($path, $maxWidth);
+        }
+
         // asset() follows the host the visitor is actually on, so uploads work on any domain/port.
         return asset('storage/' . ltrim($path, '/'));
+    }
+
+    /**
+     * WebP copy of an uploaded PNG/JPG, never wider than $maxWidth. Made once, then reused.
+     * Falls back to the original file whenever a smaller copy cannot be made.
+     */
+    protected static function optimized(string $path, int $maxWidth): string
+    {
+        $path = ltrim($path, '/');
+        if (! preg_match('/\.(png|jpe?g)$/i', $path) || str_contains($path, '..') || ! function_exists('imagewebp')) {
+            return $path;
+        }
+
+        $disk = storage_path('app/public');
+        $thumb = 'thumbs/' . md5($path) . '-' . $maxWidth . '.webp';
+        if (is_file("$disk/$thumb")) {
+            return filesize("$disk/$thumb") > 0 ? $thumb : $path; // an empty file means "keep the original"
+        }
+        if (! is_file("$disk/$path")) {
+            return $path;
+        }
+
+        try {
+            [$w, $h, $type] = getimagesize("$disk/$path") ?: [0, 0, 0];
+            if (! $w || ! $h || $w * $h > 16_000_000) { // too big to decode safely in memory
+                return $path;
+            }
+            if (! is_dir("$disk/thumbs")) {
+                mkdir("$disk/thumbs", 0755, true);
+            }
+            $src = $type === IMAGETYPE_PNG ? imagecreatefrompng("$disk/$path") : ($type === IMAGETYPE_JPEG ? imagecreatefromjpeg("$disk/$path") : false);
+            if (! $src) {
+                return $path;
+            }
+            // phone photos carry their rotation in EXIF, which WebP copies lose: leave those alone
+            if ($type === IMAGETYPE_JPEG && function_exists('exif_read_data') && ((@exif_read_data("$disk/$path")['Orientation'] ?? 1) > 1)) {
+                return $path;
+            }
+
+            $nw = min($w, $maxWidth);
+            $nh = max(1, (int) round($h * $nw / $w));
+            $out = imagecreatetruecolor($nw, $nh);
+            imagealphablending($out, false);
+            imagesavealpha($out, true);
+            imagecopyresampled($out, $src, 0, 0, 0, 0, $nw, $nh, $w, $h);
+
+            $tmp = tempnam("$disk/thumbs", 'tmp');
+            imagewebp($out, $tmp, 84);
+            clearstatcache();
+            if (filesize($tmp) >= filesize("$disk/$path")) {
+                file_put_contents($tmp, '');
+            }
+            chmod($tmp, 0644);
+            rename($tmp, "$disk/$thumb");
+            clearstatcache();
+
+            return filesize("$disk/$thumb") > 0 ? $thumb : $path;
+        } catch (\Throwable $e) {
+            report($e);
+
+            return $path;
+        }
     }
 
     /** Build a URL on the configured WHMCS installation (http/https only). */

@@ -31,9 +31,9 @@ if (! function_exists('cms')) {
 }
 
 if (! function_exists('cms_img')) {
-    function cms_img(?string $path): string
+    function cms_img(?string $path, int $maxWidth = 1400, bool $original = false): string
     {
-        return Cms::image($path);
+        return Cms::image($path, $maxWidth, $original);
     }
 }
 

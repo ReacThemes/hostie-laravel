@@ -36,8 +36,8 @@
                         </style>
                     @endif
                     <a href="{{ route('home') }}" class="site-logo">
-                        <img class="logo-white" src="{{ cms_img($b['logo_light']) }}" alt="{{ $b['site_name'] }}">
-                        <img class="logo-dark" src="{{ cms_img($b['logo_dark']) }}" alt="{{ $b['site_name'] }}">
+                        <img class="logo-white" src="{{ cms_img($b['logo_light'], $lw ? 2 * max($lw, $lwm) : 1400) }}" alt="{{ $b['site_name'] }}">
+                        <img class="logo-dark" src="{{ cms_img($b['logo_dark'], $lw ? 2 * max($lw, $lwm) : 1400) }}" alt="{{ $b['site_name'] }}">
                     </a>
                 </div>
                 <!-- FOR NAVIGATION MENU -->
