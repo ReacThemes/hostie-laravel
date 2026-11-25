@@ -51,6 +51,17 @@ class OptimizeHtml
 
         $html = $cut === false ? $this->lazyAfter($html, self::EAGER_IMAGES) : $menuLazy($head) . $lazy($rest);
 
+        // Hero text must not wait for JavaScript: drop its scroll-in animation (the rest of the page keeps it).
+        $h1 = stripos($html, '<h1');
+        if ($h1 !== false) {
+            $end = stripos($html, '</section>', $h1);
+            $end = $end === false ? $h1 + 3000 : min($end, $h1 + 8000);
+            $start = max(0, $h1 - 1500);
+            $hero = substr($html, $start, $end - $start);
+            $hero = preg_replace('/\sdata-sal(?:-delay|-duration|-easing)?="[^"]*"/i', '', $hero) ?? $hero;
+            $html = substr($html, 0, $start) . $hero . substr($html, $end);
+        }
+
         // The big hero picture on inner pages is usually the LCP element: fetch it first.
         if (! str_contains($html, 'fetchpriority=')) {
             $html = preg_replace('/(rts-hosting-banner__image\b[^>]*>(?:(?!<img\b|<\/section>).)*<img\b)/is', '$1 fetchpriority="high"', $html, 1) ?? $html;
