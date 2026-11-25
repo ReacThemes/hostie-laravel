@@ -40,7 +40,6 @@
       rtsJs.stickySidebar();      
       rtsJs.sideMenu();
       rtsJs.metismenu();
-      rtsJs.preloader();
       rtsJs.tabActive();
     },
 
@@ -319,11 +318,6 @@
           fixedContentPos: false
         });
       });
-    },
-    preloader:function(){
-      window.addEventListener('load',function(){
-        document.querySelector('body').classList.add("loaded")  
-      });          
     },
     stickySidebar: function (e) {
       // stickySidebar

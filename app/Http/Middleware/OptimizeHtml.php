@@ -51,6 +51,8 @@ class OptimizeHtml
 
         $html = $cut === false ? $this->lazyAfter($html, self::EAGER_IMAGES) : $menuLazy($head) . $lazy($rest);
 
+        $html = $this->accessibility($html);
+
         $response->setContent($html);
 
         return $response;
@@ -68,5 +70,96 @@ class OptimizeHtml
 
             return preg_replace('/<img\b/i', '<img loading="lazy" decoding="async"', $m[0], 1);
         }, $html);
+    }
+
+    /**
+     * Accessibility safety net for markup that has no text label (icon-only links/buttons,
+     * tooltips, iframes, selects). Works on admin-edited content too.
+     */
+    private function accessibility(string $html): string
+    {
+        // Icon-only links: <a href="/vps-hosting"><i class="fa-arrow-right"></i></a>
+        $html = preg_replace_callback('/<a\b([^>]*)>(.*?)<\/a>/is', function ($m) {
+            [$all, $attrs, $inner] = $m;
+            if (preg_match('/\baria-label(?:ledby)?\s*=|\btitle\s*=/i', $attrs)) {
+                return $all;
+            }
+            if (trim(html_entity_decode(strip_tags($inner), ENT_QUOTES | ENT_HTML5)) !== '' || preg_match('/<(select|input|textarea)\b/i', $inner)) {
+                return $all;
+            }
+            if (preg_match('/<img\b[^>]*\balt\s*=\s*"([^"]+)"/i', $inner, $a)) {
+                return $all; // the image alt is the accessible name
+            }
+
+            return '<a aria-label="' . e($this->linkLabel($attrs, $inner)) . '"' . $attrs . '>' . $inner . '</a>';
+        }, $html);
+
+        // Icon-only buttons (newsletter submit etc.)
+        $html = preg_replace_callback('/<button\b([^>]*)>(.*?)<\/button>/is', function ($m) {
+            [$all, $attrs, $inner] = $m;
+            if (preg_match('/\baria-label(?:ledby)?\s*=|\btitle\s*=/i', $attrs)
+                || trim(html_entity_decode(strip_tags($inner), ENT_QUOTES | ENT_HTML5)) !== ''
+                || preg_match('/<img\b[^>]*\balt\s*=\s*"[^"]+"/i', $inner)) {
+                return $all;
+            }
+            $label = preg_match('/\bnewsletter|subscribe/i', $attrs . $inner) ? 'Subscribe' : 'Submit';
+
+            return '<button aria-label="' . $label . '"' . $attrs . '>' . $inner . '</button>';
+        }, $html);
+
+        // Bootstrap tooltips on plain <span>/<i>: give them a valid role + name.
+        $html = preg_replace_callback('/<(span|i)\b([^>]*\bdata-bs-toggle\s*=\s*"tooltip"[^>]*)>/i', function ($m) {
+            [$all, $tag, $attrs] = $m;
+            if (preg_match('/\brole\s*=/i', $attrs)) {
+                return $all;
+            }
+            $attrs = preg_replace('/\saria-label\s*=\s*"[^"]*"/i', '', $attrs);
+            $name = preg_match('/\b(?:title|data-bs-original-title)\s*=\s*"([^"]*)"/i', $attrs, $t) ? $t[1] : 'More info';
+
+            return '<' . $tag . ' role="img" aria-label="' . $name . '"' . $attrs . '>';
+        }, $html);
+
+        // Iframes without a title
+        $html = preg_replace_callback('/<iframe\b([^>]*)>/i', function ($m) {
+            if (preg_match('/\btitle\s*=/i', $m[1])) {
+                return $m[0];
+            }
+            $title = stripos($m[1], 'maps') !== false ? 'Map' : (stripos($m[1], 'youtube') !== false ? 'Video' : 'Embedded content');
+
+            return '<iframe title="' . $title . '"' . $m[1] . '>';
+        }, $html);
+
+        // Selects without any label
+        $html = preg_replace_callback('/<select\b([^>]*)>/i', function ($m) {
+            if (preg_match('/\baria-label(?:ledby)?\s*=/i', $m[1])) {
+                return $m[0];
+            }
+            $name = preg_match('/\bname\s*=\s*"([^"\[\]]+)/i', $m[1], $n) ? ucwords(str_replace(['_', '-'], ' ', $n[1])) : 'Select option';
+
+            return '<select aria-label="' . e($name) . '"' . $m[1] . '>';
+        }, $html);
+
+        return $html;
+    }
+
+    private function linkLabel(string $attrs, string $inner): string
+    {
+        // Social / icon fonts: fa-facebook-f, fa-x-twitter ...
+        if (preg_match_all('/\bfa-([a-z0-9-]+)/i', $inner, $all)) {
+            foreach ($all[1] as $name) {
+                if (! in_array($name, ['solid', 'regular', 'light', 'thin', 'duotone', 'brands', 'sharp', 'fw', 'xs', 'sm', 'lg', 'xl'], true)
+                    && ! preg_match('/^(arrow|chevron|angle|caret|right|left|up|down|long|circle|square|plus|minus|xmark)/', $name)) {
+                    return ucwords(str_replace(['-f', '-', '_'], ['', ' ', ' '], $name));
+                }
+            }
+        }
+        if (preg_match('/\bhref\s*=\s*"([^"]*)"/i', $attrs, $h)) {
+            $path = trim((string) parse_url(html_entity_decode($h[1]), PHP_URL_PATH), '/');
+            if ($path !== '') {
+                return ucwords(str_replace(['-', '_'], ' ', basename($path)));
+            }
+        }
+
+        return 'Read more';
     }
 }

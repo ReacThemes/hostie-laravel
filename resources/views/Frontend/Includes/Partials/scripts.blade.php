@@ -4,9 +4,6 @@
         @include('Frontend.Includes.Partials.mobileMenu')
     <!-- Mobile menu area end -->
 
-    <!-- THEME PRELOADER START -->
-        @include('Frontend.Includes.Partials.preloader')
-    <!-- THEME PRELOADER END -->
     <!-- BACK TO TOP AREA START -->
         @include('Frontend.Includes.Partials.backToTop')
     <!-- BACK TO TOP AREA EDN -->

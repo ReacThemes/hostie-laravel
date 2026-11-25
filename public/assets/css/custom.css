@@ -68,3 +68,10 @@
 
 /* Taka sign (৳) is not in Inter / Plus Jakarta Sans, so use a Bengali-capable font for it */
 .currency-symbol { font-family: "Noto Sans Bengali", "Hind Siliguri", "Nirmala UI", sans-serif; font-weight: inherit; }
+
+/* ---- Accessibility: text contrast (WCAG AA 4.5:1) ---- */
+.rts-blog__single--meta .cat__date .date { color: #5f6368; }
+.rts-blog__single--meta .author__content span { color: #5f6368; }
+:root { --color-primary: #0566e0; } /* was #0774ff: white text on it was 4.2:1, now 5.3:1 */
+.card-plan.active .card-plan__feature--list-trigered .text,
+.card-plan__feature--list-trigered.active .text { color: #946c00; }
