@@ -12,8 +12,8 @@
     <!-- BACK TO TOP AREA EDN -->
 
     <!-- All Plugin -->
-    <script defer src="{{asset('assets/js/plugins.min.js')}}"></script>
+    <script defer src="{{ asset_v('assets/js/plugins.min.js') }}"></script>
     <!-- main js -->
-    <script defer src="{{asset('assets/js/main.js')}}"></script>
+    <script defer src="{{ asset_v('assets/js/main.js') }}"></script>
 </body>
 </html>

@@ -2,6 +2,16 @@
 
 use App\Cms\Cms;
 
+if (! function_exists('asset_v')) {
+    /** asset() URL with a version stamp (file modified time) so long browser caching never serves stale CSS/JS. */
+    function asset_v(string $path): string
+    {
+        $file = public_path($path);
+
+        return asset($path) . (is_file($file) ? '?v=' . filemtime($file) : '');
+    }
+}
+
 if (! function_exists('cms')) {
     /**
      * cms('home.hero')            => the whole section (array)

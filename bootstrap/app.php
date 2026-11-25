@@ -11,7 +11,7 @@ return Application::configure(basePath: dirname(__DIR__))
         health: '/up',
     )
     ->withMiddleware(function (Middleware $middleware) {
-        $middleware->web(append: [\App\Http\Middleware\SecurityHeaders::class]);
+        $middleware->web(append: [\App\Http\Middleware\SecurityHeaders::class, \App\Http\Middleware\OptimizeHtml::class]);
         // Behind Hostinger / a load balancer: trust the proxy so https + client IPs are detected correctly.
         $middleware->trustProxies(at: '*');
     })

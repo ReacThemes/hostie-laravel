@@ -30,14 +30,13 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
 <!-- Importing Google Fonts -->
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,500;0,600;0,700;1,400;1,800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600;700;800&family=Plus+Jakarta+Sans:ital,wght@0,500;0,600;0,700;1,400;1,800&display=swap" rel="stylesheet">
 <!-- all styles -->
-<link rel="preload stylesheet" href="{{asset('assets/css/plugins.min.css')}}" as="style">
+<link rel="preload stylesheet" href="{{ asset_v('assets/css/plugins.min.css') }}" as="style">
 <!-- fontawesome css -->
-<link rel="preload stylesheet" href="{{asset('assets/css/plugins/fontawesome.min.css')}}" as="style">
+<link rel="preload stylesheet" href="{{ asset_v('assets/css/plugins/fontawesome.min.css') }}" as="style">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@500;700&display=swap&text=%E0%A7%B3" rel="stylesheet">
 <!-- Custom css -->
-<link rel="preload stylesheet" href="{{asset('assets/scss/style.css')}}" as="style">
+<link rel="preload stylesheet" href="{{ asset_v('assets/scss/style.css') }}" as="style">
 <!-- Hostixe overrides (mobile fixes, icon alignment) -->
-<link rel="stylesheet" href="{{ asset('assets/css/custom.css') }}?v=1">
+<link rel="stylesheet" href="{{ asset_v('assets/css/custom.css') }}">
