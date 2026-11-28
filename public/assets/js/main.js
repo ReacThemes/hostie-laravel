@@ -517,5 +517,14 @@
     console.log('Feature show hide js code not working this page')
   }
 
+  // HOSTING PACKAGE CARDS: clicking a card selects it; the selected card stays highlighted (one per table)
+  document.addEventListener('click', function (e) {
+    var card = e.target.closest ? e.target.closest('.rts-pricing-plan .card-plan') : null;
+    if (!card || e.target.closest('a, button, .card-plan__feature--list-trigered, .tolltip')) return;
+    var row = card.closest('.row') || card.parentNode.parentNode;
+    row.querySelectorAll('.card-plan.active').forEach(function (c) { c.classList.remove('active'); });
+    card.classList.add('active');
+  });
+
   // (currency converter removed: the site uses a single currency, BDT)
 })(jQuery, window)  

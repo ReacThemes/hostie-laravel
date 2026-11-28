@@ -1826,8 +1826,8 @@
         {
           "type": "url",
           "name": "l102",
-          "label": "Link: /pricing",
-          "default": "/pricing"
+          "label": "View all plan button link",
+          "default": "{whmcs}/index.php?rp=/store/shared-hosting"
         },
         {
           "type": "text",

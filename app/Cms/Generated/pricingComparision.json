@@ -1816,6 +1816,12 @@
           "name": "t102",
           "label": "view all plan",
           "default": "view all plan"
+        },
+        {
+          "type": "url",
+          "name": "l102_url",
+          "label": "View all plan button link",
+          "default": "{whmcs}/index.php?rp=/store/shared-hosting"
         }
       ]
     },

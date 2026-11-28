@@ -109,3 +109,20 @@
     margin-left: 0;
   }
 }
+
+/* Hosting package cards (.card-plan): same blue hover as the home page plans; the highlighted/selected card stays blue */
+.rts-pricing-plan .card-plan { isolation: isolate; cursor: pointer; overflow: hidden; }
+.rts-pricing-plan .card-plan::before,
+.rts-pricing-plan .card-plan::after { content: ""; position: absolute; inset: 0; border-radius: inherit; z-index: -1; opacity: 0; transition: opacity .3s ease; pointer-events: none; }
+.rts-pricing-plan .card-plan::before { background: var(--pricing-single-bg); }
+.rts-pricing-plan .card-plan::after { background: url(../images/pricing/plan__hover__bg.png) center / cover no-repeat; }
+.rts-pricing-plan .card-plan:hover::before, .rts-pricing-plan .card-plan.active::before,
+.rts-pricing-plan .card-plan:hover::after, .rts-pricing-plan .card-plan.active::after { opacity: 1; }
+.rts-pricing-plan .card-plan:hover, .rts-pricing-plan .card-plan.active { color: #fff; border-color: transparent; transform: translateY(-4px); box-shadow: 0 16px 40px rgba(7, 85, 240, .25); }
+.rts-pricing-plan .card-plan:hover :is(.package__name, .card-plan__desc, .card-plan__price, .card-plan__price sup, .card-plan__price sub, .card-plan__renew-price, .past-price, .card-plan__feature--list-item .text, .card-plan__feature--list-item .text i, .tolltip, .card-plan__feature--list-trigered),
+.rts-pricing-plan .card-plan.active :is(.package__name, .card-plan__desc, .card-plan__price, .card-plan__price sup, .card-plan__price sub, .card-plan__renew-price, .past-price, .card-plan__feature--list-item .text, .card-plan__feature--list-item .text i, .tolltip, .card-plan__feature--list-trigered) { color: #fff; }
+.rts-pricing-plan .card-plan:hover .card-plan__cartbtn a, .rts-pricing-plan .card-plan.active .card-plan__cartbtn a { background: #fff; color: var(--color-secondary); }
+.rts-pricing-plan .card-plan:hover .card-plan__offer .offer-given, .rts-pricing-plan .card-plan.active .card-plan__offer .offer-given { background: #FFF2CC; color: var(--color-secondary); }
+.rts-pricing-plan .card-plan:hover .icon img, .rts-pricing-plan .card-plan.active .icon img { filter: brightness(0) invert(1); }
+.rts-pricing-plan .card-plan:hover .card-plan__feature--list-trigered .text, .rts-pricing-plan .card-plan.active .card-plan__feature--list-trigered .text { color: #fff; }
+@media (prefers-reduced-motion: reduce) { .rts-pricing-plan .card-plan { transform: none !important; } }

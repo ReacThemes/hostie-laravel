@@ -99,7 +99,7 @@
                 </div>
             </div>
             <div class="view-plan-btn">
-                <a href="#" class="btn long-btn">{{ cms('hostingOffer.pricing_plan_2.t98') }}</a>
+                <a href="{{ cms_url(cms('hostingOffer.pricing_plan_2.l98_url')) }}" class="btn long-btn">{{ cms('hostingOffer.pricing_plan_2.t98') }}</a>
             </div>
         </div>
     </div>

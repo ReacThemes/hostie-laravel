@@ -1792,6 +1792,12 @@
           "name": "t98",
           "label": "view all plan",
           "default": "view all plan"
+        },
+        {
+          "type": "url",
+          "name": "l98_url",
+          "label": "View all plan button link",
+          "default": "{whmcs}/index.php?rp=/store/shared-hosting"
         }
       ]
     },

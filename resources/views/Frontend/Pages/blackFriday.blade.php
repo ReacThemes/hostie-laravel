@@ -74,7 +74,7 @@
                 </div>
             </div>
             <div class="view-plan-btn">
-                <a href="#" class="btn long-btn">{{ cms('blackFriday.pricing_plan_2.t102') }}</a>
+                <a href="{{ cms_url(cms('blackFriday.pricing_plan_2.l102_url')) }}" class="btn long-btn">{{ cms('blackFriday.pricing_plan_2.t102') }}</a>
             </div>
         </div>
     </div>
