@@ -80,7 +80,7 @@
                                     <td class="storage">{{ cms('pricing.pricing_plan.t9') }}</td>
                                     <td class="price"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('pricing.pricing_plan.t10') }}</span> {{ cms('pricing.pricing_plan.t11') }}</td>
                                     <td>
-                                        <div class="btn__two primary__btn">{{ cms('pricing.pricing_plan.t12') }}</div>
+                                        <a href="{{ cms_url(cms('pricing.pricing_plan.l12')) }}" class="btn__two primary__btn">{{ cms('pricing.pricing_plan.t12') }}</a>
                                     </td>
                                 </tr>
                                 <tr>
@@ -90,7 +90,7 @@
                                     <td class="storage">{{ cms('pricing.pricing_plan.t16') }}</td>
                                     <td class="price"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('pricing.pricing_plan.t17') }}</span> {{ cms('pricing.pricing_plan.t18') }}</td>
                                     <td>
-                                        <div class="btn__two primary__btn">{{ cms('pricing.pricing_plan.t19') }}</div>
+                                        <a href="{{ cms_url(cms('pricing.pricing_plan.l19')) }}" class="btn__two primary__btn">{{ cms('pricing.pricing_plan.t19') }}</a>
                                     </td>
                                 </tr>
                                 <tr>
@@ -100,7 +100,7 @@
                                     <td class="storage">{{ cms('pricing.pricing_plan.t23') }}</td>
                                     <td class="price"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('pricing.pricing_plan.t24') }}</span> {{ cms('pricing.pricing_plan.t25') }}</td>
                                     <td>
-                                        <div class="btn__two primary__btn">{{ cms('pricing.pricing_plan.t26') }}</div>
+                                        <a href="{{ cms_url(cms('pricing.pricing_plan.l26')) }}" class="btn__two primary__btn">{{ cms('pricing.pricing_plan.t26') }}</a>
                                     </td>
                                 </tr>
                                 <tr>
@@ -110,7 +110,7 @@
                                     <td class="storage">{{ cms('pricing.pricing_plan.t30') }}</td>
                                     <td class="price"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('pricing.pricing_plan.t31') }}</span> {{ cms('pricing.pricing_plan.t32') }}</td>
                                     <td>
-                                        <div class="btn__two primary__btn">{{ cms('pricing.pricing_plan.t33') }}</div>
+                                        <a href="{{ cms_url(cms('pricing.pricing_plan.l33')) }}" class="btn__two primary__btn">{{ cms('pricing.pricing_plan.t33') }}</a>
                                     </td>
                                 </tr>
                                 <tr>
@@ -120,7 +120,7 @@
                                     <td class="storage">{{ cms('pricing.pricing_plan.t37') }}</td>
                                     <td class="price"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('pricing.pricing_plan.t38') }}</span> {{ cms('pricing.pricing_plan.t39') }}</td>
                                     <td>
-                                        <div class="btn__two primary__btn">{{ cms('pricing.pricing_plan.t40') }}</div>
+                                        <a href="{{ cms_url(cms('pricing.pricing_plan.l40')) }}" class="btn__two primary__btn">{{ cms('pricing.pricing_plan.t40') }}</a>
                                     </td>
                                 </tr>
                                 <tr>
@@ -130,7 +130,7 @@
                                     <td class="storage">{{ cms('pricing.pricing_plan.t44') }}</td>
                                     <td class="price"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('pricing.pricing_plan.t45') }}</span> {{ cms('pricing.pricing_plan.t46') }}</td>
                                     <td>
-                                        <div class="btn__two primary__btn">{{ cms('pricing.pricing_plan.t47') }}</div>
+                                        <a href="{{ cms_url(cms('pricing.pricing_plan.l47')) }}" class="btn__two primary__btn">{{ cms('pricing.pricing_plan.t47') }}</a>
                                     </td>
                                 </tr>
                                 <tr>
@@ -140,7 +140,7 @@
                                     <td class="storage">{{ cms('pricing.pricing_plan.t51') }}</td>
                                     <td class="price"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('pricing.pricing_plan.t52') }}</span> {{ cms('pricing.pricing_plan.t53') }}</td>
                                     <td>
-                                        <div class="btn__two primary__btn">{{ cms('pricing.pricing_plan.t54') }}</div>
+                                        <a href="{{ cms_url(cms('pricing.pricing_plan.l54')) }}" class="btn__two primary__btn">{{ cms('pricing.pricing_plan.t54') }}</a>
                                     </td>
                                 </tr>
                                 <tr>
@@ -150,7 +150,7 @@
                                     <td class="storage">{{ cms('pricing.pricing_plan.t58') }}</td>
                                     <td class="price"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('pricing.pricing_plan.t59') }}</span> {{ cms('pricing.pricing_plan.t60') }}</td>
                                     <td>
-                                        <div class="btn__two primary__btn">{{ cms('pricing.pricing_plan.t61') }}</div>
+                                        <a href="{{ cms_url(cms('pricing.pricing_plan.l61')) }}" class="btn__two primary__btn">{{ cms('pricing.pricing_plan.t61') }}</a>
                                     </td>
                                 </tr>
                             </tbody>
@@ -325,7 +325,7 @@
                                 <td class="storage">{{ cms('pricing.pricing_plan_2.t9') }}</td>
                                 <td class="price"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('pricing.pricing_plan_2.t10') }}</span>{{ cms('pricing.pricing_plan_2.t11') }}</td>
                                 <td>
-                                    <div class="btn__two primary__btn">{{ cms('pricing.pricing_plan_2.t12') }}</div>
+                                    <a href="{{ cms_url(cms('pricing.pricing_plan_2.l12')) }}" class="btn__two primary__btn">{{ cms('pricing.pricing_plan_2.t12') }}</a>
                                 </td>
                             </tr>
                             <tr>
@@ -335,7 +335,7 @@
                                 <td class="storage">{{ cms('pricing.pricing_plan_2.t16') }}</td>
                                 <td class="price"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('pricing.pricing_plan_2.t17') }}</span>{{ cms('pricing.pricing_plan_2.t18') }}</td>
                                 <td>
-                                    <div class="btn__two primary__btn">{{ cms('pricing.pricing_plan_2.t19') }}</div>
+                                    <a href="{{ cms_url(cms('pricing.pricing_plan_2.l19')) }}" class="btn__two primary__btn">{{ cms('pricing.pricing_plan_2.t19') }}</a>
                                 </td>
                             </tr>
                             <tr>
@@ -345,7 +345,7 @@
                                 <td class="storage">{{ cms('pricing.pricing_plan_2.t23') }}</td>
                                 <td class="price"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('pricing.pricing_plan_2.t24') }}</span>{{ cms('pricing.pricing_plan_2.t25') }}</td>
                                 <td>
-                                    <div class="btn__two primary__btn">{{ cms('pricing.pricing_plan_2.t26') }}</div>
+                                    <a href="{{ cms_url(cms('pricing.pricing_plan_2.l26')) }}" class="btn__two primary__btn">{{ cms('pricing.pricing_plan_2.t26') }}</a>
                                 </td>
                             </tr>
                             <tr>
@@ -355,7 +355,7 @@
                                 <td class="storage">{{ cms('pricing.pricing_plan_2.t30') }}</td>
                                 <td class="price"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('pricing.pricing_plan_2.t31') }}</span>{{ cms('pricing.pricing_plan_2.t32') }}</td>
                                 <td>
-                                    <div class="btn__two primary__btn">{{ cms('pricing.pricing_plan_2.t33') }}</div>
+                                    <a href="{{ cms_url(cms('pricing.pricing_plan_2.l33')) }}" class="btn__two primary__btn">{{ cms('pricing.pricing_plan_2.t33') }}</a>
                                 </td>
                             </tr>
                             <tr>
@@ -365,7 +365,7 @@
                                 <td class="storage">{{ cms('pricing.pricing_plan_2.t37') }}</td>
                                 <td class="price"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('pricing.pricing_plan_2.t38') }}</span>{{ cms('pricing.pricing_plan_2.t39') }}</td>
                                 <td>
-                                    <div class="btn__two primary__btn">{{ cms('pricing.pricing_plan_2.t40') }}</div>
+                                    <a href="{{ cms_url(cms('pricing.pricing_plan_2.l40')) }}" class="btn__two primary__btn">{{ cms('pricing.pricing_plan_2.t40') }}</a>
                                 </td>
                             </tr>
                             <tr>
@@ -375,7 +375,7 @@
                                 <td class="storage">{{ cms('pricing.pricing_plan_2.t44') }}</td>
                                 <td class="price"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('pricing.pricing_plan_2.t45') }}</span>{{ cms('pricing.pricing_plan_2.t46') }}</td>
                                 <td>
-                                    <div class="btn__two primary__btn">{{ cms('pricing.pricing_plan_2.t47') }}</div>
+                                    <a href="{{ cms_url(cms('pricing.pricing_plan_2.l47')) }}" class="btn__two primary__btn">{{ cms('pricing.pricing_plan_2.t47') }}</a>
                                 </td>
                             </tr>
                             <tr>
@@ -385,7 +385,7 @@
                                 <td class="storage">{{ cms('pricing.pricing_plan_2.t51') }}</td>
                                 <td class="price"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('pricing.pricing_plan_2.t52') }}</span>{{ cms('pricing.pricing_plan_2.t53') }}</td>
                                 <td>
-                                    <div class="btn__two primary__btn">{{ cms('pricing.pricing_plan_2.t54') }}</div>
+                                    <a href="{{ cms_url(cms('pricing.pricing_plan_2.l54')) }}" class="btn__two primary__btn">{{ cms('pricing.pricing_plan_2.t54') }}</a>
                                 </td>
                             </tr>
                             <tr>
@@ -395,7 +395,7 @@
                                 <td class="storage">{{ cms('pricing.pricing_plan_2.t58') }}</td>
                                 <td class="price"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('pricing.pricing_plan_2.t59') }}</span>{{ cms('pricing.pricing_plan_2.t60') }}</td>
                                 <td>
-                                    <div class="btn__two primary__btn">{{ cms('pricing.pricing_plan_2.t61') }}</div>
+                                    <a href="{{ cms_url(cms('pricing.pricing_plan_2.l61')) }}" class="btn__two primary__btn">{{ cms('pricing.pricing_plan_2.t61') }}</a>
                                 </td>
                             </tr>
                         </tbody>

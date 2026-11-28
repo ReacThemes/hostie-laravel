@@ -183,6 +183,12 @@
      "default": "sign up"
     },
     {
+     "type": "url",
+     "name": "l12",
+     "label": "Monthly row 1 sign up button link (Standard 4)",
+     "default": "{whmcs}/cart.php"
+    },
+    {
      "type": "text",
      "name": "t13",
      "label": "Standard 4",
@@ -223,6 +229,12 @@
      "name": "t19",
      "label": "sign up",
      "default": "sign up"
+    },
+    {
+     "type": "url",
+     "name": "l19",
+     "label": "Monthly row 2 sign up button link (Standard 4)",
+     "default": "{whmcs}/cart.php"
     },
     {
      "type": "text",
@@ -267,6 +279,12 @@
      "default": "sign up"
     },
     {
+     "type": "url",
+     "name": "l26",
+     "label": "Monthly row 3 sign up button link (Standard 8)",
+     "default": "{whmcs}/cart.php"
+    },
+    {
      "type": "text",
      "name": "t27",
      "label": "Standard 16",
@@ -307,6 +325,12 @@
      "name": "t33",
      "label": "sign up",
      "default": "sign up"
+    },
+    {
+     "type": "url",
+     "name": "l33",
+     "label": "Monthly row 4 sign up button link (Standard 16)",
+     "default": "{whmcs}/cart.php"
     },
     {
      "type": "text",
@@ -351,6 +375,12 @@
      "default": "sign up"
     },
     {
+     "type": "url",
+     "name": "l40",
+     "label": "Monthly row 5 sign up button link (Enhanced 32)",
+     "default": "{whmcs}/cart.php"
+    },
+    {
      "type": "text",
      "name": "t41",
      "label": "Enhanced 64",
@@ -391,6 +421,12 @@
      "name": "t47",
      "label": "sign up",
      "default": "sign up"
+    },
+    {
+     "type": "url",
+     "name": "l47",
+     "label": "Monthly row 6 sign up button link (Enhanced 64)",
+     "default": "{whmcs}/cart.php"
     },
     {
      "type": "text",
@@ -435,6 +471,12 @@
      "default": "sign up"
     },
     {
+     "type": "url",
+     "name": "l54",
+     "label": "Monthly row 7 sign up button link (Enhanced SSD 16)",
+     "default": "{whmcs}/cart.php"
+    },
+    {
      "type": "text",
      "name": "t55",
      "label": "Enhanced SSD 64",
@@ -475,6 +517,12 @@
      "name": "t61",
      "label": "sign up",
      "default": "sign up"
+    },
+    {
+     "type": "url",
+     "name": "l61",
+     "label": "Monthly row 8 sign up button link (Enhanced SSD 64)",
+     "default": "{whmcs}/cart.php"
     },
     {
      "type": "text",
@@ -656,6 +704,12 @@
      "default": "sign up"
     },
     {
+     "type": "url",
+     "name": "l12",
+     "label": "Yearly row 1 sign up button link (Standard 4)",
+     "default": "{whmcs}/cart.php"
+    },
+    {
      "type": "text",
      "name": "t13",
      "label": "Standard 4",
@@ -696,6 +750,12 @@
      "name": "t19",
      "label": "sign up",
      "default": "sign up"
+    },
+    {
+     "type": "url",
+     "name": "l19",
+     "label": "Yearly row 2 sign up button link (Standard 4)",
+     "default": "{whmcs}/cart.php"
     },
     {
      "type": "text",
@@ -740,6 +800,12 @@
      "default": "sign up"
     },
     {
+     "type": "url",
+     "name": "l26",
+     "label": "Yearly row 3 sign up button link (Standard 8)",
+     "default": "{whmcs}/cart.php"
+    },
+    {
      "type": "text",
      "name": "t27",
      "label": "Standard 16",
@@ -780,6 +846,12 @@
      "name": "t33",
      "label": "sign up",
      "default": "sign up"
+    },
+    {
+     "type": "url",
+     "name": "l33",
+     "label": "Yearly row 4 sign up button link (Standard 16)",
+     "default": "{whmcs}/cart.php"
     },
     {
      "type": "text",
@@ -824,6 +896,12 @@
      "default": "sign up"
     },
     {
+     "type": "url",
+     "name": "l40",
+     "label": "Yearly row 5 sign up button link (Enhanced 32)",
+     "default": "{whmcs}/cart.php"
+    },
+    {
      "type": "text",
      "name": "t41",
      "label": "Enhanced 64",
@@ -864,6 +942,12 @@
      "name": "t47",
      "label": "sign up",
      "default": "sign up"
+    },
+    {
+     "type": "url",
+     "name": "l47",
+     "label": "Yearly row 6 sign up button link (Enhanced 64)",
+     "default": "{whmcs}/cart.php"
     },
     {
      "type": "text",
@@ -908,6 +992,12 @@
      "default": "sign up"
     },
     {
+     "type": "url",
+     "name": "l54",
+     "label": "Yearly row 7 sign up button link (Enhanced SSD 16)",
+     "default": "{whmcs}/cart.php"
+    },
+    {
      "type": "text",
      "name": "t55",
      "label": "Enhanced SSD 64",
@@ -948,6 +1038,12 @@
      "name": "t61",
      "label": "sign up",
      "default": "sign up"
+    },
+    {
+     "type": "url",
+     "name": "l61",
+     "label": "Yearly row 8 sign up button link (Enhanced SSD 64)",
+     "default": "{whmcs}/cart.php"
     },
     {
      "type": "text",
