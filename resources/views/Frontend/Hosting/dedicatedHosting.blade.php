@@ -124,7 +124,7 @@
                                 <td class="storage">{{ cms('dedicatedHosting.pricing_plan.t9') }}</td>
                                 <td class="price">{{ cms('dedicatedHosting.pricing_plan.t10') }}</td>
                                 <td>
-                                    <div class="btn__two primary__btn">{{ cms('dedicatedHosting.pricing_plan.t11') }}</div>
+                                    <a href="{{ cms_url(cms('dedicatedHosting.pricing_plan.l11')) }}" class="btn__two primary__btn">{{ cms('dedicatedHosting.pricing_plan.t11') }}</a>
                                 </td>
                             </tr>
                             <tr>
@@ -134,7 +134,7 @@
                                 <td class="storage">{{ cms('dedicatedHosting.pricing_plan.t15') }}</td>
                                 <td class="price">{{ cms('dedicatedHosting.pricing_plan.t16') }}</td>
                                 <td>
-                                    <div class="btn__two primary__btn">{{ cms('dedicatedHosting.pricing_plan.t17') }}</div>
+                                    <a href="{{ cms_url(cms('dedicatedHosting.pricing_plan.l17')) }}" class="btn__two primary__btn">{{ cms('dedicatedHosting.pricing_plan.t17') }}</a>
                                 </td>
                             </tr>
                             <tr>
@@ -144,7 +144,7 @@
                                 <td class="storage">{{ cms('dedicatedHosting.pricing_plan.t21') }}</td>
                                 <td class="price">{{ cms('dedicatedHosting.pricing_plan.t22') }}</td>
                                 <td>
-                                    <div class="btn__two primary__btn">{{ cms('dedicatedHosting.pricing_plan.t23') }}</div>
+                                    <a href="{{ cms_url(cms('dedicatedHosting.pricing_plan.l23')) }}" class="btn__two primary__btn">{{ cms('dedicatedHosting.pricing_plan.t23') }}</a>
                                 </td>
                             </tr>
                             <tr>
@@ -154,7 +154,7 @@
                                 <td class="storage">{{ cms('dedicatedHosting.pricing_plan.t27') }}</td>
                                 <td class="price">{{ cms('dedicatedHosting.pricing_plan.t28') }}</td>
                                 <td>
-                                    <div class="btn__two primary__btn">{{ cms('dedicatedHosting.pricing_plan.t29') }}</div>
+                                    <a href="{{ cms_url(cms('dedicatedHosting.pricing_plan.l29')) }}" class="btn__two primary__btn">{{ cms('dedicatedHosting.pricing_plan.t29') }}</a>
                                 </td>
                             </tr>
                             <tr>
@@ -164,7 +164,7 @@
                                 <td class="storage">{{ cms('dedicatedHosting.pricing_plan.t33') }}</td>
                                 <td class="price">{{ cms('dedicatedHosting.pricing_plan.t34') }}</td>
                                 <td>
-                                    <div class="btn__two primary__btn">{{ cms('dedicatedHosting.pricing_plan.t35') }}</div>
+                                    <a href="{{ cms_url(cms('dedicatedHosting.pricing_plan.l35')) }}" class="btn__two primary__btn">{{ cms('dedicatedHosting.pricing_plan.t35') }}</a>
                                 </td>
                             </tr>
                             <tr>
@@ -174,7 +174,7 @@
                                 <td class="storage">{{ cms('dedicatedHosting.pricing_plan.t39') }}</td>
                                 <td class="price">{{ cms('dedicatedHosting.pricing_plan.t40') }}</td>
                                 <td>
-                                    <div class="btn__two primary__btn">{{ cms('dedicatedHosting.pricing_plan.t41') }}</div>
+                                    <a href="{{ cms_url(cms('dedicatedHosting.pricing_plan.l41')) }}" class="btn__two primary__btn">{{ cms('dedicatedHosting.pricing_plan.t41') }}</a>
                                 </td>
                             </tr>
                             <tr>
@@ -184,7 +184,7 @@
                                 <td class="storage">{{ cms('dedicatedHosting.pricing_plan.t45') }}</td>
                                 <td class="price">{{ cms('dedicatedHosting.pricing_plan.t46') }}</td>
                                 <td>
-                                    <div class="btn__two primary__btn">{{ cms('dedicatedHosting.pricing_plan.t47') }}</div>
+                                    <a href="{{ cms_url(cms('dedicatedHosting.pricing_plan.l47')) }}" class="btn__two primary__btn">{{ cms('dedicatedHosting.pricing_plan.t47') }}</a>
                                 </td>
                             </tr>
                             <tr>
@@ -194,7 +194,7 @@
                                 <td class="storage">{{ cms('dedicatedHosting.pricing_plan.t51') }}</td>
                                 <td class="price">{{ cms('dedicatedHosting.pricing_plan.t52') }}</td>
                                 <td>
-                                    <div class="btn__two primary__btn">{{ cms('dedicatedHosting.pricing_plan.t53') }}</div>
+                                    <a href="{{ cms_url(cms('dedicatedHosting.pricing_plan.l53')) }}" class="btn__two primary__btn">{{ cms('dedicatedHosting.pricing_plan.t53') }}</a>
                                 </td>
                             </tr>
                         </tbody>
@@ -222,7 +222,7 @@
                                 <td class="storage">{{ cms('dedicatedHosting.pricing_plan_2.t9') }}</td>
                                 <td class="price">{{ cms('dedicatedHosting.pricing_plan_2.t10') }}</td>
                                 <td>
-                                    <div class="btn__two primary__btn">{{ cms('dedicatedHosting.pricing_plan_2.t11') }}</div>
+                                    <a href="{{ cms_url(cms('dedicatedHosting.pricing_plan_2.l11')) }}" class="btn__two primary__btn">{{ cms('dedicatedHosting.pricing_plan_2.t11') }}</a>
                                 </td>
                             </tr>
                             <tr>
@@ -232,7 +232,7 @@
                                 <td class="storage">{{ cms('dedicatedHosting.pricing_plan_2.t15') }}</td>
                                 <td class="price">{{ cms('dedicatedHosting.pricing_plan_2.t16') }}</td>
                                 <td>
-                                    <div class="btn__two primary__btn">{{ cms('dedicatedHosting.pricing_plan_2.t17') }}</div>
+                                    <a href="{{ cms_url(cms('dedicatedHosting.pricing_plan_2.l17')) }}" class="btn__two primary__btn">{{ cms('dedicatedHosting.pricing_plan_2.t17') }}</a>
                                 </td>
                             </tr>
                             <tr>
@@ -242,7 +242,7 @@
                                 <td class="storage">{{ cms('dedicatedHosting.pricing_plan_2.t21') }}</td>
                                 <td class="price">{{ cms('dedicatedHosting.pricing_plan_2.t22') }}</td>
                                 <td>
-                                    <div class="btn__two primary__btn">{{ cms('dedicatedHosting.pricing_plan_2.t23') }}</div>
+                                    <a href="{{ cms_url(cms('dedicatedHosting.pricing_plan_2.l23')) }}" class="btn__two primary__btn">{{ cms('dedicatedHosting.pricing_plan_2.t23') }}</a>
                                 </td>
                             </tr>
                             <tr>
@@ -252,7 +252,7 @@
                                 <td class="storage">{{ cms('dedicatedHosting.pricing_plan_2.t27') }}</td>
                                 <td class="price">{{ cms('dedicatedHosting.pricing_plan_2.t28') }}</td>
                                 <td>
-                                    <div class="btn__two primary__btn">{{ cms('dedicatedHosting.pricing_plan_2.t29') }}</div>
+                                    <a href="{{ cms_url(cms('dedicatedHosting.pricing_plan_2.l29')) }}" class="btn__two primary__btn">{{ cms('dedicatedHosting.pricing_plan_2.t29') }}</a>
                                 </td>
                             </tr>
                             <tr>
@@ -262,7 +262,7 @@
                                 <td class="storage">{{ cms('dedicatedHosting.pricing_plan_2.t33') }}</td>
                                 <td class="price">{{ cms('dedicatedHosting.pricing_plan_2.t34') }}</td>
                                 <td>
-                                    <div class="btn__two primary__btn">{{ cms('dedicatedHosting.pricing_plan_2.t35') }}</div>
+                                    <a href="{{ cms_url(cms('dedicatedHosting.pricing_plan_2.l35')) }}" class="btn__two primary__btn">{{ cms('dedicatedHosting.pricing_plan_2.t35') }}</a>
                                 </td>
                             </tr>
                             <tr>
@@ -272,7 +272,7 @@
                                 <td class="storage">{{ cms('dedicatedHosting.pricing_plan_2.t39') }}</td>
                                 <td class="price">{{ cms('dedicatedHosting.pricing_plan_2.t40') }}</td>
                                 <td>
-                                    <div class="btn__two primary__btn">{{ cms('dedicatedHosting.pricing_plan_2.t41') }}</div>
+                                    <a href="{{ cms_url(cms('dedicatedHosting.pricing_plan_2.l41')) }}" class="btn__two primary__btn">{{ cms('dedicatedHosting.pricing_plan_2.t41') }}</a>
                                 </td>
                             </tr>
                             <tr>
@@ -282,7 +282,7 @@
                                 <td class="storage">{{ cms('dedicatedHosting.pricing_plan_2.t45') }}</td>
                                 <td class="price">{{ cms('dedicatedHosting.pricing_plan_2.t46') }}</td>
                                 <td>
-                                    <div class="btn__two primary__btn">{{ cms('dedicatedHosting.pricing_plan_2.t47') }}</div>
+                                    <a href="{{ cms_url(cms('dedicatedHosting.pricing_plan_2.l47')) }}" class="btn__two primary__btn">{{ cms('dedicatedHosting.pricing_plan_2.t47') }}</a>
                                 </td>
                             </tr>
                             <tr>
@@ -292,7 +292,7 @@
                                 <td class="storage">{{ cms('dedicatedHosting.pricing_plan_2.t51') }}</td>
                                 <td class="price">{{ cms('dedicatedHosting.pricing_plan_2.t52') }}</td>
                                 <td>
-                                    <div class="btn__two primary__btn">{{ cms('dedicatedHosting.pricing_plan_2.t53') }}</div>
+                                    <a href="{{ cms_url(cms('dedicatedHosting.pricing_plan_2.l53')) }}" class="btn__two primary__btn">{{ cms('dedicatedHosting.pricing_plan_2.t53') }}</a>
                                 </td>
                             </tr>
                         </tbody>
