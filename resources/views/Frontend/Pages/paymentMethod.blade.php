@@ -36,88 +36,79 @@
     </div>
     <!-- shared hosting banner end-->
 
-    <!-- payment option start-->
-    <section class="rts-payment-option section__padding">
+    <!-- EPS payment options start-->
+    @php
+        $eps = fn ($k) => cms('paymentMethod.eps_area.' . $k);
+        $chips = fn ($k) => array_values(array_filter(array_map('trim', explode(',', (string) $eps($k)))));
+        $groups = [
+            ['t5', 't6', '<rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/>'],
+            ['t7', 't8', '<rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/>'],
+            ['t9', 't10', '<path d="M3 10l9-6 9 6M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 20h18"/>'],
+        ];
+        $steps = [['t12', 't13'], ['t14', 't15'], ['t16', 't17']];
+    @endphp
+    <section class="eps-pay section__padding">
         <div class="container">
-            <div class="row justify-content-center">
-                <div class="rts-section w-440 text-center">
-                    <h2 class="rts-section__title" data-sal="slide-down" data-sal-delay="100" data-sal-duration="800">{{ cms('paymentMethod.header_area.t10') }}</h2>
-                    <p class="rts-section__description" data-sal="slide-down" data-sal-delay="300" data-sal-duration="800">{{ cms('paymentMethod.header_area.t11') }}</p>
-                </div>
+            <div class="eps-pay__head text-center">
+                <span class="eps-pay__eyebrow">
+                    <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.4 9.4-8 11-4.6-1.6-8-6-8-11V5l8-3z" fill="currentColor"/><path d="M8.5 12l2.5 2.5 4.5-5" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    {{ $eps('t1') }}
+                </span>
+                <h2 class="eps-pay__title">{{ $eps('t2') }}</h2>
+                <p class="eps-pay__desc">{{ $eps('t3') }}</p>
             </div>
-            <div class="section-inner">
-                <div class="row g-5 justify-content-center">
-                    <div class="col-lg-6">
-                        <div class="payment-method-wrapper">
-                            <h3 class="heading-title">{{ cms('paymentMethod.header_area.t12') }}</h3>
-                            <ul class="brand-area">
-                                <li>
-                                    <a href="#"><img src="{{ cms_img(cms('paymentMethod.header_area.i13')) }}" alt=""></a>
-                                </li>
-                                <li>
-                                    <a href="#"><img src="{{ cms_img(cms('paymentMethod.header_area.i14')) }}" alt=""></a>
-                                </li>
-                                <li>
-                                    <a href="#"><img src="{{ cms_img(cms('paymentMethod.header_area.i15')) }}" alt=""></a>
-                                </li>
-                                <li>
-                                    <a href="#"><img src="{{ cms_img(cms('paymentMethod.header_area.i16')) }}" alt=""></a>
-                                </li>
-                                <li>
-                                    <a href="#"><img src="{{ cms_img(cms('paymentMethod.header_area.i17')) }}" alt=""></a>
-                                </li>
-                                <li>
-                                    <a href="#"><img src="{{ cms_img(cms('paymentMethod.header_area.i18')) }}" alt=""></a>
-                                </li>
-                            </ul>
+
+            <div class="eps-pay__banner">
+                <img src="{{ cms_img($eps('i4')) }}" width="2000" height="360" loading="lazy" decoding="async"
+                     alt="Pay with Visa, Mastercard, American Express, DBBL Nexus, UnionPay, bKash, Nagad, Rocket, Upay, Tap, OK Wallet, mCash, Meghna Pay and CellFin. Verified by EPS.">
+            </div>
+
+            <div class="row g-4 eps-pay__groups">
+                @foreach ($groups as [$title, $list, $icon])
+                    @if (filled($eps($title)))
+                        <div class="col-lg-4 col-md-6">
+                            <div class="eps-pay__group">
+                                <span class="eps-pay__icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{!! $icon !!}</svg></span>
+                                <h3 class="eps-pay__group-title">{{ $eps($title) }}</h3>
+                                <ul class="eps-pay__chips">
+                                    @foreach ($chips($list) as $chip)
+                                        <li>{{ $chip }}</li>
+                                    @endforeach
+                                </ul>
+                            </div>
                         </div>
-                    </div>
-                    <div class="col-lg-6">
-                        <div class="payment-method-wrapper method-2">
-                            <h3 class="heading-title">{{ cms('paymentMethod.header_area.t19') }}</h3>
-                            <ul class="brand-area">
-                                <li>
-                                    <a href="#"><img src="{{ cms_img(cms('paymentMethod.header_area.i20')) }}" alt=""></a>
-                                </li>
-                                <li>
-                                    <a href="#"><img src="{{ cms_img(cms('paymentMethod.header_area.i21')) }}" alt=""></a>
-                                </li>
-                                <li>
-                                    <a href="#"><img src="{{ cms_img(cms('paymentMethod.header_area.i22')) }}" alt=""></a>
-                                </li>
-                                <li>
-                                    <a href="#"><img src="{{ cms_img(cms('paymentMethod.header_area.i23')) }}" alt=""></a>
-                                </li>
-                                <li>
-                                    <a href="#"><img src="{{ cms_img(cms('paymentMethod.header_area.i24')) }}" alt=""></a>
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
-                    <div class="col-lg-6">
-                        <div class="payment-method-wrapper method-3">
-                            <h3 class="heading-title">{{ cms('paymentMethod.header_area.t25') }}</h3>
-                            <ul class="brand-area">
-                                <li>
-                                    <a href="#"><img src="{{ cms_img(cms('paymentMethod.header_area.i26')) }}" alt=""></a>
-                                </li>
-                                <li>
-                                    <a href="#"><img src="{{ cms_img(cms('paymentMethod.header_area.i27')) }}" alt=""></a>
-                                </li>
-                                <li>
-                                    <a href="#"><img src="{{ cms_img(cms('paymentMethod.header_area.i28')) }}" alt=""></a>
-                                </li>
-                                <li>
-                                    <a href="#"><img src="{{ cms_img(cms('paymentMethod.header_area.i29')) }}" alt=""></a>
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
+                    @endif
+                @endforeach
+            </div>
+
+            <div class="eps-pay__steps">
+                <h3 class="eps-pay__steps-title">{{ $eps('t11') }}</h3>
+                <ol class="row g-4">
+                    @foreach ($steps as $i => [$title, $text])
+                        <li class="col-md-4">
+                            <div class="eps-pay__step">
+                                <span class="eps-pay__num">{{ $i + 1 }}</span>
+                                <h4>{{ $eps($title) }}</h4>
+                                <p>{{ $eps($text) }}</p>
+                            </div>
+                        </li>
+                    @endforeach
+                </ol>
+                @if (filled($eps('t18')))
+                    <p class="eps-pay__note">{{ $eps('t18') }}</p>
+                @endif
+                <div class="eps-pay__actions">
+                    @if (filled($eps('t19')))
+                        <a href="{{ cms_url($eps('l20')) }}" class="btn__two primary__btn">{{ $eps('t19') }} <i class="fa-regular fa-arrow-right"></i></a>
+                    @endif
+                    @if (filled($eps('t21')))
+                        <a href="{{ cms_url($eps('l22')) }}" class="btn__two eps-pay__btn-outline">{{ $eps('t21') }}</a>
+                    @endif
                 </div>
             </div>
         </div>
     </section>
-    <!-- payment option end-->
+    <!-- EPS payment options end-->
 
     <!-- SUPPORT AREA -->
     <div class="rts-support black__friday--support">
