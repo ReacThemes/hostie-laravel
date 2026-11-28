@@ -142,43 +142,43 @@
             <div class="row justify-content-center">
                 <div class="col-lg-8">
                     <div class="rts-section text-center">
-                        <h2 class="rts-section__title mb-0" data-sal="slide-down" data-sal-delay="100" data-sal-duration="800">{{ cms('paymentMethod.shared_hosting_faq.t1') }}</h2>
+                        <h2 class="rts-section__title mb-0" data-sal="slide-down" data-sal-delay="100" data-sal-duration="800">{{ cms('paymentMethod.payment_faq.t1') }}</h2>
                     </div>
                     <div class="rts-faq__accordion" data-sal="slide-down" data-sal-delay="100" data-sal-duration="800">
                         <div class="accordion accordion-flush" id="rts-accordion">
                             <div class="accordion-item active">
                                 <div class="accordion-header" id="first">
                                     <h4 class="accordion-button collapse show" data-bs-toggle="collapse" data-bs-target="#item__one" aria-expanded="false" aria-controls="item__one">
-                                        {{ cms('paymentMethod.shared_hosting_faq.t2') }}
+                                        {{ cms('paymentMethod.payment_faq.q1') }}
                                     </h4>
                                 </div>
                                 <div id="item__one" class="accordion-collapse collapse collapse show" aria-labelledby="first" data-bs-parent="#rts-accordion">
                                     <div class="accordion-body">
-                                        {{ cms('paymentMethod.shared_hosting_faq.t3') }}
+                                        {{ cms('paymentMethod.payment_faq.a1') }}
                                     </div>
                                 </div>
                             </div>
                             <div class="accordion-item">
                                 <div class="accordion-header" id="two">
                                     <h4 class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#item__two" aria-expanded="false" aria-controls="item__two">
-                                        {{ cms('paymentMethod.shared_hosting_faq.t4') }}
+                                        {{ cms('paymentMethod.payment_faq.q2') }}
                                     </h4>
                                 </div>
                                 <div id="item__two" class="accordion-collapse collapse" aria-labelledby="two" data-bs-parent="#rts-accordion">
                                     <div class="accordion-body">
-                                        {{ cms('paymentMethod.shared_hosting_faq.t5') }}
+                                        {{ cms('paymentMethod.payment_faq.a2') }}
                                     </div>
                                 </div>
                             </div>
                             <div class="accordion-item">
                                 <div class="accordion-header" id="three">
                                     <h4 class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#item__three" aria-expanded="false" aria-controls="item__three">
-                                        {{ cms('paymentMethod.shared_hosting_faq.t6') }}
+                                        {{ cms('paymentMethod.payment_faq.q3') }}
                                     </h4>
                                 </div>
                                 <div id="item__three" class="accordion-collapse collapse" aria-labelledby="three" data-bs-parent="#rts-accordion">
                                     <div class="accordion-body">
-                                        {{ cms('paymentMethod.shared_hosting_faq.t7') }}
+                                        {{ cms('paymentMethod.payment_faq.a3') }}
                                     </div>
                                 </div>
                             </div>
@@ -186,24 +186,24 @@
                             <div class="accordion-item">
                                 <div class="accordion-header" id="four">
                                     <h4 class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#item__four" aria-expanded="false" aria-controls="item__four">
-                                        {{ cms('paymentMethod.shared_hosting_faq.t8') }}
+                                        {{ cms('paymentMethod.payment_faq.q4') }}
                                     </h4>
                                 </div>
                                 <div id="item__four" class="accordion-collapse collapse" aria-labelledby="four" data-bs-parent="#rts-accordion">
                                     <div class="accordion-body">
-                                        {{ cms('paymentMethod.shared_hosting_faq.t9') }}
+                                        {{ cms('paymentMethod.payment_faq.a4') }}
                                     </div>
                                 </div>
                             </div>
                             <div class="accordion-item">
                                 <div class="accordion-header" id="five">
                                     <h4 class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#item__five" aria-expanded="false" aria-controls="item__four">
-                                        {{ cms('paymentMethod.shared_hosting_faq.t10') }}
+                                        {{ cms('paymentMethod.payment_faq.q5') }}
                                     </h4>
                                 </div>
                                 <div id="item__five" class="accordion-collapse collapse" aria-labelledby="five" data-bs-parent="#rts-accordion">
                                     <div class="accordion-body">
-                                        {{ cms('paymentMethod.shared_hosting_faq.t11') }}
+                                        {{ cms('paymentMethod.payment_faq.a5') }}
                                     </div>
                                 </div>
                             </div>

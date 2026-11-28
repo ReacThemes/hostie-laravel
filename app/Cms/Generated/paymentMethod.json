@@ -262,74 +262,74 @@
     }
    ]
   },
-  "shared_hosting_faq": {
-   "label": "Shared Hosting Faq",
+  "payment_faq": {
+   "label": "Payments FAQ",
    "fields": [
     {
      "type": "text",
      "name": "t1",
-     "label": "Payments FAQs",
+     "label": "Title",
      "default": "Payments FAQs"
     },
     {
      "type": "text",
-     "name": "t2",
-     "label": "Why buy a domain name from Hostixe?",
-     "default": "Why buy a domain name from Hostixe?"
+     "name": "q1",
+     "label": "Question 1",
+     "default": "Which payment methods can I use?"
     },
     {
      "type": "textarea",
-     "name": "t3",
-     "label": "Above all else, we strive to deliver outstandin…",
-     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from Hostixe, we guarantee it will be handed over."
+     "name": "a1",
+     "label": "Answer 1",
+     "default": "Visa, Mastercard, American Express, UnionPay, DBBL Nexus, bKash, Nagad, Rocket, Upay, Tap, OK Wallet, mCash, Meghna Pay and CellFin. All of them work through EPS: choose EPS Payment Gateway at checkout or on your invoice."
     },
     {
      "type": "text",
-     "name": "t4",
-     "label": "How does domain registration work?",
-     "default": "How does domain registration work?"
+     "name": "q2",
+     "label": "Question 2",
+     "default": "Which currency will I be charged in?"
     },
     {
      "type": "textarea",
-     "name": "t5",
-     "label": "Above all else, we strive to deliver outstandin…",
-     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from Hostixe, we guarantee it will be handed over."
+     "name": "a2",
+     "label": "Answer 2",
+     "default": "All prices and invoices are in Bangladeshi Taka (BDT)."
     },
     {
      "type": "text",
-     "name": "t6",
-     "label": "Why is domain name registration required?",
-     "default": "Why is domain name registration required?"
+     "name": "q3",
+     "label": "Question 3",
+     "default": "When will my invoice show as paid?"
     },
     {
      "type": "textarea",
-     "name": "t7",
-     "label": "Above all else, we strive to deliver outstandin…",
-     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from Hostixe, we guarantee it will be handed over."
+     "name": "a3",
+     "label": "Answer 3",
+     "default": "Right after you complete the payment on the EPS page. You are sent back to your invoice and it is marked paid automatically, so your order can be activated."
     },
     {
      "type": "text",
-     "name": "t8",
-     "label": "Why is domain name registration required?",
-     "default": "Why is domain name registration required?"
+     "name": "q4",
+     "label": "Question 4",
+     "default": "I paid, but my invoice still says Unpaid. What should I do?"
     },
     {
      "type": "textarea",
-     "name": "t9",
-     "label": "Above all else, we strive to deliver outstandin…",
-     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from Hostixe, we guarantee it will be handed over."
+     "name": "a4",
+     "label": "Answer 4",
+     "default": "Please don't pay again. Our system re-checks payments with EPS automatically, so wait about 20 minutes. If it is still unpaid after that, contact support with your invoice number and EPS transaction ID."
     },
     {
      "type": "text",
-     "name": "t10",
-     "label": "Why is domain name registration required?",
-     "default": "Why is domain name registration required?"
+     "name": "q5",
+     "label": "Question 5",
+     "default": "Is it safe to pay online?"
     },
     {
      "type": "textarea",
-     "name": "t11",
-     "label": "Above all else, we strive to deliver outstandin…",
-     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from Hostixe, we guarantee it will be handed over."
+     "name": "a5",
+     "label": "Answer 5",
+     "default": "Yes. You pay on EPS's secure payment page, not on our website. Hostixe never sees your card number, PIN or wallet password."
     }
    ]
   },
