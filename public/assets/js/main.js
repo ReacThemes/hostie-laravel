@@ -526,5 +526,5 @@
     card.classList.add('active');
   });
 
-  // (currency converter removed: the site uses a single currency, BDT)
+  // (currency converter removed: the currency symbol is set once in Admin > Site Settings)
 })(jQuery, window)  

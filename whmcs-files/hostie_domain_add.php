@@ -1,10 +1,10 @@
 <?php
 /**
- * Hostixe: add a domain registration straight to the WHMCS cart.
+ * Hostie: add a domain registration straight to the WHMCS cart.
  *
- *   GET hostixe_domain_add.php?domain=example.com
+ *   GET hostie_domain_add.php?domain=example.com
  *
- * Used by the "Add to cart" buttons of the domain search on hostixe.com. The page adds the
+ * Used by the "Add to cart" buttons of the live domain search on the Hostie website. The page adds the
  * domain through WHMCS's own cart action (cart.php a=addToCart, with this visitor's session
  * token; WHMCS checks availability again) and then opens the domain configuration step.
  * If it can't be added (taken, not sold, no JavaScript) the visitor lands on the normal

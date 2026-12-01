@@ -29,7 +29,7 @@ class AdminPanelProvider extends PanelProvider
             ->id('admin')
             ->path('admin')
             ->login()
-            ->brandName('Hostixe')
+            ->brandName('Hostie')
             ->profile()
             ->colors([
                 'primary' => Color::hex('#f59e0b'),

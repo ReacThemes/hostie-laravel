@@ -1,5 +1,5 @@
 <style>
-/* Hostixe admin polish (no build step needed) */
+/* Hostie admin polish (no build step needed) */
 .fi-body{background:#f4f6fa}
 .dark .fi-body{background:#0b1020}
 .fi-sidebar{border-right:1px solid rgba(100,116,139,.15);box-shadow:none}

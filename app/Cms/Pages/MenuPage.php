@@ -48,15 +48,15 @@ class MenuPage
                                 'columns' => '4',
                                 'children' => [
                                     [
-                                        'label' => 'About Hostixe',
+                                        'label' => 'About Hostie',
                                         'url' => '/about',
-                                        'description' => 'Get know about Hostixe',
+                                        'description' => 'Get know about Hostie',
                                         'icon' => 'assets/images/mega-menu/01.svg',
                                     ],
                                     [
                                         'label' => 'Pricing',
                                         'url' => '/pricing',
-                                        'description' => 'Hostixe provide pro price',
+                                        'description' => 'Hostie provide pro price',
                                         'icon' => 'assets/images/mega-menu/03.svg',
                                     ],
                                     [
@@ -74,7 +74,7 @@ class MenuPage
                                     [
                                         'label' => 'Blog',
                                         'url' => '/blog',
-                                        'description' => 'Read Hostixe artical',
+                                        'description' => 'Read Hostie artical',
                                         'icon' => 'assets/images/mega-menu/07.svg',
                                     ],
                                     [
@@ -92,7 +92,7 @@ class MenuPage
                                     [
                                         'label' => 'Pricing Package',
                                         'url' => '/pricing-package',
-                                        'description' => 'Hostixe provide pro price',
+                                        'description' => 'Hostie provide pro price',
                                         'icon' => 'assets/images/mega-menu/03.svg',
                                     ],
                                     [
@@ -110,7 +110,7 @@ class MenuPage
                                     [
                                         'label' => 'Blog List',
                                         'url' => '/blog-list',
-                                        'description' => 'Read Hostixe artical',
+                                        'description' => 'Read Hostie artical',
                                         'icon' => 'assets/images/mega-menu/07.svg',
                                     ],
                                     [
@@ -128,7 +128,7 @@ class MenuPage
                                     [
                                         'label' => 'Pricing Comparision',
                                         'url' => '/pricing-comparision',
-                                        'description' => 'Hostixe provide pro price',
+                                        'description' => 'Hostie provide pro price',
                                         'icon' => 'assets/images/mega-menu/03.svg',
                                     ],
                                     [
@@ -146,7 +146,7 @@ class MenuPage
                                     [
                                         'label' => 'Blog Grid',
                                         'url' => '/blog-grid',
-                                        'description' => 'Read Hostixe artical',
+                                        'description' => 'Read Hostie artical',
                                         'icon' => 'assets/images/mega-menu/07.svg',
                                     ],
                                     [
@@ -158,7 +158,7 @@ class MenuPage
                                     [
                                         'label' => 'Contact',
                                         'url' => '/contact',
-                                        'description' => 'Contact with Hostixe',
+                                        'description' => 'Contact with Hostie',
                                         'icon' => 'assets/images/mega-menu/16.svg',
                                     ],
                                     [
@@ -176,13 +176,13 @@ class MenuPage
                                     [
                                         'label' => 'Knowledgebase',
                                         'url' => '/knowledgebase',
-                                        'description' => 'Read Hostixe article',
+                                        'description' => 'Read Hostie article',
                                         'icon' => 'assets/images/mega-menu/11.svg',
                                     ],
                                     [
                                         'label' => 'Blog Details',
                                         'url' => '/blog-details',
-                                        'description' => 'Read Hostixe artical',
+                                        'description' => 'Read Hostie artical',
                                         'icon' => 'assets/images/mega-menu/07.svg',
                                     ],
                                     [

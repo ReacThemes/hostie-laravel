@@ -223,7 +223,7 @@
      "type": "textarea",
      "name": "t24",
      "label": "By submitting your information you provide writ…",
-     "default": "By submitting your information you provide written consent to Hostixe and its family of brands contacting you."
+     "default": "By submitting your information you provide written consent to Hostie and its family of brands contacting you."
     },
     {
      "type": "text",

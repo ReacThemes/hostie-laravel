@@ -61,13 +61,13 @@
    ]
   },
   "hostie_feature_area": {
-   "label": "Hostixe Feature Area",
+   "label": "Hostie Feature Area",
    "fields": [
     {
      "type": "text",
      "name": "t1",
-     "label": "Hostixe Email Key Features",
-     "default": "Hostixe Email Key Features"
+     "label": "Hostie Email Key Features",
+     "default": "Hostie Email Key Features"
     },
     {
      "type": "text",
@@ -321,7 +321,7 @@
    ]
   },
   "hostie_cta": {
-   "label": "Hostixe Cta",
+   "label": "Hostie Cta",
    "fields": [
     {
      "type": "text",

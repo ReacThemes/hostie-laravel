@@ -1,6 +1,6 @@
-# Hostixe
+# Hostie – Web Hosting & WHMCS Laravel Website
 
-Hosting company website: Laravel 13 + Filament 5 admin panel. Every text, image, link, menu item, blog post and page is editable from the admin. Customer accounts, billing and domain search live in WHMCS (`portal.hostixe.com`).
+Hosting company website: Laravel 13 + Filament 5 admin panel. Every text, image, link, menu item, blog post and page is editable from the admin. 11 home page designs. Customer accounts, billing and domain orders are handled by your WHMCS (set its address in **Site Settings > WHMCS / Billing Connection**). Optional WHMCS add-ons for a live domain search are in `whmcs-files/` (see its README).
 
 ## Requirements
 PHP 8.3+ (8.4 recommended), MySQL/MariaDB, Composer. Node is **not** needed (assets are pre-built).

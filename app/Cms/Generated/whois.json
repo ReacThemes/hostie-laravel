@@ -84,8 +84,8 @@
     {
      "type": "text",
      "name": "t3",
-     "label": "Hostixe WHOIS search tool helps you check whethe…",
-     "default": "Hostixe WHOIS search tool helps you check whether your chosen domain name is available."
+     "label": "Hostie WHOIS search tool helps you check whethe…",
+     "default": "Hostie WHOIS search tool helps you check whether your chosen domain name is available."
     },
     {
      "type": "image",
@@ -102,8 +102,8 @@
     {
      "type": "text",
      "name": "t6",
-     "label": "Hostixe WHOIS search tool helps you check whethe…",
-     "default": "Hostixe WHOIS search tool helps you check whether your chosen domain name is available."
+     "label": "Hostie WHOIS search tool helps you check whethe…",
+     "default": "Hostie WHOIS search tool helps you check whether your chosen domain name is available."
     },
     {
      "type": "image",
@@ -120,8 +120,8 @@
     {
      "type": "text",
      "name": "t9",
-     "label": "Hostixe WHOIS search tool helps you check whethe…",
-     "default": "Hostixe WHOIS search tool helps you check whether your chosen domain name is available."
+     "label": "Hostie WHOIS search tool helps you check whethe…",
+     "default": "Hostie WHOIS search tool helps you check whether your chosen domain name is available."
     }
    ]
   },
@@ -137,8 +137,8 @@
     {
      "type": "textarea",
      "name": "t2",
-     "label": "Hostixe WHOIS lookup tool shows the latest data…",
-     "default": "Hostixe WHOIS lookup tool shows the latest data registered on the official WHOIS domain database. It can be used obtaining information about the domain's registrant as many times."
+     "label": "Hostie WHOIS lookup tool shows the latest data…",
+     "default": "Hostie WHOIS lookup tool shows the latest data registered on the official WHOIS domain database. It can be used obtaining information about the domain's registrant as many times."
     },
     {
      "type": "text",
@@ -232,7 +232,7 @@
      "type": "textarea",
      "name": "t3",
      "label": "Above all else, we strive to deliver outstandin…",
-     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from Hostixe, we guarantee it will be handed over."
+     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from Hostie, we guarantee it will be handed over."
     },
     {
      "type": "text",
@@ -244,7 +244,7 @@
      "type": "textarea",
      "name": "t5",
      "label": "Above all else, we strive to deliver outstandin…",
-     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from Hostixe, we guarantee it will be handed over."
+     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from Hostie, we guarantee it will be handed over."
     },
     {
      "type": "text",
@@ -256,7 +256,7 @@
      "type": "textarea",
      "name": "t7",
      "label": "Above all else, we strive to deliver outstandin…",
-     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from Hostixe, we guarantee it will be handed over."
+     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from Hostie, we guarantee it will be handed over."
     },
     {
      "type": "text",
@@ -268,7 +268,7 @@
      "type": "textarea",
      "name": "t9",
      "label": "Above all else, we strive to deliver outstandin…",
-     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from Hostixe, we guarantee it will be handed over."
+     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from Hostie, we guarantee it will be handed over."
     },
     {
      "type": "text",
@@ -280,12 +280,12 @@
      "type": "textarea",
      "name": "t11",
      "label": "Above all else, we strive to deliver outstandin…",
-     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from Hostixe, we guarantee it will be handed over."
+     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from Hostie, we guarantee it will be handed over."
     }
    ]
   },
   "hostie_cta": {
-   "label": "Hostixe Cta",
+   "label": "Hostie Cta",
    "fields": [
     {
      "type": "text",

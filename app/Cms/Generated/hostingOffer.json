@@ -1226,8 +1226,8 @@
         {
           "type": "text",
           "name": "t4",
-          "label": "৳79.63",
-          "default": "৳79.63"
+          "label": "$79.63",
+          "default": "$79.63"
         },
         {
           "type": "text",
@@ -1370,8 +1370,8 @@
         {
           "type": "text",
           "name": "t28",
-          "label": "৳151.63",
-          "default": "৳151.63"
+          "label": "$151.63",
+          "default": "$151.63"
         },
         {
           "type": "text",
@@ -1520,8 +1520,8 @@
         {
           "type": "text",
           "name": "t53",
-          "label": "৳235.63",
-          "default": "৳235.63"
+          "label": "$235.63",
+          "default": "$235.63"
         },
         {
           "type": "text",
@@ -1664,8 +1664,8 @@
         {
           "type": "text",
           "name": "t77",
-          "label": "৳353.63",
-          "default": "৳353.63"
+          "label": "$353.63",
+          "default": "$353.63"
         },
         {
           "type": "text",
@@ -1797,12 +1797,12 @@
           "type": "url",
           "name": "l98_url",
           "label": "View all plan button link",
-          "default": "{whmcs}/index.php?rp=/store/shared-hosting"
+          "default": "{whmcs}/cart.php"
         }
       ]
     },
     "hostie_security_announcement_section": {
-      "label": "Hostixe Security Announcement Section",
+      "label": "Hostie Security Announcement Section",
       "fields": [
         {
           "type": "image",
@@ -1920,7 +1920,7 @@
           "type": "textarea",
           "name": "t4",
           "label": "Above all else, we strive to deliver outstandin…",
-          "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from Hostixe, we guarantee it will be handed over."
+          "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from Hostie, we guarantee it will be handed over."
         },
         {
           "type": "text",
@@ -1932,7 +1932,7 @@
           "type": "textarea",
           "name": "t6",
           "label": "Above all else, we strive to deliver outstandin…",
-          "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from Hostixe, we guarantee it will be handed over."
+          "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from Hostie, we guarantee it will be handed over."
         },
         {
           "type": "text",
@@ -1944,7 +1944,7 @@
           "type": "textarea",
           "name": "t8",
           "label": "Above all else, we strive to deliver outstandin…",
-          "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from Hostixe, we guarantee it will be handed over."
+          "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from Hostie, we guarantee it will be handed over."
         },
         {
           "type": "text",
@@ -1956,7 +1956,7 @@
           "type": "textarea",
           "name": "t10",
           "label": "Above all else, we strive to deliver outstandin…",
-          "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from Hostixe, we guarantee it will be handed over."
+          "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from Hostie, we guarantee it will be handed over."
         },
         {
           "type": "text",
@@ -1968,12 +1968,12 @@
           "type": "textarea",
           "name": "t12",
           "label": "Above all else, we strive to deliver outstandin…",
-          "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from Hostixe, we guarantee it will be handed over."
+          "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from Hostie, we guarantee it will be handed over."
         }
       ]
     },
     "hostie_cta": {
-      "label": "Hostixe Cta",
+      "label": "Hostie Cta",
       "fields": [
         {
           "type": "text",

@@ -168,7 +168,7 @@
    ]
   },
   "promote_hostie": {
-   "label": "Promote Hostixe",
+   "label": "Promote Hostie",
    "fields": [
     {
      "type": "text",
@@ -244,14 +244,14 @@
     {
      "type": "text",
      "name": "t2",
-     "label": "Why buy a domain name from Hostixe?",
-     "default": "Why buy a domain name from Hostixe?"
+     "label": "Why buy a domain name from Hostie?",
+     "default": "Why buy a domain name from Hostie?"
     },
     {
      "type": "textarea",
      "name": "t3",
      "label": "Above all else, we strive to deliver outstandin…",
-     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from Hostixe, we guarantee it will be handed over."
+     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from Hostie, we guarantee it will be handed over."
     },
     {
      "type": "text",
@@ -263,7 +263,7 @@
      "type": "textarea",
      "name": "t5",
      "label": "Above all else, we strive to deliver outstandin…",
-     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from Hostixe, we guarantee it will be handed over."
+     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from Hostie, we guarantee it will be handed over."
     },
     {
      "type": "text",
@@ -275,7 +275,7 @@
      "type": "textarea",
      "name": "t7",
      "label": "Above all else, we strive to deliver outstandin…",
-     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from Hostixe, we guarantee it will be handed over."
+     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from Hostie, we guarantee it will be handed over."
     },
     {
      "type": "text",
@@ -287,7 +287,7 @@
      "type": "textarea",
      "name": "t9",
      "label": "Above all else, we strive to deliver outstandin…",
-     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from Hostixe, we guarantee it will be handed over."
+     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from Hostie, we guarantee it will be handed over."
     },
     {
      "type": "text",
@@ -299,7 +299,7 @@
      "type": "textarea",
      "name": "t11",
      "label": "Above all else, we strive to deliver outstandin…",
-     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from Hostixe, we guarantee it will be handed over."
+     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from Hostie, we guarantee it will be handed over."
     }
    ]
   },
@@ -400,7 +400,7 @@
      "type": "textarea",
      "name": "t16",
      "label": "By submitting your information you provide writ…",
-     "default": "By submitting your information you provide written consent to Hostixe and its family of brands contacting you."
+     "default": "By submitting your information you provide written consent to Hostie and its family of brands contacting you."
     },
     {
      "type": "text",
@@ -411,7 +411,7 @@
    ]
   },
   "hostie_client_feedback_area": {
-   "label": "Hostixe Client Feedback Area",
+   "label": "Hostie Client Feedback Area",
    "fields": [
     {
      "type": "text",
@@ -524,7 +524,7 @@
    ]
   },
   "hostie_cta": {
-   "label": "Hostixe Cta",
+   "label": "Hostie Cta",
    "fields": [
     {
      "type": "text",

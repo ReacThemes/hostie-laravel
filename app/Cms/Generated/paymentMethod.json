@@ -75,143 +75,126 @@
      "name": "i9",
      "label": "Image: shape__dollar-2.svg",
      "default": "assets/images/banner/pricing/shape__dollar-2.svg"
-    }
-   ]
-  },
-  "eps_area": {
-   "label": "EPS Payment Options",
-   "fields": [
-    {
-     "type": "text",
-     "name": "t1",
-     "label": "Small heading",
-     "default": "Secure payments by EPS"
     },
     {
      "type": "text",
-     "name": "t2",
-     "label": "Title",
-     "default": "Pay in Taka with the method you already use"
-    },
-    {
-     "type": "textarea",
-     "name": "t3",
-     "label": "Description",
-     "default": "Every Hostixe order and invoice is paid through EPS (Easy Payment System), a Bangladeshi payment gateway. Choose EPS at checkout, then pay by card, mobile wallet or bank app."
-    },
-    {
-     "type": "image",
-     "name": "i4",
-     "label": "Payment methods image",
-     "default": "assets/images/payment/eps-pay-with.webp"
-    },
-    {
-     "type": "text",
-     "name": "t5",
-     "label": "Group 1 title",
-     "default": "Cards"
-    },
-    {
-     "type": "textarea",
-     "name": "t6",
-     "label": "Group 1 methods (comma separated)",
-     "default": "Visa, Mastercard, American Express, UnionPay, DBBL Nexus"
-    },
-    {
-     "type": "text",
-     "name": "t7",
-     "label": "Group 2 title",
-     "default": "Mobile wallets"
-    },
-    {
-     "type": "textarea",
-     "name": "t8",
-     "label": "Group 2 methods (comma separated)",
-     "default": "bKash, Nagad, Rocket, Upay, Tap, OK Wallet, mCash, Meghna Pay"
-    },
-    {
-     "type": "text",
-     "name": "t9",
-     "label": "Group 3 title",
-     "default": "Bank apps"
-    },
-    {
-     "type": "textarea",
      "name": "t10",
-     "label": "Group 3 methods (comma separated)",
-     "default": "CellFin"
+     "label": "Payment Options",
+     "default": "Payment Options"
     },
     {
-     "type": "text",
+     "type": "textarea",
      "name": "t11",
-     "label": "Steps title",
-     "default": "How to pay"
+     "label": "We accept a variety of credit and debit cards,…",
+     "default": "We accept a variety of credit and debit cards, e-wallets, and a wide range of cryptocurrencies."
     },
     {
      "type": "text",
      "name": "t12",
-     "label": "Step 1 title",
-     "default": "Order or open your invoice"
+     "label": "Credit and Debit Cards",
+     "default": "Credit and Debit Cards"
     },
     {
-     "type": "textarea",
-     "name": "t13",
-     "label": "Step 1 text",
-     "default": "Add a plan to your cart, or open an unpaid invoice in your client area."
+     "type": "image",
+     "name": "i13",
+     "label": "Image: visa.png",
+     "default": "assets/images/payment/visa.png"
     },
     {
-     "type": "text",
-     "name": "t14",
-     "label": "Step 2 title",
-     "default": "Choose EPS"
+     "type": "image",
+     "name": "i14",
+     "label": "Image: master-card.png",
+     "default": "assets/images/payment/master-card.png"
     },
     {
-     "type": "textarea",
-     "name": "t15",
-     "label": "Step 2 text",
-     "default": "Select EPS Payment Gateway and click Pay. You go to the secure EPS payment page."
+     "type": "image",
+     "name": "i15",
+     "label": "Image: discover.png",
+     "default": "assets/images/payment/discover.png"
     },
     {
-     "type": "text",
-     "name": "t16",
-     "label": "Step 3 title",
-     "default": "Pay and you're done"
+     "type": "image",
+     "name": "i16",
+     "label": "Image: diners-club.png",
+     "default": "assets/images/payment/diners-club.png"
     },
     {
-     "type": "textarea",
-     "name": "t17",
-     "label": "Step 3 text",
-     "default": "Pay with your card or wallet. Your invoice is marked paid automatically and you return to Hostixe."
+     "type": "image",
+     "name": "i17",
+     "label": "Image: maestro.png",
+     "default": "assets/images/payment/maestro.png"
     },
     {
-     "type": "text",
-     "name": "t18",
-     "label": "Note",
-     "default": "All prices are charged in Bangladeshi Taka (BDT)."
+     "type": "image",
+     "name": "i18",
+     "label": "Image: american-express.png",
+     "default": "assets/images/payment/american-express.png"
     },
     {
      "type": "text",
      "name": "t19",
-     "label": "Button 1 text",
-     "default": "View hosting plans"
+     "label": "E-Wallets",
+     "default": "E-Wallets"
     },
     {
-     "type": "url",
-     "name": "l20",
-     "label": "Button 1 link",
-     "default": "{whmcs}/index.php?rp=/store/shared-hosting"
+     "type": "image",
+     "name": "i20",
+     "label": "Image: paypal.png",
+     "default": "assets/images/payment/paypal.png"
+    },
+    {
+     "type": "image",
+     "name": "i21",
+     "label": "Image: amazon.png",
+     "default": "assets/images/payment/amazon.png"
+    },
+    {
+     "type": "image",
+     "name": "i22",
+     "label": "Image: skrill.png",
+     "default": "assets/images/payment/skrill.png"
+    },
+    {
+     "type": "image",
+     "name": "i23",
+     "label": "Image: wise.png",
+     "default": "assets/images/payment/wise.png"
+    },
+    {
+     "type": "image",
+     "name": "i24",
+     "label": "Image: ebay.png",
+     "default": "assets/images/payment/ebay.png"
     },
     {
      "type": "text",
-     "name": "t21",
-     "label": "Button 2 text",
-     "default": "Pay an invoice"
+     "name": "t25",
+     "label": "Cryptocurrencies",
+     "default": "Cryptocurrencies"
     },
     {
-     "type": "url",
-     "name": "l22",
-     "label": "Button 2 link",
-     "default": "{whmcs}/clientarea.php?action=invoices"
+     "type": "image",
+     "name": "i26",
+     "label": "Image: bitcoin.png",
+     "default": "assets/images/payment/bitcoin.png"
+    },
+    {
+     "type": "image",
+     "name": "i27",
+     "label": "Image: tron.png",
+     "default": "assets/images/payment/tron.png"
+    },
+    {
+     "type": "image",
+     "name": "i28",
+     "label": "Image: ethereum.png",
+     "default": "assets/images/payment/ethereum.png"
+    },
+    {
+     "type": "image",
+     "name": "i29",
+     "label": "Image: litecoin.png",
+     "default": "assets/images/payment/litecoin.png"
     }
    ]
   },
@@ -262,79 +245,79 @@
     }
    ]
   },
-  "payment_faq": {
-   "label": "Payments FAQ",
+  "shared_hosting_faq": {
+   "label": "Shared Hosting Faq",
    "fields": [
     {
      "type": "text",
      "name": "t1",
-     "label": "Title",
+     "label": "Payments FAQs",
      "default": "Payments FAQs"
     },
     {
      "type": "text",
-     "name": "q1",
-     "label": "Question 1",
-     "default": "Which payment methods can I use?"
+     "name": "t2",
+     "label": "Why buy a domain name from Hostie?",
+     "default": "Why buy a domain name from Hostie?"
     },
     {
      "type": "textarea",
-     "name": "a1",
-     "label": "Answer 1",
-     "default": "Visa, Mastercard, American Express, UnionPay, DBBL Nexus, bKash, Nagad, Rocket, Upay, Tap, OK Wallet, mCash, Meghna Pay and CellFin. All of them work through EPS: choose EPS Payment Gateway at checkout or on your invoice."
+     "name": "t3",
+     "label": "Above all else, we strive to deliver outstandin…",
+     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from Hostie, we guarantee it will be handed over."
     },
     {
      "type": "text",
-     "name": "q2",
-     "label": "Question 2",
-     "default": "Which currency will I be charged in?"
+     "name": "t4",
+     "label": "How does domain registration work?",
+     "default": "How does domain registration work?"
     },
     {
      "type": "textarea",
-     "name": "a2",
-     "label": "Answer 2",
-     "default": "All prices and invoices are in Bangladeshi Taka (BDT)."
+     "name": "t5",
+     "label": "Above all else, we strive to deliver outstandin…",
+     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from Hostie, we guarantee it will be handed over."
     },
     {
      "type": "text",
-     "name": "q3",
-     "label": "Question 3",
-     "default": "When will my invoice show as paid?"
+     "name": "t6",
+     "label": "Why is domain name registration required?",
+     "default": "Why is domain name registration required?"
     },
     {
      "type": "textarea",
-     "name": "a3",
-     "label": "Answer 3",
-     "default": "Right after you complete the payment on the EPS page. You are sent back to your invoice and it is marked paid automatically, so your order can be activated."
+     "name": "t7",
+     "label": "Above all else, we strive to deliver outstandin…",
+     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from Hostie, we guarantee it will be handed over."
     },
     {
      "type": "text",
-     "name": "q4",
-     "label": "Question 4",
-     "default": "I paid, but my invoice still says Unpaid. What should I do?"
+     "name": "t8",
+     "label": "Why is domain name registration required?",
+     "default": "Why is domain name registration required?"
     },
     {
      "type": "textarea",
-     "name": "a4",
-     "label": "Answer 4",
-     "default": "Please don't pay again. Our system re-checks payments with EPS automatically, so wait about 20 minutes. If it is still unpaid after that, contact support with your invoice number and EPS transaction ID."
+     "name": "t9",
+     "label": "Above all else, we strive to deliver outstandin…",
+     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from Hostie, we guarantee it will be handed over."
     },
     {
      "type": "text",
-     "name": "q5",
-     "label": "Question 5",
-     "default": "Is it safe to pay online?"
+     "name": "t10",
+     "label": "Why is domain name registration required?",
+     "default": "Why is domain name registration required?"
     },
     {
      "type": "textarea",
-     "name": "a5",
-     "label": "Answer 5",
-     "default": "Yes. You pay on EPS's secure payment page, not on our website. Hostixe never sees your card number, PIN or wallet password."
+     "name": "t11",
+     "label": "Above all else, we strive to deliver outstandin…",
+     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from Hostie, we guarantee it will be handed over."
     }
    ]
   },
   "hostie_cta": {
-   "label": "Hostixe Cta",
+   "label": "Hostie Cta",
    "fields": [
     {
      "type": "text",

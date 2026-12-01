@@ -25,8 +25,8 @@
     {
      "type": "text",
      "name": "t1",
-     "label": "About Hostixe",
-     "default": "About Hostixe"
+     "label": "About Hostie",
+     "default": "About Hostie"
     },
     {
      "type": "text",
@@ -61,8 +61,8 @@
     {
      "type": "text",
      "name": "t7",
-     "label": "Starting @ ৳10.00/mo",
-     "default": "Starting @ ৳10.00/mo"
+     "label": "Starting @ $10.00/mo",
+     "default": "Starting @ $10.00/mo"
     },
     {
      "type": "image",
@@ -191,8 +191,8 @@
     {
      "type": "text",
      "name": "t7",
-     "label": "Hostixe Control Panel",
-     "default": "Hostixe Control Panel"
+     "label": "Hostie Control Panel",
+     "default": "Hostie Control Panel"
     },
     {
      "type": "text",
@@ -530,7 +530,7 @@
    ]
   },
   "hostie_client_feedback_area": {
-   "label": "Hostixe Client Feedback Area",
+   "label": "Hostie Client Feedback Area",
    "fields": [
     {
      "type": "text",
@@ -643,7 +643,7 @@
    ]
   },
   "hostie_cta": {
-   "label": "Hostixe Cta",
+   "label": "Hostie Cta",
    "fields": [
     {
      "type": "text",

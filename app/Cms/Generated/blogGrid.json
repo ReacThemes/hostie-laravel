@@ -67,7 +67,7 @@
    ]
   },
   "hostie_latest_blog": {
-   "label": "Hostixe Latest Blog",
+   "label": "Hostie Latest Blog",
    "fields": [
     {
      "type": "image",

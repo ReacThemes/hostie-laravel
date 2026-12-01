@@ -1,21 +1,22 @@
 <?php
 /**
- * Hostixe domain search API (read-only), used by the domain search forms on hostixe.com.
+ * Hostie live domain search API (read-only), used by the domain search forms of the Hostie website.
  *
  *   GET ?domain=example.com   availability of one domain (+ its 1-year price)
  *   GET ?prices=1             1-year register prices of every TLD sold here
  *
  * Uses WHMCS's own internal API (localAPI), so no API credentials are needed.
- * Only hostixe.com may call it from a browser (CORS), and each visitor IP is limited
+ * Only the sites listed in ALLOWED_ORIGINS may call it from a browser (CORS), and each visitor IP is limited
  * to RATE_LIMIT availability checks per RATE_WINDOW seconds. No WHOIS details are returned.
  * To turn it off, delete this file: the site's search forms then go straight to the cart again.
  */
 
-const ALLOWED_ORIGINS = ['https://hostixe.com', 'https://www.hostixe.com'];
+// EDIT THIS: the address(es) of your Hostie website, exactly as visitors open it (no trailing slash)
+const ALLOWED_ORIGINS = ['https://yourdomain.com', 'https://www.yourdomain.com'];
 const RATE_LIMIT = 40;          // availability checks per IP per window
 const RATE_WINDOW = 600;        // seconds
 const CACHE_SECONDS = 300;      // reuse a lookup result for 5 minutes
-const CURRENCY_ID = 1;          // BDT
+const CURRENCY_ID = 1;          // WHMCS currency to show prices in (1 = your default currency)
 
 require __DIR__ . '/init.php';
 
@@ -73,7 +74,7 @@ function hx_prices(): array
         $tlds['.' . $tld] = ['years' => (int) $min, 'register' => $reg[$min], 'renew' => $p['renew'][$min] ?? null];
     }
     $c = $res['currency'] ?? [];
-    $out = ['currency' => ['code' => $c['code'] ?? 'BDT', 'prefix' => $c['prefix'] ?? '', 'suffix' => $c['suffix'] ?? ''], 'tlds' => $tlds];
+    $out = ['currency' => ['code' => $c['code'] ?? '', 'prefix' => $c['prefix'] ?? '', 'suffix' => $c['suffix'] ?? ''], 'tlds' => $tlds];
     @file_put_contents($file, json_encode($out), LOCK_EX);
     return $out;
 }
@@ -82,8 +83,8 @@ function hx_prices(): array
 function hx_rate_limited(): bool
 {
     $schema = Capsule::schema();
-    if (!$schema->hasTable('mod_hostixe_domaincheck_rl')) {
-        $schema->create('mod_hostixe_domaincheck_rl', function ($t) {
+    if (!$schema->hasTable('mod_hostie_domaincheck_rl')) {
+        $schema->create('mod_hostie_domaincheck_rl', function ($t) {
             $t->string('ip_hash', 64)->primary();
             $t->unsignedInteger('window_start');
             $t->unsignedInteger('hits');
@@ -91,18 +92,18 @@ function hx_rate_limited(): bool
     }
     $ip = hash('sha256', ($_SERVER['REMOTE_ADDR'] ?? '') . '|hx');
     $now = time();
-    $row = Capsule::table('mod_hostixe_domaincheck_rl')->where('ip_hash', $ip)->first();
+    $row = Capsule::table('mod_hostie_domaincheck_rl')->where('ip_hash', $ip)->first();
     if (!$row || $row->window_start <= $now - RATE_WINDOW) {
-        Capsule::table('mod_hostixe_domaincheck_rl')->updateOrInsert(['ip_hash' => $ip], ['window_start' => $now, 'hits' => 1]);
+        Capsule::table('mod_hostie_domaincheck_rl')->updateOrInsert(['ip_hash' => $ip], ['window_start' => $now, 'hits' => 1]);
         if (random_int(1, 50) === 1) {   // tidy old rows now and then
-            Capsule::table('mod_hostixe_domaincheck_rl')->where('window_start', '<', $now - RATE_WINDOW)->delete();
+            Capsule::table('mod_hostie_domaincheck_rl')->where('window_start', '<', $now - RATE_WINDOW)->delete();
         }
         return false;
     }
     if ($row->hits >= RATE_LIMIT) {
         return true;
     }
-    Capsule::table('mod_hostixe_domaincheck_rl')->where('ip_hash', $ip)->increment('hits');
+    Capsule::table('mod_hostie_domaincheck_rl')->where('ip_hash', $ip)->increment('hits');
     return false;
 }
 

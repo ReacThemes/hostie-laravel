@@ -1,7 +1,7 @@
 /*
  * Live domain search: shows availability and price right under every "register a domain" form,
- * using the read-only endpoint on the WHMCS portal (hostixe_domain_check.php).
- * "Add to cart" puts the domain in the WHMCS cart (hostixe_domain_add.php) and opens its domain step. If the endpoint cannot be reached, the form works as before
+ * using the read-only endpoint installed on your WHMCS (whmcs-files/hostie_domain_check.php).
+ * "Add to cart" puts the domain in the WHMCS cart (hostie_domain_add.php) and opens its domain step. If the endpoint cannot be reached, the form works as before
  * and sends the visitor to the WHMCS cart.
  */
 (function () {

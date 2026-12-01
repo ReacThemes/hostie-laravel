@@ -13,7 +13,7 @@ class GlobalPage
             'icon' => 'heroicon-o-cog-6-tooth',
             'sections' => [
                 'brand' => F::section('Brand & Logos', [
-                    F::text('site_name', 'Site name', 'Hostixe'),
+                    F::text('site_name', 'Site name', 'Hostie'),
                     F::image('logo_light', 'Logo (light / on dark header)', 'assets/images/logo/logo-1.svg'),
                     F::image('logo_dark', 'Logo (dark / on white header)', 'assets/images/logo/logo-4.svg'),
                     F::image('footer_logo', 'Footer logo', 'assets/images/logo/footer__two__logo.svg'),
@@ -27,7 +27,7 @@ class GlobalPage
                 ], 'Custom pages marked "Show in menu" appear under this menu title.'),
 
                 'seo' => F::section('SEO & Social Sharing', [
-                    F::text('site_title', 'Site title (shown before every page title)', 'Hostixe - Web Hosting'),
+                    F::text('site_title', 'Site title (shown before every page title)', 'Hostie - Web Hosting'),
                     F::textarea('description', 'Default meta description', 'Your Ultimate Solution for Web Hosting & WHMCS'),
                     F::text('keywords', 'Meta keywords', 'Hosting, Domain, Transfer, Buy Domain, WHMCS'),
                     F::image('og_image', 'Social sharing image', 'assets/images/banner/banner__two__shape.svg'),
@@ -65,27 +65,28 @@ class GlobalPage
                     F::text('username', 'Username (full email address)', ''),
                     ['type' => 'password', 'name' => 'password', 'label' => 'Password', 'default' => '', 'help' => 'Stored encrypted. Leave blank to keep the saved password.'],
                     F::text('from_address', 'Send emails from (address)', '', ['help' => 'Usually the same as the username.']),
-                    F::text('from_name', 'Send emails from (name)', 'Hostixe'),
+                    F::text('from_name', 'Send emails from (name)', 'Hostie'),
                 ], 'Your mailbox details so the contact form can send email. After saving, press "Send test email" at the top of this page.'),
 
                 'currency' => F::section('Currency', [
-                    F::text('symbol', 'Currency symbol', '৳', ['help' => 'Shown before every price on the site. Use ৳ for Taka, or type BDT / Tk.']),
-                    F::text('code', 'Currency code', 'BDT'),
+                    F::text('symbol', 'Currency symbol', '$', ['help' => 'Shown before every price on the site, for example $, €, £ or ৳.']),
+                    F::text('code', 'Currency code', 'USD'),
                 ], 'The site uses one currency. Type prices as plain numbers in every pricing section (for example 499) and the symbol above is added automatically.'),
 
                 'whmcs' => F::section('WHMCS / Billing Connection', [
-                    F::text('base_url', 'Your WHMCS URL', 'https://portal.hostixe.com', ['help' => 'Example: https://billing.yourdomain.com  (no trailing slash needed)']),
+                    F::text('base_url', 'Your WHMCS URL', 'https://hostie-whmcs.themewant.com', ['help' => 'Example: https://billing.yourdomain.com  (no trailing slash needed)']),
                     F::text('cart_path', 'Domain search / order page', 'cart.php', ['help' => 'WHMCS page that receives domain search, register and transfer requests.']),
                     F::toggle('new_tab', 'Open WHMCS in a new tab after a search', false),
                     F::text('login_path', 'Client login page', 'clientarea.php', ['help' => 'The site\'s Sign In link goes here.']),
                     F::text('register_path', 'Client register page', 'register.php', ['help' => 'The site\'s Sign Up link goes here.']),
                     F::text('reset_path', 'Forgot password page', 'pwreset.php'),
+                    F::toggle('live_search', 'Live domain search (show availability and prices on this site)', false, ['help' => 'Turn on only after uploading hostie_domain_check.php and hostie_domain_add.php from the whmcs-files folder to your WHMCS (see the documentation). When off, searches open your WHMCS cart.']),
                 ], 'Every domain search, register and transfer form on the site sends visitors here. Sign In, Sign Up and Forgot password also go to your WHMCS. In any link field you can also write {whmcs}/clientarea.php to point a link at your WHMCS.'),
 
                 'header_top' => F::section('Header – Top Bar', [
                     F::text('email', 'Email', 'contact@hostie.com'),
                     F::text('promo_before', 'Promo text (before highlight)', 'Hosting Flash Sale: Starting at'),
-                    F::text('promo_highlight', 'Promo highlight', '৳2.59/mo'),
+                    F::text('promo_highlight', 'Promo highlight', '$2.59/mo'),
                     F::text('promo_after', 'Promo text (after highlight)', 'for a limited time'),
                     F::text('chat_label', 'Live chat label', 'Live Chat'),
                     F::url('chat_url', 'Live chat link', '#'),
@@ -100,7 +101,7 @@ class GlobalPage
 
                 'contact_form' => F::section('Contact Form & Email', [
                     F::text('recipient', 'Send contact messages to (email)', '', ['help' => 'REQUIRED: the inbox that should receive messages. If left empty, the "send emails from" address of your email server is used.']),
-                    F::text('subject_prefix', 'Email subject prefix', '[Hostixe Contact]'),
+                    F::text('subject_prefix', 'Email subject prefix', '[Hostie Contact]'),
                     F::textarea('success_message', 'Success message shown to visitor', 'Thank you! Your message has been sent. We will get back to you shortly.'),
                     F::toggle('auto_reply', 'Send the visitor an automatic confirmation email', false),
                     F::textarea('auto_reply_text', 'Confirmation email text', "Hi {name},\n\nThanks for contacting us. We received your message and will reply as soon as possible.\n\n— The team"),

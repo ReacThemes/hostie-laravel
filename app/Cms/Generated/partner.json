@@ -210,7 +210,7 @@
    ]
   },
   "hostie_client_feedback_area": {
-   "label": "Hostixe Client Feedback Area",
+   "label": "Hostie Client Feedback Area",
    "fields": [
     {
      "type": "text",
@@ -323,7 +323,7 @@
    ]
   },
   "hostie_cta": {
-   "label": "Hostixe Cta",
+   "label": "Hostie Cta",
    "fields": [
     {
      "type": "text",

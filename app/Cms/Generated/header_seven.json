@@ -26,8 +26,8 @@
     {
      "type": "text",
      "name": "t4",
-     "label": "৳2.59/mo",
-     "default": "৳2.59/mo"
+     "label": "$2.59/mo",
+     "default": "$2.59/mo"
     },
     {
      "type": "text",

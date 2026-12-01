@@ -1,11 +1,38 @@
-# Files installed on the WHMCS portal (portal.hostixe.com)
+# Optional WHMCS add-ons for the Hostie website
 
-Copies kept here for reference; WHMCS itself is not in this repository.
+These files go on your **WHMCS** installation, not on the Hostie website. They are optional.
 
-| File | Installed at (WHMCS root) | Purpose |
-|---|---|---|
-| `hostixe_domain_check.php` | `hostixe_domain_check.php` | Read-only JSON endpoint used by `public/assets/js/domain-search.js`: domain availability and BDT prices. Uses WHMCS `localAPI`, no API keys. CORS allows only hostixe.com; 40 checks per IP per 10 minutes. |
-| `hostixe_domain_add.php` | `hostixe_domain_add.php` | Target of the search results' "Add to cart" buttons: adds the domain to the visitor's WHMCS cart (cart.php `a=addToCart`, WHMCS re-checks availability) and opens the domain configuration step. Falls back to the WHMCS domain search. |
-| `resources/domains/whois.json` | `resources/domains/whois.json` | Overrides WHMCS's outdated built-in WHOIS servers for .online .site .store .tech .press .space .website .host .blog .mobi .info (without it these show wrong Available/Taken results, also in the WHMCS cart). |
+## 1. Live domain search
 
-Deleting `hostixe_domain_check.php` turns the live search off; the site's search forms then open the WHMCS cart as before.
+Without these files, every domain search form on the website opens your WHMCS cart (this works out of the box).
+With them, visitors see the result right under the search box: available or taken, the 1-year price from
+your WHMCS domain pricing, five other extensions for the same name, and an **Add to cart** button that puts
+the domain straight into the WHMCS cart.
+
+| File | Upload to (your WHMCS root folder) |
+|---|---|
+| `hostie_domain_check.php` | `hostie_domain_check.php` |
+| `hostie_domain_add.php` | `hostie_domain_add.php` |
+
+Steps:
+
+1. Open `hostie_domain_check.php` and set `ALLOWED_ORIGINS` to your website's address, for example
+   `['https://example.com', 'https://www.example.com']`. Only these sites can use the search.
+2. If your WHMCS has more than one currency, set `CURRENCY_ID` to the currency to show (1 = default).
+3. Upload both files to the folder where WHMCS's `cart.php` is.
+4. In the website admin go to **Site Settings > WHMCS / Billing Connection**, check **Your WHMCS URL**,
+   and turn on **Live domain search**.
+
+How it works: the files use WHMCS's own internal API (`localAPI`), so no API credentials are needed.
+They only read availability and prices, return no WHOIS details, and allow 40 checks per visitor IP every
+10 minutes (change `RATE_LIMIT` / `RATE_WINDOW` at the top of the file). To turn the feature off, switch it
+off in the admin or delete the two files.
+
+## 2. Up-to-date WHOIS servers (recommended)
+
+WHMCS's built-in WHOIS list is out of date for some extensions, so its domain search can show a free
+domain as taken (or a taken one as free). `resources/domains/whois.json` overrides the servers for
+.online .site .store .tech .press .space .website .host .blog .mobi and .info.
+
+Upload it to `resources/domains/whois.json` inside your WHMCS folder. If that file already exists, merge
+the entries instead of replacing it. This also fixes the search inside WHMCS itself.
