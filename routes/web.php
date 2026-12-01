@@ -18,6 +18,21 @@ use App\Http\Controllers\FrontendController\DomainPageController;
 // All Index Pages Routing
 Route::get('/', [HomeController::class, 'index'])->name('home');
 
+// Demo home pages (Home Two is the default home page above)
+Route::controller(HomeController::class)->group(function () {
+    Route::get('index-one', 'indexOne')->name('indexOne');
+    Route::get('index-two', 'indexTwo')->name('indexTwo');
+    Route::get('index-three', 'indexThree')->name('indexThree');
+    Route::get('index-four', 'indexFour')->name('indexFour');
+    Route::get('index-five', 'indexFive')->name('indexFive');
+    Route::get('index-six', 'indexSix')->name('indexSix');
+    Route::get('index-seven', 'indexSeven')->name('indexSeven');
+    Route::get('index-eight', 'indexEight')->name('indexEight');
+    Route::get('index-nine', 'indexNine')->name('indexNine');
+    Route::get('index-ten', 'indexTen')->name('indexTen');
+    Route::get('index-eleven', 'indexEleven')->name('indexEleven');
+});
+
 // Hosting Pages Routing
 Route::controller(HostingPageController::class)->group(function () {
     Route::get('shared-hosting', 'sharedHosting')->name('sharedHosting');

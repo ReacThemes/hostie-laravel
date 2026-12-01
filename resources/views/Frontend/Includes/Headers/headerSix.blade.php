@@ -4,16 +4,16 @@
             <div class="rts-header__wrapper">
                 <!-- FOR LOGO -->
                 <div class="rts-header__logo">
-                    <a href="{{ route('home') }}" class="site-logo">
-                        <img class="logo-white" src="{{asset('assets/images/logo/logo__game.svg')}}" alt="Hostie">
-                        <img class="logo-dark" src="{{asset('assets/images/logo/logo-4.svg')}}" alt="Hostie">
+                    <a href="{{ cms_url(cms('header_six.for_logo.l1')) }}" class="site-logo">
+                        <img class="logo-white" src="{{ cms_img(cms('header_six.for_logo.i2')) }}" alt="Hostie">
+                        <img class="logo-dark" src="{{ cms_img(cms('header_six.for_logo.i3')) }}" alt="Hostie">
                     </a>
                 </div>
                 <!-- FOR NAVIGATION MENU -->
                 @include('Frontend.Includes.Partials.navbar')
                 <!-- FOR HEADER RIGHT -->
                 <div class="rts-header__right">
-                    <a href="{whmcs}/" class="login__btn" target="_blank">login</a>
+                    <a href="{whmcs}/" class="login__btn" target="_blank">{{ cms('header_six.for_header_right.t1') }}</a>
                     <button id="menu-btn" class="mobile__active menu-btn"><i class="fa-sharp fa-solid fa-bars"></i></button>
                 </div>
             </div>

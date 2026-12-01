@@ -1,0 +1,2044 @@
+{
+ "label": "Home Three",
+ "group": "Home Pages",
+ "sections": {
+  "seo": {
+   "label": "SEO",
+   "fields": [
+    {
+     "type": "text",
+     "name": "title",
+     "label": "Page title",
+     "default": "Index Three"
+    },
+    {
+     "type": "textarea",
+     "name": "description",
+     "label": "Meta description",
+     "default": ""
+    }
+   ]
+  },
+  "hero_banner_one": {
+   "label": "Hero Banner One",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Find Your Perfect Domain Name",
+     "default": "Find Your Perfect Domain Name"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Web Hosting, Domain Name and Hosting Center Solutions",
+     "default": "Web Hosting, Domain Name and Hosting Center Solutions"
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "Placeholder: find your domain name",
+     "default": "find your domain name"
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": ".com",
+     "default": ".com"
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": ".net",
+     "default": ".net"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": ".love",
+     "default": ".love"
+    },
+    {
+     "type": "text",
+     "name": "t7",
+     "label": ".pw",
+     "default": ".pw"
+    },
+    {
+     "type": "text",
+     "name": "t8",
+     "label": ".org",
+     "default": ".org"
+    },
+    {
+     "type": "text",
+     "name": "t9",
+     "label": ".org",
+     "default": ".org"
+    },
+    {
+     "type": "text",
+     "name": "t10",
+     "label": ".info",
+     "default": ".info"
+    },
+    {
+     "type": "text",
+     "name": "t11",
+     "label": ".info",
+     "default": ".info"
+    },
+    {
+     "type": "text",
+     "name": "t12",
+     "label": ".xyz",
+     "default": ".xyz"
+    },
+    {
+     "type": "text",
+     "name": "t13",
+     "label": "Search",
+     "default": "Search"
+    },
+    {
+     "type": "text",
+     "name": "t14",
+     "label": "Popular Domain:",
+     "default": "Popular Domain:"
+    },
+    {
+     "type": "text",
+     "name": "t15",
+     "label": ".com",
+     "default": ".com"
+    },
+    {
+     "type": "text",
+     "name": "t16",
+     "label": "$6.19",
+     "default": "$6.19"
+    },
+    {
+     "type": "text",
+     "name": "t17",
+     "label": ".net",
+     "default": ".net"
+    },
+    {
+     "type": "text",
+     "name": "t18",
+     "label": "$6.19",
+     "default": "$6.19"
+    },
+    {
+     "type": "text",
+     "name": "t19",
+     "label": ".org",
+     "default": ".org"
+    },
+    {
+     "type": "text",
+     "name": "t20",
+     "label": "$6.19",
+     "default": "$6.19"
+    },
+    {
+     "type": "text",
+     "name": "t21",
+     "label": ".info",
+     "default": ".info"
+    },
+    {
+     "type": "text",
+     "name": "t22",
+     "label": "$6.19",
+     "default": "$6.19"
+    },
+    {
+     "type": "text",
+     "name": "t23",
+     "label": ".xyz",
+     "default": ".xyz"
+    },
+    {
+     "type": "text",
+     "name": "t24",
+     "label": "$6.19",
+     "default": "$6.19"
+    },
+    {
+     "type": "image",
+     "name": "i25",
+     "label": "Image: banner-hero-3.png",
+     "default": "assets/images/banner/banner-hero-3.png"
+    },
+    {
+     "type": "image",
+     "name": "i26",
+     "label": "Image: banner-shape-3_1.png",
+     "default": "assets/images/banner/banner-shape-3_1.png"
+    },
+    {
+     "type": "image",
+     "name": "i27",
+     "label": "Image: banner-shape-3_2.png",
+     "default": "assets/images/banner/banner-shape-3_2.png"
+    },
+    {
+     "type": "image",
+     "name": "i28",
+     "label": "Image: banner-bg-element.svg",
+     "default": "assets/images/banner/banner-bg-element.svg"
+    }
+   ]
+  },
+  "brand_area": {
+   "label": "Brand Area",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Hosting solutions trusted by the owners of",
+     "default": "Hosting solutions trusted by the owners of"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "2,800,000",
+     "default": "2,800,000"
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "domains.",
+     "default": "domains."
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "Excellent",
+     "default": "Excellent"
+    },
+    {
+     "type": "image",
+     "name": "i5",
+     "label": "Image: review-star.svg",
+     "default": "assets/images/brand/review-star.svg"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "954 reviews on",
+     "default": "954 reviews on"
+    },
+    {
+     "type": "image",
+     "name": "i7",
+     "label": "Image: trust-pilot.svg",
+     "default": "assets/images/brand/trust-pilot.svg"
+    },
+    {
+     "type": "image",
+     "name": "i8",
+     "label": "Image: 01.svg",
+     "default": "assets/images/brand/01.svg"
+    },
+    {
+     "type": "image",
+     "name": "i9",
+     "label": "Image: 02.svg",
+     "default": "assets/images/brand/02.svg"
+    },
+    {
+     "type": "image",
+     "name": "i10",
+     "label": "Image: 03.svg",
+     "default": "assets/images/brand/03.svg"
+    },
+    {
+     "type": "image",
+     "name": "i11",
+     "label": "Image: 04.svg",
+     "default": "assets/images/brand/04.svg"
+    },
+    {
+     "type": "image",
+     "name": "i12",
+     "label": "Image: 05.svg",
+     "default": "assets/images/brand/05.svg"
+    },
+    {
+     "type": "image",
+     "name": "i13",
+     "label": "Image: 06.svg",
+     "default": "assets/images/brand/06.svg"
+    },
+    {
+     "type": "image",
+     "name": "i14",
+     "label": "Image: 07.svg",
+     "default": "assets/images/brand/07.svg"
+    },
+    {
+     "type": "image",
+     "name": "i15",
+     "label": "Image: 08.svg",
+     "default": "assets/images/brand/08.svg"
+    },
+    {
+     "type": "image",
+     "name": "i16",
+     "label": "Image: 01.svg",
+     "default": "assets/images/brand/01.svg"
+    }
+   ]
+  },
+  "service_area_start": {
+   "label": "Service Area Start",
+   "fields": [
+    {
+     "type": "image",
+     "name": "i1",
+     "label": "Image: cloud__hosting2.png",
+     "default": "assets/images/service/cloud__hosting2.png"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Cloud Hosting",
+     "default": "Cloud Hosting"
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "WordPress Hosting gives speed performance with full features…",
+     "default": "WordPress Hosting gives speed performance with full features."
+    },
+    {
+     "type": "url",
+     "name": "l4",
+     "label": "Link: /cloud-hosting",
+     "default": "/cloud-hosting"
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": "View More",
+     "default": "View More"
+    },
+    {
+     "type": "image",
+     "name": "i6",
+     "label": "Image: service-bg-shape.svg",
+     "default": "assets/images/service/service-bg-shape.svg"
+    },
+    {
+     "type": "image",
+     "name": "i7",
+     "label": "Image: web__hosting2.png",
+     "default": "assets/images/service/web__hosting2.png"
+    },
+    {
+     "type": "text",
+     "name": "t8",
+     "label": "Web Hosting",
+     "default": "Web Hosting"
+    },
+    {
+     "type": "text",
+     "name": "t9",
+     "label": "WordPress Hosting gives speed performance with full features…",
+     "default": "WordPress Hosting gives speed performance with full features."
+    },
+    {
+     "type": "url",
+     "name": "l10",
+     "label": "Link: /wordpress-hosting",
+     "default": "/wordpress-hosting"
+    },
+    {
+     "type": "text",
+     "name": "t11",
+     "label": "View More",
+     "default": "View More"
+    },
+    {
+     "type": "image",
+     "name": "i12",
+     "label": "Image: service-bg-shape.svg",
+     "default": "assets/images/service/service-bg-shape.svg"
+    },
+    {
+     "type": "image",
+     "name": "i13",
+     "label": "Image: reseller__hosting2.png",
+     "default": "assets/images/service/reseller__hosting2.png"
+    },
+    {
+     "type": "text",
+     "name": "t14",
+     "label": "Reseller Hosting",
+     "default": "Reseller Hosting"
+    },
+    {
+     "type": "text",
+     "name": "t15",
+     "label": "WordPress Hosting gives speed performance with full features…",
+     "default": "WordPress Hosting gives speed performance with full features."
+    },
+    {
+     "type": "url",
+     "name": "l16",
+     "label": "Link: /reseller-hosting",
+     "default": "/reseller-hosting"
+    },
+    {
+     "type": "text",
+     "name": "t17",
+     "label": "View More",
+     "default": "View More"
+    },
+    {
+     "type": "image",
+     "name": "i18",
+     "label": "Image: service-bg-shape.svg",
+     "default": "assets/images/service/service-bg-shape.svg"
+    }
+   ]
+  },
+  "pricing_plan": {
+   "label": "Pricing Plan",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Choose Hosting Plan",
+     "default": "Choose Hosting Plan"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Globally incubate next-generation e-services via state of th…",
+     "default": "Globally incubate next-generation e-services via state of the art technology."
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "monthly",
+     "default": "monthly"
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "yearly",
+     "default": "yearly"
+    },
+    {
+     "type": "image",
+     "name": "i5",
+     "label": "Image: offer__vactor.svg",
+     "default": "assets/images/pricing/offer__vactor.svg"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "20% save",
+     "default": "20% save"
+    }
+   ]
+  },
+  "pricing_plan_2": {
+   "label": "Pricing Plan",
+   "fields": [
+    {
+     "type": "image",
+     "name": "i1",
+     "label": "Image: basic.svg",
+     "default": "assets/images/pricing/basic.svg"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Basic",
+     "default": "Basic"
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "Everything need to your website",
+     "default": "Everything need to your website"
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "3.63",
+     "default": "3.63"
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": "/ month",
+     "default": "/ month"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "add to cart",
+     "default": "add to cart"
+    },
+    {
+     "type": "text",
+     "name": "t7",
+     "label": "$ 6.99 /mo when you renew",
+     "default": "$ 6.99 /mo when you renew"
+    },
+    {
+     "type": "text",
+     "name": "t8",
+     "label": "1 Website",
+     "default": "1 Website"
+    },
+    {
+     "type": "text",
+     "name": "t9",
+     "label": "Standard Performance",
+     "default": "Standard Performance"
+    },
+    {
+     "type": "text",
+     "name": "t10",
+     "label": "24/7/365 Support",
+     "default": "24/7/365 Support"
+    },
+    {
+     "type": "text",
+     "name": "t11",
+     "label": "Free Email",
+     "default": "Free Email"
+    },
+    {
+     "type": "text",
+     "name": "t12",
+     "label": "Unlimited Bandwidth",
+     "default": "Unlimited Bandwidth"
+    },
+    {
+     "type": "text",
+     "name": "t13",
+     "label": "100 GB SSD Storage",
+     "default": "100 GB SSD Storage"
+    },
+    {
+     "type": "text",
+     "name": "t14",
+     "label": "Unlimited Free SSL",
+     "default": "Unlimited Free SSL"
+    },
+    {
+     "type": "text",
+     "name": "t15",
+     "label": "99.9% Uptime Guarantee",
+     "default": "99.9% Uptime Guarantee"
+    },
+    {
+     "type": "text",
+     "name": "t16",
+     "label": "Web Application Firewall",
+     "default": "Web Application Firewall"
+    },
+    {
+     "type": "text",
+     "name": "t17",
+     "label": "More Features",
+     "default": "More Features"
+    },
+    {
+     "type": "text",
+     "name": "t18",
+     "label": "100 GB SSD Storage",
+     "default": "100 GB SSD Storage"
+    },
+    {
+     "type": "text",
+     "name": "t19",
+     "label": "Unlimited Free SSL",
+     "default": "Unlimited Free SSL"
+    },
+    {
+     "type": "text",
+     "name": "t20",
+     "label": "99.9% Uptime Guarantee",
+     "default": "99.9% Uptime Guarantee"
+    },
+    {
+     "type": "text",
+     "name": "t21",
+     "label": "Web Application Firewall",
+     "default": "Web Application Firewall"
+    },
+    {
+     "type": "text",
+     "name": "t22",
+     "label": "See less Features",
+     "default": "See less Features"
+    },
+    {
+     "type": "image",
+     "name": "i23",
+     "label": "Image: premium.svg",
+     "default": "assets/images/pricing/premium.svg"
+    },
+    {
+     "type": "text",
+     "name": "t24",
+     "label": "Premium",
+     "default": "Premium"
+    },
+    {
+     "type": "text",
+     "name": "t25",
+     "label": "Level-up more power features",
+     "default": "Level-up more power features"
+    },
+    {
+     "type": "text",
+     "name": "t26",
+     "label": "6.63",
+     "default": "6.63"
+    },
+    {
+     "type": "text",
+     "name": "t27",
+     "label": "/ month",
+     "default": "/ month"
+    },
+    {
+     "type": "text",
+     "name": "t28",
+     "label": "add to cart",
+     "default": "add to cart"
+    },
+    {
+     "type": "text",
+     "name": "t29",
+     "label": "$ 6.99 /mo when you renew",
+     "default": "$ 6.99 /mo when you renew"
+    },
+    {
+     "type": "text",
+     "name": "t30",
+     "label": "1 Website",
+     "default": "1 Website"
+    },
+    {
+     "type": "text",
+     "name": "t31",
+     "label": "Standard Performance",
+     "default": "Standard Performance"
+    },
+    {
+     "type": "text",
+     "name": "t32",
+     "label": "24/7/365 Support",
+     "default": "24/7/365 Support"
+    },
+    {
+     "type": "text",
+     "name": "t33",
+     "label": "Free Email",
+     "default": "Free Email"
+    },
+    {
+     "type": "text",
+     "name": "t34",
+     "label": "Unlimited Bandwidth",
+     "default": "Unlimited Bandwidth"
+    },
+    {
+     "type": "text",
+     "name": "t35",
+     "label": "100 GB SSD Storage",
+     "default": "100 GB SSD Storage"
+    },
+    {
+     "type": "text",
+     "name": "t36",
+     "label": "Unlimited Free SSL",
+     "default": "Unlimited Free SSL"
+    },
+    {
+     "type": "text",
+     "name": "t37",
+     "label": "99.9% Uptime Guarantee",
+     "default": "99.9% Uptime Guarantee"
+    },
+    {
+     "type": "text",
+     "name": "t38",
+     "label": "Web Application Firewall",
+     "default": "Web Application Firewall"
+    },
+    {
+     "type": "text",
+     "name": "t39",
+     "label": "More Features",
+     "default": "More Features"
+    },
+    {
+     "type": "text",
+     "name": "t40",
+     "label": "100 GB SSD Storage",
+     "default": "100 GB SSD Storage"
+    },
+    {
+     "type": "text",
+     "name": "t41",
+     "label": "Unlimited Free SSL",
+     "default": "Unlimited Free SSL"
+    },
+    {
+     "type": "text",
+     "name": "t42",
+     "label": "99.9% Uptime Guarantee",
+     "default": "99.9% Uptime Guarantee"
+    },
+    {
+     "type": "text",
+     "name": "t43",
+     "label": "Web Application Firewall",
+     "default": "Web Application Firewall"
+    },
+    {
+     "type": "text",
+     "name": "t44",
+     "label": "See less Features",
+     "default": "See less Features"
+    },
+    {
+     "type": "image",
+     "name": "i45",
+     "label": "Image: business.svg",
+     "default": "assets/images/pricing/business.svg"
+    },
+    {
+     "type": "text",
+     "name": "t46",
+     "label": "Cloud Startup",
+     "default": "Cloud Startup"
+    },
+    {
+     "type": "text",
+     "name": "t47",
+     "label": "Everything need to your website",
+     "default": "Everything need to your website"
+    },
+    {
+     "type": "text",
+     "name": "t48",
+     "label": "8.63",
+     "default": "8.63"
+    },
+    {
+     "type": "text",
+     "name": "t49",
+     "label": "/ month",
+     "default": "/ month"
+    },
+    {
+     "type": "text",
+     "name": "t50",
+     "label": "add to cart",
+     "default": "add to cart"
+    },
+    {
+     "type": "text",
+     "name": "t51",
+     "label": "$ 6.99 /mo when you renew",
+     "default": "$ 6.99 /mo when you renew"
+    },
+    {
+     "type": "text",
+     "name": "t52",
+     "label": "1 Website",
+     "default": "1 Website"
+    },
+    {
+     "type": "text",
+     "name": "t53",
+     "label": "Standard Performance",
+     "default": "Standard Performance"
+    },
+    {
+     "type": "text",
+     "name": "t54",
+     "label": "24/7/365 Support",
+     "default": "24/7/365 Support"
+    },
+    {
+     "type": "text",
+     "name": "t55",
+     "label": "Free Email",
+     "default": "Free Email"
+    },
+    {
+     "type": "text",
+     "name": "t56",
+     "label": "Unlimited Bandwidth",
+     "default": "Unlimited Bandwidth"
+    },
+    {
+     "type": "text",
+     "name": "t57",
+     "label": "100 GB SSD Storage",
+     "default": "100 GB SSD Storage"
+    },
+    {
+     "type": "text",
+     "name": "t58",
+     "label": "Unlimited Free SSL",
+     "default": "Unlimited Free SSL"
+    },
+    {
+     "type": "text",
+     "name": "t59",
+     "label": "99.9% Uptime Guarantee",
+     "default": "99.9% Uptime Guarantee"
+    },
+    {
+     "type": "text",
+     "name": "t60",
+     "label": "Web Application Firewall",
+     "default": "Web Application Firewall"
+    },
+    {
+     "type": "text",
+     "name": "t61",
+     "label": "More Features",
+     "default": "More Features"
+    },
+    {
+     "type": "text",
+     "name": "t62",
+     "label": "100 GB SSD Storage",
+     "default": "100 GB SSD Storage"
+    },
+    {
+     "type": "text",
+     "name": "t63",
+     "label": "Unlimited Free SSL",
+     "default": "Unlimited Free SSL"
+    },
+    {
+     "type": "text",
+     "name": "t64",
+     "label": "99.9% Uptime Guarantee",
+     "default": "99.9% Uptime Guarantee"
+    },
+    {
+     "type": "text",
+     "name": "t65",
+     "label": "Web Application Firewall",
+     "default": "Web Application Firewall"
+    },
+    {
+     "type": "text",
+     "name": "t66",
+     "label": "See less Features",
+     "default": "See less Features"
+    }
+   ]
+  },
+  "pricing_plan_3": {
+   "label": "Pricing Plan",
+   "fields": [
+    {
+     "type": "image",
+     "name": "i1",
+     "label": "Image: basic.svg",
+     "default": "assets/images/pricing/basic.svg"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Basic",
+     "default": "Basic"
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "Everything need to your website",
+     "default": "Everything need to your website"
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "36.63",
+     "default": "36.63"
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": "/ month",
+     "default": "/ month"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "add to cart",
+     "default": "add to cart"
+    },
+    {
+     "type": "text",
+     "name": "t7",
+     "label": "$ 79.99 /year when you renew",
+     "default": "$ 79.99 /year when you renew"
+    },
+    {
+     "type": "text",
+     "name": "t8",
+     "label": "1 Website",
+     "default": "1 Website"
+    },
+    {
+     "type": "text",
+     "name": "t9",
+     "label": "Standard Performance",
+     "default": "Standard Performance"
+    },
+    {
+     "type": "text",
+     "name": "t10",
+     "label": "24/7/365 Support",
+     "default": "24/7/365 Support"
+    },
+    {
+     "type": "text",
+     "name": "t11",
+     "label": "Free Email",
+     "default": "Free Email"
+    },
+    {
+     "type": "text",
+     "name": "t12",
+     "label": "Unlimited Bandwidth",
+     "default": "Unlimited Bandwidth"
+    },
+    {
+     "type": "text",
+     "name": "t13",
+     "label": "100 GB SSD Storage",
+     "default": "100 GB SSD Storage"
+    },
+    {
+     "type": "text",
+     "name": "t14",
+     "label": "Unlimited Free SSL",
+     "default": "Unlimited Free SSL"
+    },
+    {
+     "type": "text",
+     "name": "t15",
+     "label": "99.9% Uptime Guarantee",
+     "default": "99.9% Uptime Guarantee"
+    },
+    {
+     "type": "text",
+     "name": "t16",
+     "label": "Web Application Firewall",
+     "default": "Web Application Firewall"
+    },
+    {
+     "type": "text",
+     "name": "t17",
+     "label": "More Features",
+     "default": "More Features"
+    },
+    {
+     "type": "text",
+     "name": "t18",
+     "label": "100 GB SSD Storage",
+     "default": "100 GB SSD Storage"
+    },
+    {
+     "type": "text",
+     "name": "t19",
+     "label": "Unlimited Free SSL",
+     "default": "Unlimited Free SSL"
+    },
+    {
+     "type": "text",
+     "name": "t20",
+     "label": "99.9% Uptime Guarantee",
+     "default": "99.9% Uptime Guarantee"
+    },
+    {
+     "type": "text",
+     "name": "t21",
+     "label": "Web Application Firewall",
+     "default": "Web Application Firewall"
+    },
+    {
+     "type": "text",
+     "name": "t22",
+     "label": "See less Features",
+     "default": "See less Features"
+    },
+    {
+     "type": "image",
+     "name": "i23",
+     "label": "Image: premium.svg",
+     "default": "assets/images/pricing/premium.svg"
+    },
+    {
+     "type": "text",
+     "name": "t24",
+     "label": "Premium",
+     "default": "Premium"
+    },
+    {
+     "type": "text",
+     "name": "t25",
+     "label": "Level-up more power features",
+     "default": "Level-up more power features"
+    },
+    {
+     "type": "text",
+     "name": "t26",
+     "label": "79.56",
+     "default": "79.56"
+    },
+    {
+     "type": "text",
+     "name": "t27",
+     "label": "/ month",
+     "default": "/ month"
+    },
+    {
+     "type": "text",
+     "name": "t28",
+     "label": "add to cart",
+     "default": "add to cart"
+    },
+    {
+     "type": "text",
+     "name": "t29",
+     "label": "$ 151.99 /year when you renew",
+     "default": "$ 151.99 /year when you renew"
+    },
+    {
+     "type": "text",
+     "name": "t30",
+     "label": "1 Website",
+     "default": "1 Website"
+    },
+    {
+     "type": "text",
+     "name": "t31",
+     "label": "Standard Performance",
+     "default": "Standard Performance"
+    },
+    {
+     "type": "text",
+     "name": "t32",
+     "label": "24/7/365 Support",
+     "default": "24/7/365 Support"
+    },
+    {
+     "type": "text",
+     "name": "t33",
+     "label": "Free Email",
+     "default": "Free Email"
+    },
+    {
+     "type": "text",
+     "name": "t34",
+     "label": "Unlimited Bandwidth",
+     "default": "Unlimited Bandwidth"
+    },
+    {
+     "type": "text",
+     "name": "t35",
+     "label": "100 GB SSD Storage",
+     "default": "100 GB SSD Storage"
+    },
+    {
+     "type": "text",
+     "name": "t36",
+     "label": "Unlimited Free SSL",
+     "default": "Unlimited Free SSL"
+    },
+    {
+     "type": "text",
+     "name": "t37",
+     "label": "99.9% Uptime Guarantee",
+     "default": "99.9% Uptime Guarantee"
+    },
+    {
+     "type": "text",
+     "name": "t38",
+     "label": "Web Application Firewall",
+     "default": "Web Application Firewall"
+    },
+    {
+     "type": "text",
+     "name": "t39",
+     "label": "More Features",
+     "default": "More Features"
+    },
+    {
+     "type": "text",
+     "name": "t40",
+     "label": "100 GB SSD Storage",
+     "default": "100 GB SSD Storage"
+    },
+    {
+     "type": "text",
+     "name": "t41",
+     "label": "Unlimited Free SSL",
+     "default": "Unlimited Free SSL"
+    },
+    {
+     "type": "text",
+     "name": "t42",
+     "label": "99.9% Uptime Guarantee",
+     "default": "99.9% Uptime Guarantee"
+    },
+    {
+     "type": "text",
+     "name": "t43",
+     "label": "Web Application Firewall",
+     "default": "Web Application Firewall"
+    },
+    {
+     "type": "text",
+     "name": "t44",
+     "label": "See less Features",
+     "default": "See less Features"
+    },
+    {
+     "type": "image",
+     "name": "i45",
+     "label": "Image: business.svg",
+     "default": "assets/images/pricing/business.svg"
+    },
+    {
+     "type": "text",
+     "name": "t46",
+     "label": "Cloud Startup",
+     "default": "Cloud Startup"
+    },
+    {
+     "type": "text",
+     "name": "t47",
+     "label": "Everything need to your website",
+     "default": "Everything need to your website"
+    },
+    {
+     "type": "text",
+     "name": "t48",
+     "label": "103.63",
+     "default": "103.63"
+    },
+    {
+     "type": "text",
+     "name": "t49",
+     "label": "/ month",
+     "default": "/ month"
+    },
+    {
+     "type": "text",
+     "name": "t50",
+     "label": "add to cart",
+     "default": "add to cart"
+    },
+    {
+     "type": "text",
+     "name": "t51",
+     "label": "$ 235.99 /mo when you renew",
+     "default": "$ 235.99 /mo when you renew"
+    },
+    {
+     "type": "text",
+     "name": "t52",
+     "label": "1 Website",
+     "default": "1 Website"
+    },
+    {
+     "type": "text",
+     "name": "t53",
+     "label": "Standard Performance",
+     "default": "Standard Performance"
+    },
+    {
+     "type": "text",
+     "name": "t54",
+     "label": "24/7/365 Support",
+     "default": "24/7/365 Support"
+    },
+    {
+     "type": "text",
+     "name": "t55",
+     "label": "Free Email",
+     "default": "Free Email"
+    },
+    {
+     "type": "text",
+     "name": "t56",
+     "label": "Unlimited Bandwidth",
+     "default": "Unlimited Bandwidth"
+    },
+    {
+     "type": "text",
+     "name": "t57",
+     "label": "100 GB SSD Storage",
+     "default": "100 GB SSD Storage"
+    },
+    {
+     "type": "text",
+     "name": "t58",
+     "label": "Unlimited Free SSL",
+     "default": "Unlimited Free SSL"
+    },
+    {
+     "type": "text",
+     "name": "t59",
+     "label": "99.9% Uptime Guarantee",
+     "default": "99.9% Uptime Guarantee"
+    },
+    {
+     "type": "text",
+     "name": "t60",
+     "label": "Web Application Firewall",
+     "default": "Web Application Firewall"
+    },
+    {
+     "type": "text",
+     "name": "t61",
+     "label": "More Features",
+     "default": "More Features"
+    },
+    {
+     "type": "text",
+     "name": "t62",
+     "label": "100 GB SSD Storage",
+     "default": "100 GB SSD Storage"
+    },
+    {
+     "type": "text",
+     "name": "t63",
+     "label": "Unlimited Free SSL",
+     "default": "Unlimited Free SSL"
+    },
+    {
+     "type": "text",
+     "name": "t64",
+     "label": "99.9% Uptime Guarantee",
+     "default": "99.9% Uptime Guarantee"
+    },
+    {
+     "type": "text",
+     "name": "t65",
+     "label": "Web Application Firewall",
+     "default": "Web Application Firewall"
+    },
+    {
+     "type": "text",
+     "name": "t66",
+     "label": "See less Features",
+     "default": "See less Features"
+    }
+   ]
+  },
+  "service_area_start_2": {
+   "label": "Service Area Start",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Our Best Services",
+     "default": "Our Best Services"
+    },
+    {
+     "type": "textarea",
+     "name": "t2",
+     "label": "Your first website to Cloud ways from any web host for witho…",
+     "default": "Your first website to Cloud ways from any web host for without breaking your live site hosted."
+    },
+    {
+     "type": "image",
+     "name": "i3",
+     "label": "Image: cloud__hosting2.png",
+     "default": "assets/images/service/cloud__hosting2.png"
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "Cloud Hosting",
+     "default": "Cloud Hosting"
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": "WordPress Hosting gives speed performance with full features…",
+     "default": "WordPress Hosting gives speed performance with full features."
+    },
+    {
+     "type": "url",
+     "name": "l6",
+     "label": "Link: /cloud-hosting",
+     "default": "/cloud-hosting"
+    },
+    {
+     "type": "text",
+     "name": "t7",
+     "label": "View More",
+     "default": "View More"
+    },
+    {
+     "type": "image",
+     "name": "i8",
+     "label": "Image: service-bg-shape.svg",
+     "default": "assets/images/service/service-bg-shape.svg"
+    },
+    {
+     "type": "image",
+     "name": "i9",
+     "label": "Image: web__hosting2.png",
+     "default": "assets/images/service/web__hosting2.png"
+    },
+    {
+     "type": "text",
+     "name": "t10",
+     "label": "Web Hosting",
+     "default": "Web Hosting"
+    },
+    {
+     "type": "text",
+     "name": "t11",
+     "label": "WordPress Hosting gives speed performance with full features…",
+     "default": "WordPress Hosting gives speed performance with full features."
+    },
+    {
+     "type": "url",
+     "name": "l12",
+     "label": "Link: /wordpress-hosting",
+     "default": "/wordpress-hosting"
+    },
+    {
+     "type": "text",
+     "name": "t13",
+     "label": "View More",
+     "default": "View More"
+    },
+    {
+     "type": "image",
+     "name": "i14",
+     "label": "Image: service-bg-shape.svg",
+     "default": "assets/images/service/service-bg-shape.svg"
+    },
+    {
+     "type": "image",
+     "name": "i15",
+     "label": "Image: dedicated.png",
+     "default": "assets/images/service/dedicated.png"
+    },
+    {
+     "type": "text",
+     "name": "t16",
+     "label": "Dedicated Hosting",
+     "default": "Dedicated Hosting"
+    },
+    {
+     "type": "text",
+     "name": "t17",
+     "label": "WordPress Hosting gives speed performance with full features…",
+     "default": "WordPress Hosting gives speed performance with full features."
+    },
+    {
+     "type": "url",
+     "name": "l18",
+     "label": "Link: /dedicated-hosting",
+     "default": "/dedicated-hosting"
+    },
+    {
+     "type": "text",
+     "name": "t19",
+     "label": "View More",
+     "default": "View More"
+    },
+    {
+     "type": "image",
+     "name": "i20",
+     "label": "Image: service-bg-shape.svg",
+     "default": "assets/images/service/service-bg-shape.svg"
+    },
+    {
+     "type": "image",
+     "name": "i21",
+     "label": "Image: turbo.png",
+     "default": "assets/images/service/turbo.png"
+    },
+    {
+     "type": "text",
+     "name": "t22",
+     "label": "Turbo Hosting",
+     "default": "Turbo Hosting"
+    },
+    {
+     "type": "text",
+     "name": "t23",
+     "label": "WordPress Hosting gives speed performance with full features…",
+     "default": "WordPress Hosting gives speed performance with full features."
+    },
+    {
+     "type": "url",
+     "name": "l24",
+     "label": "Link: /wordpress-hosting",
+     "default": "/wordpress-hosting"
+    },
+    {
+     "type": "text",
+     "name": "t25",
+     "label": "View More",
+     "default": "View More"
+    },
+    {
+     "type": "image",
+     "name": "i26",
+     "label": "Image: service-bg-shape.svg",
+     "default": "assets/images/service/service-bg-shape.svg"
+    },
+    {
+     "type": "image",
+     "name": "i27",
+     "label": "Image: resell.png",
+     "default": "assets/images/service/resell.png"
+    },
+    {
+     "type": "text",
+     "name": "t28",
+     "label": "reseller Hosting",
+     "default": "reseller Hosting"
+    },
+    {
+     "type": "text",
+     "name": "t29",
+     "label": "WordPress Hosting gives speed performance with full features…",
+     "default": "WordPress Hosting gives speed performance with full features."
+    },
+    {
+     "type": "url",
+     "name": "l30",
+     "label": "Link: /reseller-hosting",
+     "default": "/reseller-hosting"
+    },
+    {
+     "type": "text",
+     "name": "t31",
+     "label": "View More",
+     "default": "View More"
+    },
+    {
+     "type": "image",
+     "name": "i32",
+     "label": "Image: service-bg-shape.svg",
+     "default": "assets/images/service/service-bg-shape.svg"
+    },
+    {
+     "type": "image",
+     "name": "i33",
+     "label": "Image: share.png",
+     "default": "assets/images/service/share.png"
+    },
+    {
+     "type": "text",
+     "name": "t34",
+     "label": "Share Hosting",
+     "default": "Share Hosting"
+    },
+    {
+     "type": "text",
+     "name": "t35",
+     "label": "WordPress Hosting gives speed performance with full features…",
+     "default": "WordPress Hosting gives speed performance with full features."
+    },
+    {
+     "type": "url",
+     "name": "l36",
+     "label": "Link: /shared-hosting",
+     "default": "/shared-hosting"
+    },
+    {
+     "type": "text",
+     "name": "t37",
+     "label": "View More",
+     "default": "View More"
+    },
+    {
+     "type": "image",
+     "name": "i38",
+     "label": "Image: service-bg-shape.svg",
+     "default": "assets/images/service/service-bg-shape.svg"
+    },
+    {
+     "type": "text",
+     "name": "t39",
+     "label": "Looking for a more hosting services?",
+     "default": "Looking for a more hosting services?"
+    },
+    {
+     "type": "text",
+     "name": "t40",
+     "label": "Click now",
+     "default": "Click now"
+    },
+    {
+     "type": "image",
+     "name": "i41",
+     "label": "Image: service-bg-shape2.svg",
+     "default": "assets/images/service/service-bg-shape2.svg"
+    },
+    {
+     "type": "image",
+     "name": "i42",
+     "label": "Image: service-bg-shape3.svg",
+     "default": "assets/images/service/service-bg-shape3.svg"
+    }
+   ]
+  },
+  "feature_area_start": {
+   "label": "Feature Area Start",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Why Choose Hostie",
+     "default": "Why Choose Hostie"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "No matter which service you choose, you can expect the highe…",
+     "default": "No matter which service you choose, you can expect the highest performance."
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "Get Started",
+     "default": "Get Started"
+    },
+    {
+     "type": "image",
+     "name": "i4",
+     "label": "Image: feature-01.png",
+     "default": "assets/images/feature/feature-01.png"
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": "Uptime Guarantee",
+     "default": "Uptime Guarantee"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "Share processes & data secure lona need to know basis",
+     "default": "Share processes & data secure lona need to know basis"
+    },
+    {
+     "type": "image",
+     "name": "i7",
+     "label": "Image: feature-02.png",
+     "default": "assets/images/feature/feature-02.png"
+    },
+    {
+     "type": "text",
+     "name": "t8",
+     "label": "Safe and Secured",
+     "default": "Safe and Secured"
+    },
+    {
+     "type": "text",
+     "name": "t9",
+     "label": "Share processes & data secure lona need to know basis",
+     "default": "Share processes & data secure lona need to know basis"
+    },
+    {
+     "type": "image",
+     "name": "i10",
+     "label": "Image: feature-03.png",
+     "default": "assets/images/feature/feature-03.png"
+    },
+    {
+     "type": "text",
+     "name": "t11",
+     "label": "Dedicated Support",
+     "default": "Dedicated Support"
+    },
+    {
+     "type": "text",
+     "name": "t12",
+     "label": "Share processes & data secure lona need to know basis",
+     "default": "Share processes & data secure lona need to know basis"
+    },
+    {
+     "type": "image",
+     "name": "i13",
+     "label": "Image: feature-04.png",
+     "default": "assets/images/feature/feature-04.png"
+    },
+    {
+     "type": "text",
+     "name": "t14",
+     "label": "Money-Back Guarantee",
+     "default": "Money-Back Guarantee"
+    },
+    {
+     "type": "text",
+     "name": "t15",
+     "label": "Share processes & data secure lona need to know basis",
+     "default": "Share processes & data secure lona need to know basis"
+    }
+   ]
+  },
+  "hosting_feature_area_start": {
+   "label": "Hosting Feature Area Start",
+   "fields": [
+    {
+     "type": "image",
+     "name": "i1",
+     "label": "Image: feature-hero-01.png",
+     "default": "assets/images/feature/feature-hero-01.png"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Advanced Security Hosting Features",
+     "default": "Advanced Security Hosting Features"
+    },
+    {
+     "type": "textarea",
+     "name": "t3",
+     "label": "We’ll move your first website to Cloud ways from any web hos…",
+     "default": "We’ll move your first website to Cloud ways from any web host for without breaking your live site hosted on the old host.."
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "Get unlimited SSL security certificates",
+     "default": "Get unlimited SSL security certificates"
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": "Protect your website from DDoS attacks",
+     "default": "Protect your website from DDoS attacks"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "Secure your files with automatic backups",
+     "default": "Secure your files with automatic backups"
+    },
+    {
+     "type": "url",
+     "name": "l7",
+     "label": "Link: /pricing",
+     "default": "/pricing"
+    },
+    {
+     "type": "text",
+     "name": "t8",
+     "label": "Get Started",
+     "default": "Get Started"
+    },
+    {
+     "type": "image",
+     "name": "i9",
+     "label": "Image: feature-rounded-shape.svg",
+     "default": "assets/images/feature/feature-rounded-shape.svg"
+    }
+   ]
+  },
+  "testimonial": {
+   "label": "Testimonial",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Our Client Feedback",
+     "default": "Our Client Feedback"
+    },
+    {
+     "type": "textarea",
+     "name": "t2",
+     "label": "We’re honored and humbled by the great feedback we receive f…",
+     "default": "We’re honored and humbled by the great feedback we receive from our customers on a daily basis."
+    },
+    {
+     "type": "textarea",
+     "name": "t3",
+     "label": "I am using Digital Ocean Plan in Cloud ways and I can confir…",
+     "default": "I am using Digital Ocean Plan in Cloud ways and I can confirm it is very good. Also, additional the backup with my hosting is awesome too."
+    },
+    {
+     "type": "image",
+     "name": "i4",
+     "label": "Image: author.png",
+     "default": "assets/images/testimonials/author.png"
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": "Rubel Hossen",
+     "default": "Rubel Hossen"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "Software Developer",
+     "default": "Software Developer"
+    },
+    {
+     "type": "image",
+     "name": "i7",
+     "label": "Image: testimonial-wrapper-shape.svg",
+     "default": "assets/images/testimonials/testimonial-wrapper-shape.svg"
+    },
+    {
+     "type": "textarea",
+     "name": "t8",
+     "label": "I am using Digital Ocean Plan in Cloud ways and I can confir…",
+     "default": "I am using Digital Ocean Plan in Cloud ways and I can confirm it is very good. Also, additional the backup with my hosting is awesome too."
+    },
+    {
+     "type": "image",
+     "name": "i9",
+     "label": "Image: author-2.png",
+     "default": "assets/images/testimonials/author-2.png"
+    },
+    {
+     "type": "text",
+     "name": "t10",
+     "label": "Jamie Knop",
+     "default": "Jamie Knop"
+    },
+    {
+     "type": "text",
+     "name": "t11",
+     "label": "Business Owner",
+     "default": "Business Owner"
+    },
+    {
+     "type": "image",
+     "name": "i12",
+     "label": "Image: testimonial-wrapper-shape.svg",
+     "default": "assets/images/testimonials/testimonial-wrapper-shape.svg"
+    },
+    {
+     "type": "textarea",
+     "name": "t13",
+     "label": "I am using Digital Ocean Plan in Cloud ways and I can confir…",
+     "default": "I am using Digital Ocean Plan in Cloud ways and I can confirm it is very good. Also, additional the backup with my hosting is awesome too."
+    },
+    {
+     "type": "image",
+     "name": "i14",
+     "label": "Image: author-3.png",
+     "default": "assets/images/testimonials/author-3.png"
+    },
+    {
+     "type": "text",
+     "name": "t15",
+     "label": "Samira Khan",
+     "default": "Samira Khan"
+    },
+    {
+     "type": "text",
+     "name": "t16",
+     "label": "Digital marketer",
+     "default": "Digital marketer"
+    },
+    {
+     "type": "image",
+     "name": "i17",
+     "label": "Image: testimonial-wrapper-shape.svg",
+     "default": "assets/images/testimonials/testimonial-wrapper-shape.svg"
+    },
+    {
+     "type": "textarea",
+     "name": "t18",
+     "label": "I am using Digital Ocean Plan in Cloud ways and I can confir…",
+     "default": "I am using Digital Ocean Plan in Cloud ways and I can confirm it is very good. Also, additional the backup with my hosting is awesome too."
+    },
+    {
+     "type": "image",
+     "name": "i19",
+     "label": "Image: author.png",
+     "default": "assets/images/testimonials/author.png"
+    },
+    {
+     "type": "text",
+     "name": "t20",
+     "label": "Jamie Knop",
+     "default": "Jamie Knop"
+    },
+    {
+     "type": "text",
+     "name": "t21",
+     "label": "Business Owner",
+     "default": "Business Owner"
+    },
+    {
+     "type": "image",
+     "name": "i22",
+     "label": "Image: testimonial-wrapper-shape.svg",
+     "default": "assets/images/testimonials/testimonial-wrapper-shape.svg"
+    },
+    {
+     "type": "image",
+     "name": "i23",
+     "label": "Image: bg-shape-3.svg",
+     "default": "assets/images/testimonials/bg-shape-3.svg"
+    },
+    {
+     "type": "image",
+     "name": "i24",
+     "label": "Image: bg-shape-4.svg",
+     "default": "assets/images/testimonials/bg-shape-4.svg"
+    }
+   ]
+  },
+  "blog_start": {
+   "label": "Blog Start",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Latest Articles",
+     "default": "Latest Articles"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "First website to Cloud ways from any web host your live site…",
+     "default": "First website to Cloud ways from any web host your live site hosted on the old host."
+    },
+    {
+     "type": "image",
+     "name": "i3",
+     "label": "Image: blog-4.png",
+     "default": "assets/images/blog/blog-4.png"
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "Web Hosting",
+     "default": "Web Hosting"
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": "12 Oct, 2023",
+     "default": "12 Oct, 2023"
+    },
+    {
+     "type": "url",
+     "name": "l6",
+     "label": "Link: /blog-details",
+     "default": "/blog-details"
+    },
+    {
+     "type": "text",
+     "name": "t7",
+     "label": "Expanding Horizons: Announcing the Availability of 13 New Da…",
+     "default": "Expanding Horizons: Announcing the Availability of 13 New Data Center"
+    },
+    {
+     "type": "text",
+     "name": "t8",
+     "label": "Cloudways is excited to announce the addition 16 new data ce…",
+     "default": "Cloudways is excited to announce the addition 16 new data centers Consisting..."
+    },
+    {
+     "type": "url",
+     "name": "l9",
+     "label": "Link: /blog-details",
+     "default": "/blog-details"
+    },
+    {
+     "type": "text",
+     "name": "t10",
+     "label": "Read More",
+     "default": "Read More"
+    },
+    {
+     "type": "image",
+     "name": "i11",
+     "label": "Image: blog-shape.svg",
+     "default": "assets/images/blog/blog-shape.svg"
+    },
+    {
+     "type": "image",
+     "name": "i12",
+     "label": "Image: blog-5.png",
+     "default": "assets/images/blog/blog-5.png"
+    },
+    {
+     "type": "text",
+     "name": "t13",
+     "label": "Cloud Hosting",
+     "default": "Cloud Hosting"
+    },
+    {
+     "type": "text",
+     "name": "t14",
+     "label": "12 Oct, 2023",
+     "default": "12 Oct, 2023"
+    },
+    {
+     "type": "url",
+     "name": "l15",
+     "label": "Link: /blog-details",
+     "default": "/blog-details"
+    },
+    {
+     "type": "text",
+     "name": "t16",
+     "label": "Introducing Edge Page Caching, Argo Smart Routing and More",
+     "default": "Introducing Edge Page Caching, Argo Smart Routing and More"
+    },
+    {
+     "type": "text",
+     "name": "t17",
+     "label": "Cloudways is excited to announce the addition 16 new data ce…",
+     "default": "Cloudways is excited to announce the addition 16 new data centers Consisting..."
+    },
+    {
+     "type": "url",
+     "name": "l18",
+     "label": "Link: /blog-details",
+     "default": "/blog-details"
+    },
+    {
+     "type": "text",
+     "name": "t19",
+     "label": "Read More",
+     "default": "Read More"
+    },
+    {
+     "type": "image",
+     "name": "i20",
+     "label": "Image: blog-shape2.svg",
+     "default": "assets/images/blog/blog-shape2.svg"
+    },
+    {
+     "type": "image",
+     "name": "i21",
+     "label": "Image: line.svg",
+     "default": "assets/images/blog/line.svg"
+    }
+   ]
+  },
+  "faq": {
+   "label": "Faq",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Got questions? Well, we've got answers.",
+     "default": "Got questions? Well, we've got answers."
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Find answers to frequently asked questions about website hos…",
+     "default": "Find answers to frequently asked questions about website hosting services."
+    },
+    {
+     "type": "image",
+     "name": "i3",
+     "label": "Image: faq__animated2.png",
+     "default": "assets/images/faq/faq__animated2.png"
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "Why buy a domain name from hostie?",
+     "default": "Why buy a domain name from hostie?"
+    },
+    {
+     "type": "textarea",
+     "name": "t5",
+     "label": "Above all else, we strive to deliver outstanding customer ex…",
+     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from hostie, we guarantee it will be handed over."
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "How does domain registration work?",
+     "default": "How does domain registration work?"
+    },
+    {
+     "type": "textarea",
+     "name": "t7",
+     "label": "Above all else, we strive to deliver outstanding customer ex…",
+     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from hostie, we guarantee it will be handed over."
+    },
+    {
+     "type": "text",
+     "name": "t8",
+     "label": "Why is domain name registration required?",
+     "default": "Why is domain name registration required?"
+    },
+    {
+     "type": "textarea",
+     "name": "t9",
+     "label": "Above all else, we strive to deliver outstanding customer ex…",
+     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from hostie, we guarantee it will be handed over."
+    },
+    {
+     "type": "text",
+     "name": "t10",
+     "label": "Why is domain name registration required?",
+     "default": "Why is domain name registration required?"
+    },
+    {
+     "type": "textarea",
+     "name": "t11",
+     "label": "Above all else, we strive to deliver outstanding customer ex…",
+     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from hostie, we guarantee it will be handed over."
+    }
+   ]
+  },
+  "cta_area": {
+   "label": "Cta Area",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Sign up for web hosting today!",
+     "default": "Sign up for web hosting today!"
+    },
+    {
+     "type": "url",
+     "name": "l2",
+     "label": "Link: /sing-up",
+     "default": "/sing-up"
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "Sign Now",
+     "default": "Sign Now"
+    },
+    {
+     "type": "image",
+     "name": "i4",
+     "label": "Image: cta__shape.png",
+     "default": "assets/images/cta/cta__shape.png"
+    }
+   ]
+  }
+ }
+}

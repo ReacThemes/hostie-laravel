@@ -1,0 +1,341 @@
+{
+ "label": "Footer 6",
+ "group": "Other Layouts",
+ "sections": {
+  "top": {
+   "label": "Top",
+   "fields": [
+    {
+     "type": "url",
+     "name": "l1",
+     "label": "Link: /",
+     "default": "/"
+    },
+    {
+     "type": "image",
+     "name": "i2",
+     "label": "Image: footer__two__logo.svg",
+     "default": "assets/images/logo/footer__two__logo.svg"
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "1811 Silverside Rd, Wilmington",
+     "default": "1811 Silverside Rd, Wilmington"
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "DE 19810, USA",
+     "default": "DE 19810, USA"
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": "+806 (000) 88 99",
+     "default": "+806 (000) 88 99"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "info@hostie.com",
+     "default": "info@hostie.com"
+    },
+    {
+     "type": "text",
+     "name": "t7",
+     "label": "Company",
+     "default": "Company"
+    },
+    {
+     "type": "url",
+     "name": "l8",
+     "label": "Link: /about",
+     "default": "/about"
+    },
+    {
+     "type": "text",
+     "name": "t9",
+     "label": "About Us",
+     "default": "About Us"
+    },
+    {
+     "type": "url",
+     "name": "l10",
+     "label": "Link: /blog",
+     "default": "/blog"
+    },
+    {
+     "type": "text",
+     "name": "t11",
+     "label": "News Feed",
+     "default": "News Feed"
+    },
+    {
+     "type": "url",
+     "name": "l12",
+     "label": "Link: #",
+     "default": "#"
+    },
+    {
+     "type": "text",
+     "name": "t13",
+     "label": "Contact",
+     "default": "Contact"
+    },
+    {
+     "type": "url",
+     "name": "l14",
+     "label": "Link: /affiliate",
+     "default": "/affiliate"
+    },
+    {
+     "type": "text",
+     "name": "t15",
+     "label": "Affiliate Program",
+     "default": "Affiliate Program"
+    },
+    {
+     "type": "url",
+     "name": "l16",
+     "label": "Link: /technology",
+     "default": "/technology"
+    },
+    {
+     "type": "text",
+     "name": "t17",
+     "label": "Our Technology",
+     "default": "Our Technology"
+    },
+    {
+     "type": "url",
+     "name": "l18",
+     "label": "Link: /knowledgebase",
+     "default": "/knowledgebase"
+    },
+    {
+     "type": "text",
+     "name": "t19",
+     "label": "Knowledgebase",
+     "default": "Knowledgebase"
+    },
+    {
+     "type": "text",
+     "name": "t20",
+     "label": "Feature",
+     "default": "Feature"
+    },
+    {
+     "type": "url",
+     "name": "l21",
+     "label": "Link: /domain-checker",
+     "default": "/domain-checker"
+    },
+    {
+     "type": "text",
+     "name": "t22",
+     "label": "Domain Checker",
+     "default": "Domain Checker"
+    },
+    {
+     "type": "url",
+     "name": "l23",
+     "label": "Link: /domain-transfer",
+     "default": "/domain-transfer"
+    },
+    {
+     "type": "text",
+     "name": "t24",
+     "label": "Domain Transfer",
+     "default": "Domain Transfer"
+    },
+    {
+     "type": "url",
+     "name": "l25",
+     "label": "Link: /domain-register",
+     "default": "/domain-register"
+    },
+    {
+     "type": "text",
+     "name": "t26",
+     "label": "Domain Registration",
+     "default": "Domain Registration"
+    },
+    {
+     "type": "url",
+     "name": "l27",
+     "label": "Link: /data-center",
+     "default": "/data-center"
+    },
+    {
+     "type": "text",
+     "name": "t28",
+     "label": "Data Centers",
+     "default": "Data Centers"
+    },
+    {
+     "type": "url",
+     "name": "l29",
+     "label": "Link: /whois",
+     "default": "/whois"
+    },
+    {
+     "type": "text",
+     "name": "t30",
+     "label": "Whois",
+     "default": "Whois"
+    },
+    {
+     "type": "url",
+     "name": "l31",
+     "label": "Link: /support",
+     "default": "/support"
+    },
+    {
+     "type": "text",
+     "name": "t32",
+     "label": "Support",
+     "default": "Support"
+    },
+    {
+     "type": "text",
+     "name": "t33",
+     "label": "Hosting",
+     "default": "Hosting"
+    },
+    {
+     "type": "url",
+     "name": "l34",
+     "label": "Link: /shared-hosting",
+     "default": "/shared-hosting"
+    },
+    {
+     "type": "text",
+     "name": "t35",
+     "label": "Shared Hosting",
+     "default": "Shared Hosting"
+    },
+    {
+     "type": "url",
+     "name": "l36",
+     "label": "Link: /wordpress-hosting",
+     "default": "/wordpress-hosting"
+    },
+    {
+     "type": "text",
+     "name": "t37",
+     "label": "Wordpress Hosting",
+     "default": "Wordpress Hosting"
+    },
+    {
+     "type": "url",
+     "name": "l38",
+     "label": "Link: /vps-hosting",
+     "default": "/vps-hosting"
+    },
+    {
+     "type": "text",
+     "name": "t39",
+     "label": "VPS Hosting",
+     "default": "VPS Hosting"
+    },
+    {
+     "type": "url",
+     "name": "l40",
+     "label": "Link: /reseller-hosting",
+     "default": "/reseller-hosting"
+    },
+    {
+     "type": "text",
+     "name": "t41",
+     "label": "Reseller Hosting",
+     "default": "Reseller Hosting"
+    },
+    {
+     "type": "url",
+     "name": "l42",
+     "label": "Link: /dedicated-hosting",
+     "default": "/dedicated-hosting"
+    },
+    {
+     "type": "text",
+     "name": "t43",
+     "label": "Dedicated Hosting",
+     "default": "Dedicated Hosting"
+    },
+    {
+     "type": "url",
+     "name": "l44",
+     "label": "Link: /cloud-hosting",
+     "default": "/cloud-hosting"
+    },
+    {
+     "type": "text",
+     "name": "t45",
+     "label": "Cloud Hosting",
+     "default": "Cloud Hosting"
+    },
+    {
+     "type": "text",
+     "name": "t46",
+     "label": "Join Our Newsletter",
+     "default": "Join Our Newsletter"
+    },
+    {
+     "type": "text",
+     "name": "t47",
+     "label": "We'll send you news and offers.",
+     "default": "We'll send you news and offers."
+    },
+    {
+     "type": "text",
+     "name": "t48",
+     "label": "Placeholder: Enter mail",
+     "default": "Enter mail"
+    },
+    {
+     "type": "text",
+     "name": "t49",
+     "label": "social media",
+     "default": "social media"
+    },
+    {
+     "type": "text",
+     "name": "t50",
+     "label": "© Copyright 2024. All Rights Reserved.",
+     "default": "© Copyright 2024. All Rights Reserved."
+    },
+    {
+     "type": "image",
+     "name": "i51",
+     "label": "Image: visa.svg",
+     "default": "assets/images/payment/visa.svg"
+    },
+    {
+     "type": "image",
+     "name": "i52",
+     "label": "Image: master-card.svg",
+     "default": "assets/images/payment/master-card.svg"
+    },
+    {
+     "type": "image",
+     "name": "i53",
+     "label": "Image: paypal.svg",
+     "default": "assets/images/payment/paypal.svg"
+    },
+    {
+     "type": "image",
+     "name": "i54",
+     "label": "Image: american-express.svg",
+     "default": "assets/images/payment/american-express.svg"
+    },
+    {
+     "type": "image",
+     "name": "i55",
+     "label": "Image: wise.svg",
+     "default": "assets/images/payment/wise.svg"
+    }
+   ]
+  }
+ }
+}

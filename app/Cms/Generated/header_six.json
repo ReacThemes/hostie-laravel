@@ -1,0 +1,40 @@
+{
+ "label": "Header 6",
+ "group": "Other Layouts",
+ "sections": {
+  "for_logo": {
+   "label": "For Logo",
+   "fields": [
+    {
+     "type": "url",
+     "name": "l1",
+     "label": "Link: /",
+     "default": "/"
+    },
+    {
+     "type": "image",
+     "name": "i2",
+     "label": "Image: logo__game.svg",
+     "default": "assets/images/logo/logo__game.svg"
+    },
+    {
+     "type": "image",
+     "name": "i3",
+     "label": "Image: logo-4.svg",
+     "default": "assets/images/logo/logo-4.svg"
+    }
+   ]
+  },
+  "for_header_right": {
+   "label": "For Header Right",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "login",
+     "default": "login"
+    }
+   ]
+  }
+ }
+}

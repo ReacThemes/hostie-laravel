@@ -1,0 +1,1963 @@
+{
+ "label": "Home Ten",
+ "group": "Home Pages",
+ "sections": {
+  "seo": {
+   "label": "SEO",
+   "fields": [
+    {
+     "type": "text",
+     "name": "title",
+     "label": "Page title",
+     "default": "Index Ten"
+    },
+    {
+     "type": "textarea",
+     "name": "description",
+     "label": "Meta description",
+     "default": ""
+    }
+   ]
+  },
+  "header_area": {
+   "label": "Header Area",
+   "fields": [
+    {
+     "type": "image",
+     "name": "i1",
+     "label": "Image: banner__ten.jpg",
+     "default": "assets/images/banner/banner__ten.jpg"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Up to",
+     "default": "Up to"
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "78%",
+     "default": "78%"
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "off MERN Hosting",
+     "default": "off MERN Hosting"
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": "MERN Stack Hosting",
+     "default": "MERN Stack Hosting"
+    },
+    {
+     "type": "textarea",
+     "name": "t6",
+     "label": "Find hosting tailored for MERN Stack applications, offering …",
+     "default": "Find hosting tailored for MERN Stack applications, offering full support for MongoDB, Express.js, React, and Node.js."
+    },
+    {
+     "type": "text",
+     "name": "t7",
+     "label": "Node.js Supported",
+     "default": "Node.js Supported"
+    },
+    {
+     "type": "text",
+     "name": "t8",
+     "label": "MongoDB Supported",
+     "default": "MongoDB Supported"
+    },
+    {
+     "type": "text",
+     "name": "t9",
+     "label": "Litespeed Web Server",
+     "default": "Litespeed Web Server"
+    },
+    {
+     "type": "text",
+     "name": "t10",
+     "label": "99.99% Uptime",
+     "default": "99.99% Uptime"
+    },
+    {
+     "type": "text",
+     "name": "t11",
+     "label": "24/7/365 Day Support",
+     "default": "24/7/365 Day Support"
+    },
+    {
+     "type": "url",
+     "name": "l12",
+     "label": "Link: /pricing",
+     "default": "/pricing"
+    },
+    {
+     "type": "text",
+     "name": "t13",
+     "label": "get started",
+     "default": "get started"
+    },
+    {
+     "type": "url",
+     "name": "l14",
+     "label": "Link: #",
+     "default": "#"
+    },
+    {
+     "type": "text",
+     "name": "t15",
+     "label": "contact us",
+     "default": "contact us"
+    }
+   ]
+  },
+  "why_choose_us": {
+   "label": "Why Choose Us",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Why Choose MERN Hosting for Your Hosting Needs",
+     "default": "Why Choose MERN Hosting for Your Hosting Needs"
+    },
+    {
+     "type": "image",
+     "name": "i2",
+     "label": "Image: speed.svg",
+     "default": "assets/images/icon/speed.svg"
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "Up To 20xFaster Turbo",
+     "default": "Up To 20xFaster Turbo"
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "That means better SEO rankings, lower bounce rates & higher …",
+     "default": "That means better SEO rankings, lower bounce rates & higher conversion rates!"
+    },
+    {
+     "type": "image",
+     "name": "i5",
+     "label": "Image: support.svg",
+     "default": "assets/images/icon/support.svg"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "24/7 Expert Support",
+     "default": "24/7 Expert Support"
+    },
+    {
+     "type": "text",
+     "name": "t7",
+     "label": "Our knowledgeable and friendly support team is available 24/…",
+     "default": "Our knowledgeable and friendly support team is available 24/7/365 to help!"
+    },
+    {
+     "type": "image",
+     "name": "i8",
+     "label": "Image: money-back.svg",
+     "default": "assets/images/icon/money-back.svg"
+    },
+    {
+     "type": "text",
+     "name": "t9",
+     "label": "Money-Back Guarantee",
+     "default": "Money-Back Guarantee"
+    },
+    {
+     "type": "text",
+     "name": "t10",
+     "label": "Give our high-speed hosting service a try completely risk-fr…",
+     "default": "Give our high-speed hosting service a try completely risk-free!"
+    },
+    {
+     "type": "image",
+     "name": "i11",
+     "label": "Image: whychoose.svg",
+     "default": "assets/images/whychoose.svg"
+    },
+    {
+     "type": "image",
+     "name": "i12",
+     "label": "Image: paper-plane.svg",
+     "default": "assets/images/paper-plane.svg"
+    },
+    {
+     "type": "image",
+     "name": "i13",
+     "label": "Image: wifi.svg",
+     "default": "assets/images/wifi.svg"
+    }
+   ]
+  },
+  "pricing_plan_start": {
+   "label": "Pricing Plan Start",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "MERN Hosting Plan",
+     "default": "MERN Hosting Plan"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Globally incubate next-generation e-services via state of th…",
+     "default": "Globally incubate next-generation e-services via state of the art technology."
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "monthly",
+     "default": "monthly"
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "yearly",
+     "default": "yearly"
+    },
+    {
+     "type": "image",
+     "name": "i5",
+     "label": "Image: offer__vactor.svg",
+     "default": "assets/images/pricing/offer__vactor.svg"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "20% save",
+     "default": "20% save"
+    }
+   ]
+  },
+  "pricing_plan": {
+   "label": "Pricing Plan",
+   "fields": [
+    {
+     "type": "image",
+     "name": "i1",
+     "label": "Image: basic.svg",
+     "default": "assets/images/pricing/basic.svg"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Basic",
+     "default": "Basic"
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "Everything need to your website",
+     "default": "Everything need to your website"
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "$6.63",
+     "default": "$6.63"
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": "Save 60%",
+     "default": "Save 60%"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "3.63",
+     "default": "3.63"
+    },
+    {
+     "type": "text",
+     "name": "t7",
+     "label": "/ month",
+     "default": "/ month"
+    },
+    {
+     "type": "text",
+     "name": "t8",
+     "label": "add to cart",
+     "default": "add to cart"
+    },
+    {
+     "type": "text",
+     "name": "t9",
+     "label": "$ 6.99 /mo when you renew",
+     "default": "$ 6.99 /mo when you renew"
+    },
+    {
+     "type": "text",
+     "name": "t10",
+     "label": "1 Website",
+     "default": "1 Website"
+    },
+    {
+     "type": "text",
+     "name": "t11",
+     "label": "Standard Performance",
+     "default": "Standard Performance"
+    },
+    {
+     "type": "text",
+     "name": "t12",
+     "label": "24/7/365 Support",
+     "default": "24/7/365 Support"
+    },
+    {
+     "type": "text",
+     "name": "t13",
+     "label": "Free Email",
+     "default": "Free Email"
+    },
+    {
+     "type": "text",
+     "name": "t14",
+     "label": "Unlimited Bandwidth",
+     "default": "Unlimited Bandwidth"
+    },
+    {
+     "type": "text",
+     "name": "t15",
+     "label": "100 GB SSD Storage",
+     "default": "100 GB SSD Storage"
+    },
+    {
+     "type": "text",
+     "name": "t16",
+     "label": "Unlimited Free SSL",
+     "default": "Unlimited Free SSL"
+    },
+    {
+     "type": "text",
+     "name": "t17",
+     "label": "99.9% Uptime Guarantee",
+     "default": "99.9% Uptime Guarantee"
+    },
+    {
+     "type": "text",
+     "name": "t18",
+     "label": "Web Application Firewall",
+     "default": "Web Application Firewall"
+    },
+    {
+     "type": "text",
+     "name": "t19",
+     "label": "More Features",
+     "default": "More Features"
+    },
+    {
+     "type": "text",
+     "name": "t20",
+     "label": "LiteSpeed with LSCache",
+     "default": "LiteSpeed with LSCache"
+    },
+    {
+     "type": "text",
+     "name": "t21",
+     "label": "Terminal Access",
+     "default": "Terminal Access"
+    },
+    {
+     "type": "text",
+     "name": "t22",
+     "label": "MongoDB Databases",
+     "default": "MongoDB Databases"
+    },
+    {
+     "type": "text",
+     "name": "t23",
+     "label": "Node.js Available",
+     "default": "Node.js Available"
+    },
+    {
+     "type": "text",
+     "name": "t24",
+     "label": "Python Available",
+     "default": "Python Available"
+    },
+    {
+     "type": "text",
+     "name": "t25",
+     "label": "See less Features",
+     "default": "See less Features"
+    },
+    {
+     "type": "image",
+     "name": "i26",
+     "label": "Image: premium.svg",
+     "default": "assets/images/pricing/premium.svg"
+    },
+    {
+     "type": "text",
+     "name": "t27",
+     "label": "Premium",
+     "default": "Premium"
+    },
+    {
+     "type": "text",
+     "name": "t28",
+     "label": "Level-up more power features",
+     "default": "Level-up more power features"
+    },
+    {
+     "type": "text",
+     "name": "t29",
+     "label": "$12.63",
+     "default": "$12.63"
+    },
+    {
+     "type": "text",
+     "name": "t30",
+     "label": "Save 60%",
+     "default": "Save 60%"
+    },
+    {
+     "type": "text",
+     "name": "t31",
+     "label": "6.63",
+     "default": "6.63"
+    },
+    {
+     "type": "text",
+     "name": "t32",
+     "label": "/ month",
+     "default": "/ month"
+    },
+    {
+     "type": "text",
+     "name": "t33",
+     "label": "add to cart",
+     "default": "add to cart"
+    },
+    {
+     "type": "text",
+     "name": "t34",
+     "label": "$ 6.99 /mo when you renew",
+     "default": "$ 6.99 /mo when you renew"
+    },
+    {
+     "type": "text",
+     "name": "t35",
+     "label": "1 Website",
+     "default": "1 Website"
+    },
+    {
+     "type": "text",
+     "name": "t36",
+     "label": "Standard Performance",
+     "default": "Standard Performance"
+    },
+    {
+     "type": "text",
+     "name": "t37",
+     "label": "24/7/365 Support",
+     "default": "24/7/365 Support"
+    },
+    {
+     "type": "text",
+     "name": "t38",
+     "label": "Free Email",
+     "default": "Free Email"
+    },
+    {
+     "type": "text",
+     "name": "t39",
+     "label": "Unlimited Bandwidth",
+     "default": "Unlimited Bandwidth"
+    },
+    {
+     "type": "text",
+     "name": "t40",
+     "label": "100 GB SSD Storage",
+     "default": "100 GB SSD Storage"
+    },
+    {
+     "type": "text",
+     "name": "t41",
+     "label": "Unlimited Free SSL",
+     "default": "Unlimited Free SSL"
+    },
+    {
+     "type": "text",
+     "name": "t42",
+     "label": "99.9% Uptime Guarantee",
+     "default": "99.9% Uptime Guarantee"
+    },
+    {
+     "type": "text",
+     "name": "t43",
+     "label": "Web Application Firewall",
+     "default": "Web Application Firewall"
+    },
+    {
+     "type": "text",
+     "name": "t44",
+     "label": "More Features",
+     "default": "More Features"
+    },
+    {
+     "type": "text",
+     "name": "t45",
+     "label": "LiteSpeed with LSCache",
+     "default": "LiteSpeed with LSCache"
+    },
+    {
+     "type": "text",
+     "name": "t46",
+     "label": "Terminal Access",
+     "default": "Terminal Access"
+    },
+    {
+     "type": "text",
+     "name": "t47",
+     "label": "MongoDB Databases",
+     "default": "MongoDB Databases"
+    },
+    {
+     "type": "text",
+     "name": "t48",
+     "label": "Node.js Available",
+     "default": "Node.js Available"
+    },
+    {
+     "type": "text",
+     "name": "t49",
+     "label": "Python Available",
+     "default": "Python Available"
+    },
+    {
+     "type": "text",
+     "name": "t50",
+     "label": "See less Features",
+     "default": "See less Features"
+    },
+    {
+     "type": "text",
+     "name": "t51",
+     "label": "most popular",
+     "default": "most popular"
+    },
+    {
+     "type": "image",
+     "name": "i52",
+     "label": "Image: business.svg",
+     "default": "assets/images/pricing/business.svg"
+    },
+    {
+     "type": "text",
+     "name": "t53",
+     "label": "Business",
+     "default": "Business"
+    },
+    {
+     "type": "text",
+     "name": "t54",
+     "label": "Everything need to your website",
+     "default": "Everything need to your website"
+    },
+    {
+     "type": "text",
+     "name": "t55",
+     "label": "$19.63",
+     "default": "$19.63"
+    },
+    {
+     "type": "text",
+     "name": "t56",
+     "label": "Save 60%",
+     "default": "Save 60%"
+    },
+    {
+     "type": "text",
+     "name": "t57",
+     "label": "8.63",
+     "default": "8.63"
+    },
+    {
+     "type": "text",
+     "name": "t58",
+     "label": "/ month",
+     "default": "/ month"
+    },
+    {
+     "type": "text",
+     "name": "t59",
+     "label": "add to cart",
+     "default": "add to cart"
+    },
+    {
+     "type": "text",
+     "name": "t60",
+     "label": "$ 6.99 /mo when you renew",
+     "default": "$ 6.99 /mo when you renew"
+    },
+    {
+     "type": "text",
+     "name": "t61",
+     "label": "1 Website",
+     "default": "1 Website"
+    },
+    {
+     "type": "text",
+     "name": "t62",
+     "label": "Standard Performance",
+     "default": "Standard Performance"
+    },
+    {
+     "type": "text",
+     "name": "t63",
+     "label": "24/7/365 Support",
+     "default": "24/7/365 Support"
+    },
+    {
+     "type": "text",
+     "name": "t64",
+     "label": "Free Email",
+     "default": "Free Email"
+    },
+    {
+     "type": "text",
+     "name": "t65",
+     "label": "Unlimited Bandwidth",
+     "default": "Unlimited Bandwidth"
+    },
+    {
+     "type": "text",
+     "name": "t66",
+     "label": "100 GB SSD Storage",
+     "default": "100 GB SSD Storage"
+    },
+    {
+     "type": "text",
+     "name": "t67",
+     "label": "Unlimited Free SSL",
+     "default": "Unlimited Free SSL"
+    },
+    {
+     "type": "text",
+     "name": "t68",
+     "label": "99.9% Uptime Guarantee",
+     "default": "99.9% Uptime Guarantee"
+    },
+    {
+     "type": "text",
+     "name": "t69",
+     "label": "Web Application Firewall",
+     "default": "Web Application Firewall"
+    },
+    {
+     "type": "text",
+     "name": "t70",
+     "label": "More Features",
+     "default": "More Features"
+    },
+    {
+     "type": "text",
+     "name": "t71",
+     "label": "LiteSpeed with LSCache",
+     "default": "LiteSpeed with LSCache"
+    },
+    {
+     "type": "text",
+     "name": "t72",
+     "label": "Terminal Access",
+     "default": "Terminal Access"
+    },
+    {
+     "type": "text",
+     "name": "t73",
+     "label": "MongoDB Databases",
+     "default": "MongoDB Databases"
+    },
+    {
+     "type": "text",
+     "name": "t74",
+     "label": "Node.js Available",
+     "default": "Node.js Available"
+    },
+    {
+     "type": "text",
+     "name": "t75",
+     "label": "Python Available",
+     "default": "Python Available"
+    },
+    {
+     "type": "text",
+     "name": "t76",
+     "label": "See less Features",
+     "default": "See less Features"
+    },
+    {
+     "type": "image",
+     "name": "i77",
+     "label": "Image: cloud.svg",
+     "default": "assets/images/pricing/cloud.svg"
+    },
+    {
+     "type": "text",
+     "name": "t78",
+     "label": "Cloud Startup",
+     "default": "Cloud Startup"
+    },
+    {
+     "type": "text",
+     "name": "t79",
+     "label": "Everything need to your website",
+     "default": "Everything need to your website"
+    },
+    {
+     "type": "text",
+     "name": "t80",
+     "label": "$29.63",
+     "default": "$29.63"
+    },
+    {
+     "type": "text",
+     "name": "t81",
+     "label": "Save 60%",
+     "default": "Save 60%"
+    },
+    {
+     "type": "text",
+     "name": "t82",
+     "label": "11.63",
+     "default": "11.63"
+    },
+    {
+     "type": "text",
+     "name": "t83",
+     "label": "/ month",
+     "default": "/ month"
+    },
+    {
+     "type": "text",
+     "name": "t84",
+     "label": "add to cart",
+     "default": "add to cart"
+    },
+    {
+     "type": "text",
+     "name": "t85",
+     "label": "$ 6.99 /mo when you renew",
+     "default": "$ 6.99 /mo when you renew"
+    },
+    {
+     "type": "text",
+     "name": "t86",
+     "label": "1 Website",
+     "default": "1 Website"
+    },
+    {
+     "type": "text",
+     "name": "t87",
+     "label": "Standard Performance",
+     "default": "Standard Performance"
+    },
+    {
+     "type": "text",
+     "name": "t88",
+     "label": "24/7/365 Support",
+     "default": "24/7/365 Support"
+    },
+    {
+     "type": "text",
+     "name": "t89",
+     "label": "Free Email",
+     "default": "Free Email"
+    },
+    {
+     "type": "text",
+     "name": "t90",
+     "label": "Unlimited Bandwidth",
+     "default": "Unlimited Bandwidth"
+    },
+    {
+     "type": "text",
+     "name": "t91",
+     "label": "100 GB SSD Storage",
+     "default": "100 GB SSD Storage"
+    },
+    {
+     "type": "text",
+     "name": "t92",
+     "label": "Unlimited Free SSL",
+     "default": "Unlimited Free SSL"
+    },
+    {
+     "type": "text",
+     "name": "t93",
+     "label": "99.9% Uptime Guarantee",
+     "default": "99.9% Uptime Guarantee"
+    },
+    {
+     "type": "text",
+     "name": "t94",
+     "label": "Web Application Firewall",
+     "default": "Web Application Firewall"
+    },
+    {
+     "type": "text",
+     "name": "t95",
+     "label": "More Features",
+     "default": "More Features"
+    },
+    {
+     "type": "text",
+     "name": "t96",
+     "label": "LiteSpeed with LSCache",
+     "default": "LiteSpeed with LSCache"
+    },
+    {
+     "type": "text",
+     "name": "t97",
+     "label": "Terminal Access",
+     "default": "Terminal Access"
+    },
+    {
+     "type": "text",
+     "name": "t98",
+     "label": "MongoDB Databases",
+     "default": "MongoDB Databases"
+    },
+    {
+     "type": "text",
+     "name": "t99",
+     "label": "Node.js Available",
+     "default": "Node.js Available"
+    },
+    {
+     "type": "text",
+     "name": "t100",
+     "label": "Python Available",
+     "default": "Python Available"
+    },
+    {
+     "type": "text",
+     "name": "t101",
+     "label": "See less Features",
+     "default": "See less Features"
+    }
+   ]
+  },
+  "pricing_plan_2": {
+   "label": "Pricing Plan",
+   "fields": [
+    {
+     "type": "image",
+     "name": "i1",
+     "label": "Image: basic.svg",
+     "default": "assets/images/pricing/basic.svg"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Basic",
+     "default": "Basic"
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "Everything need to your website",
+     "default": "Everything need to your website"
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "$79.63",
+     "default": "$79.63"
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": "Save 60%",
+     "default": "Save 60%"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "36.63",
+     "default": "36.63"
+    },
+    {
+     "type": "text",
+     "name": "t7",
+     "label": "/ month",
+     "default": "/ month"
+    },
+    {
+     "type": "text",
+     "name": "t8",
+     "label": "add to cart",
+     "default": "add to cart"
+    },
+    {
+     "type": "text",
+     "name": "t9",
+     "label": "$ 79.99 /year when you renew",
+     "default": "$ 79.99 /year when you renew"
+    },
+    {
+     "type": "text",
+     "name": "t10",
+     "label": "1 Website",
+     "default": "1 Website"
+    },
+    {
+     "type": "text",
+     "name": "t11",
+     "label": "Standard Performance",
+     "default": "Standard Performance"
+    },
+    {
+     "type": "text",
+     "name": "t12",
+     "label": "24/7/365 Support",
+     "default": "24/7/365 Support"
+    },
+    {
+     "type": "text",
+     "name": "t13",
+     "label": "Free Email",
+     "default": "Free Email"
+    },
+    {
+     "type": "text",
+     "name": "t14",
+     "label": "Unlimited Bandwidth",
+     "default": "Unlimited Bandwidth"
+    },
+    {
+     "type": "text",
+     "name": "t15",
+     "label": "100 GB SSD Storage",
+     "default": "100 GB SSD Storage"
+    },
+    {
+     "type": "text",
+     "name": "t16",
+     "label": "Unlimited Free SSL",
+     "default": "Unlimited Free SSL"
+    },
+    {
+     "type": "text",
+     "name": "t17",
+     "label": "99.9% Uptime Guarantee",
+     "default": "99.9% Uptime Guarantee"
+    },
+    {
+     "type": "text",
+     "name": "t18",
+     "label": "Web Application Firewall",
+     "default": "Web Application Firewall"
+    },
+    {
+     "type": "text",
+     "name": "t19",
+     "label": "More Features",
+     "default": "More Features"
+    },
+    {
+     "type": "text",
+     "name": "t20",
+     "label": "LiteSpeed with LSCache",
+     "default": "LiteSpeed with LSCache"
+    },
+    {
+     "type": "text",
+     "name": "t21",
+     "label": "Terminal Access",
+     "default": "Terminal Access"
+    },
+    {
+     "type": "text",
+     "name": "t22",
+     "label": "MongoDB Databases",
+     "default": "MongoDB Databases"
+    },
+    {
+     "type": "text",
+     "name": "t23",
+     "label": "Node.js Available",
+     "default": "Node.js Available"
+    },
+    {
+     "type": "text",
+     "name": "t24",
+     "label": "Python Available",
+     "default": "Python Available"
+    },
+    {
+     "type": "text",
+     "name": "t25",
+     "label": "See less Features",
+     "default": "See less Features"
+    },
+    {
+     "type": "image",
+     "name": "i26",
+     "label": "Image: premium.svg",
+     "default": "assets/images/pricing/premium.svg"
+    },
+    {
+     "type": "text",
+     "name": "t27",
+     "label": "Premium",
+     "default": "Premium"
+    },
+    {
+     "type": "text",
+     "name": "t28",
+     "label": "Level-up more power features",
+     "default": "Level-up more power features"
+    },
+    {
+     "type": "text",
+     "name": "t29",
+     "label": "$151.63",
+     "default": "$151.63"
+    },
+    {
+     "type": "text",
+     "name": "t30",
+     "label": "Save 60%",
+     "default": "Save 60%"
+    },
+    {
+     "type": "text",
+     "name": "t31",
+     "label": "79.56",
+     "default": "79.56"
+    },
+    {
+     "type": "text",
+     "name": "t32",
+     "label": "/ month",
+     "default": "/ month"
+    },
+    {
+     "type": "text",
+     "name": "t33",
+     "label": "add to cart",
+     "default": "add to cart"
+    },
+    {
+     "type": "text",
+     "name": "t34",
+     "label": "$ 151.99 /year when you renew",
+     "default": "$ 151.99 /year when you renew"
+    },
+    {
+     "type": "text",
+     "name": "t35",
+     "label": "1 Website",
+     "default": "1 Website"
+    },
+    {
+     "type": "text",
+     "name": "t36",
+     "label": "Standard Performance",
+     "default": "Standard Performance"
+    },
+    {
+     "type": "text",
+     "name": "t37",
+     "label": "24/7/365 Support",
+     "default": "24/7/365 Support"
+    },
+    {
+     "type": "text",
+     "name": "t38",
+     "label": "Free Email",
+     "default": "Free Email"
+    },
+    {
+     "type": "text",
+     "name": "t39",
+     "label": "Unlimited Bandwidth",
+     "default": "Unlimited Bandwidth"
+    },
+    {
+     "type": "text",
+     "name": "t40",
+     "label": "100 GB SSD Storage",
+     "default": "100 GB SSD Storage"
+    },
+    {
+     "type": "text",
+     "name": "t41",
+     "label": "Unlimited Free SSL",
+     "default": "Unlimited Free SSL"
+    },
+    {
+     "type": "text",
+     "name": "t42",
+     "label": "99.9% Uptime Guarantee",
+     "default": "99.9% Uptime Guarantee"
+    },
+    {
+     "type": "text",
+     "name": "t43",
+     "label": "Web Application Firewall",
+     "default": "Web Application Firewall"
+    },
+    {
+     "type": "text",
+     "name": "t44",
+     "label": "More Features",
+     "default": "More Features"
+    },
+    {
+     "type": "text",
+     "name": "t45",
+     "label": "LiteSpeed with LSCache",
+     "default": "LiteSpeed with LSCache"
+    },
+    {
+     "type": "text",
+     "name": "t46",
+     "label": "Terminal Access",
+     "default": "Terminal Access"
+    },
+    {
+     "type": "text",
+     "name": "t47",
+     "label": "MongoDB Databases",
+     "default": "MongoDB Databases"
+    },
+    {
+     "type": "text",
+     "name": "t48",
+     "label": "Node.js Available",
+     "default": "Node.js Available"
+    },
+    {
+     "type": "text",
+     "name": "t49",
+     "label": "Python Available",
+     "default": "Python Available"
+    },
+    {
+     "type": "text",
+     "name": "t50",
+     "label": "See less Features",
+     "default": "See less Features"
+    },
+    {
+     "type": "text",
+     "name": "t51",
+     "label": "most popular",
+     "default": "most popular"
+    },
+    {
+     "type": "image",
+     "name": "i52",
+     "label": "Image: business.svg",
+     "default": "assets/images/pricing/business.svg"
+    },
+    {
+     "type": "text",
+     "name": "t53",
+     "label": "Business",
+     "default": "Business"
+    },
+    {
+     "type": "text",
+     "name": "t54",
+     "label": "Everything need to your website",
+     "default": "Everything need to your website"
+    },
+    {
+     "type": "text",
+     "name": "t55",
+     "label": "$235.63",
+     "default": "$235.63"
+    },
+    {
+     "type": "text",
+     "name": "t56",
+     "label": "Save 60%",
+     "default": "Save 60%"
+    },
+    {
+     "type": "text",
+     "name": "t57",
+     "label": "103.63",
+     "default": "103.63"
+    },
+    {
+     "type": "text",
+     "name": "t58",
+     "label": "/ month",
+     "default": "/ month"
+    },
+    {
+     "type": "text",
+     "name": "t59",
+     "label": "add to cart",
+     "default": "add to cart"
+    },
+    {
+     "type": "text",
+     "name": "t60",
+     "label": "$ 235.99 /mo when you renew",
+     "default": "$ 235.99 /mo when you renew"
+    },
+    {
+     "type": "text",
+     "name": "t61",
+     "label": "1 Website",
+     "default": "1 Website"
+    },
+    {
+     "type": "text",
+     "name": "t62",
+     "label": "Standard Performance",
+     "default": "Standard Performance"
+    },
+    {
+     "type": "text",
+     "name": "t63",
+     "label": "24/7/365 Support",
+     "default": "24/7/365 Support"
+    },
+    {
+     "type": "text",
+     "name": "t64",
+     "label": "Free Email",
+     "default": "Free Email"
+    },
+    {
+     "type": "text",
+     "name": "t65",
+     "label": "Unlimited Bandwidth",
+     "default": "Unlimited Bandwidth"
+    },
+    {
+     "type": "text",
+     "name": "t66",
+     "label": "100 GB SSD Storage",
+     "default": "100 GB SSD Storage"
+    },
+    {
+     "type": "text",
+     "name": "t67",
+     "label": "Unlimited Free SSL",
+     "default": "Unlimited Free SSL"
+    },
+    {
+     "type": "text",
+     "name": "t68",
+     "label": "99.9% Uptime Guarantee",
+     "default": "99.9% Uptime Guarantee"
+    },
+    {
+     "type": "text",
+     "name": "t69",
+     "label": "Web Application Firewall",
+     "default": "Web Application Firewall"
+    },
+    {
+     "type": "text",
+     "name": "t70",
+     "label": "More Features",
+     "default": "More Features"
+    },
+    {
+     "type": "text",
+     "name": "t71",
+     "label": "LiteSpeed with LSCache",
+     "default": "LiteSpeed with LSCache"
+    },
+    {
+     "type": "text",
+     "name": "t72",
+     "label": "Terminal Access",
+     "default": "Terminal Access"
+    },
+    {
+     "type": "text",
+     "name": "t73",
+     "label": "MongoDB Databases",
+     "default": "MongoDB Databases"
+    },
+    {
+     "type": "text",
+     "name": "t74",
+     "label": "Node.js Available",
+     "default": "Node.js Available"
+    },
+    {
+     "type": "text",
+     "name": "t75",
+     "label": "Python Available",
+     "default": "Python Available"
+    },
+    {
+     "type": "text",
+     "name": "t76",
+     "label": "See less Features",
+     "default": "See less Features"
+    },
+    {
+     "type": "image",
+     "name": "i77",
+     "label": "Image: cloud.svg",
+     "default": "assets/images/pricing/cloud.svg"
+    },
+    {
+     "type": "text",
+     "name": "t78",
+     "label": "Cloud Startup",
+     "default": "Cloud Startup"
+    },
+    {
+     "type": "text",
+     "name": "t79",
+     "label": "Everything need to your website",
+     "default": "Everything need to your website"
+    },
+    {
+     "type": "text",
+     "name": "t80",
+     "label": "$353.63",
+     "default": "$353.63"
+    },
+    {
+     "type": "text",
+     "name": "t81",
+     "label": "Save 60%",
+     "default": "Save 60%"
+    },
+    {
+     "type": "text",
+     "name": "t82",
+     "label": "139.63",
+     "default": "139.63"
+    },
+    {
+     "type": "text",
+     "name": "t83",
+     "label": "/ month",
+     "default": "/ month"
+    },
+    {
+     "type": "text",
+     "name": "t84",
+     "label": "add to cart",
+     "default": "add to cart"
+    },
+    {
+     "type": "text",
+     "name": "t85",
+     "label": "$ 353.99 /mo when you renew",
+     "default": "$ 353.99 /mo when you renew"
+    },
+    {
+     "type": "text",
+     "name": "t86",
+     "label": "1 Website",
+     "default": "1 Website"
+    },
+    {
+     "type": "text",
+     "name": "t87",
+     "label": "Standard Performance",
+     "default": "Standard Performance"
+    },
+    {
+     "type": "text",
+     "name": "t88",
+     "label": "24/7/365 Support",
+     "default": "24/7/365 Support"
+    },
+    {
+     "type": "text",
+     "name": "t89",
+     "label": "Free Email",
+     "default": "Free Email"
+    },
+    {
+     "type": "text",
+     "name": "t90",
+     "label": "Unlimited Bandwidth",
+     "default": "Unlimited Bandwidth"
+    },
+    {
+     "type": "text",
+     "name": "t91",
+     "label": "100 GB SSD Storage",
+     "default": "100 GB SSD Storage"
+    },
+    {
+     "type": "text",
+     "name": "t92",
+     "label": "Unlimited Free SSL",
+     "default": "Unlimited Free SSL"
+    },
+    {
+     "type": "text",
+     "name": "t93",
+     "label": "99.9% Uptime Guarantee",
+     "default": "99.9% Uptime Guarantee"
+    },
+    {
+     "type": "text",
+     "name": "t94",
+     "label": "Web Application Firewall",
+     "default": "Web Application Firewall"
+    },
+    {
+     "type": "text",
+     "name": "t95",
+     "label": "More Features",
+     "default": "More Features"
+    },
+    {
+     "type": "text",
+     "name": "t96",
+     "label": "LiteSpeed with LSCache",
+     "default": "LiteSpeed with LSCache"
+    },
+    {
+     "type": "text",
+     "name": "t97",
+     "label": "Terminal Access",
+     "default": "Terminal Access"
+    },
+    {
+     "type": "text",
+     "name": "t98",
+     "label": "MongoDB Databases",
+     "default": "MongoDB Databases"
+    },
+    {
+     "type": "text",
+     "name": "t99",
+     "label": "Node.js Available",
+     "default": "Node.js Available"
+    },
+    {
+     "type": "text",
+     "name": "t100",
+     "label": "Python Available",
+     "default": "Python Available"
+    },
+    {
+     "type": "text",
+     "name": "t101",
+     "label": "See less Features",
+     "default": "See less Features"
+    },
+    {
+     "type": "url",
+     "name": "l102",
+     "label": "Link: /pricing",
+     "default": "/pricing"
+    },
+    {
+     "type": "text",
+     "name": "t103",
+     "label": "view all plan",
+     "default": "view all plan"
+    }
+   ]
+  },
+  "hosting_feature": {
+   "label": "Hosting Feature",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Explore Our MERN Hosting Features",
+     "default": "Explore Our MERN Hosting Features"
+    },
+    {
+     "type": "textarea",
+     "name": "t2",
+     "label": "Hosting a MERN (MongoDB, Express.js, React.js, Node.js) stac…",
+     "default": "Hosting a MERN (MongoDB, Express.js, React.js, Node.js) stack involves specialized features to ensure optimal performance, scalability, and ease of deployment. Below are some key features typically offered by hosting providers tailored for MERN applications:"
+    },
+    {
+     "type": "url",
+     "name": "l3",
+     "label": "Link: /pricing",
+     "default": "/pricing"
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "View all feature",
+     "default": "View all feature"
+    },
+    {
+     "type": "url",
+     "name": "l5",
+     "label": "Link: /faq",
+     "default": "/faq"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "Passion for Privacy",
+     "default": "Passion for Privacy"
+    },
+    {
+     "type": "text",
+     "name": "t7",
+     "label": "We believe in everyone's right to privacy & we back policy",
+     "default": "We believe in everyone's right to privacy & we back policy"
+    },
+    {
+     "type": "url",
+     "name": "l8",
+     "label": "Link: /faq",
+     "default": "/faq"
+    },
+    {
+     "type": "url",
+     "name": "l9",
+     "label": "Link: /faq",
+     "default": "/faq"
+    },
+    {
+     "type": "text",
+     "name": "t10",
+     "label": "Money-Back Guaranteed",
+     "default": "Money-Back Guaranteed"
+    },
+    {
+     "type": "text",
+     "name": "t11",
+     "label": "We believe in everyone's right to privacy & we back policy",
+     "default": "We believe in everyone's right to privacy & we back policy"
+    },
+    {
+     "type": "url",
+     "name": "l12",
+     "label": "Link: /faq",
+     "default": "/faq"
+    },
+    {
+     "type": "url",
+     "name": "l13",
+     "label": "Link: /faq",
+     "default": "/faq"
+    },
+    {
+     "type": "text",
+     "name": "t14",
+     "label": "super easy to use",
+     "default": "super easy to use"
+    },
+    {
+     "type": "text",
+     "name": "t15",
+     "label": "We guarantee it you don't have to worry about it.",
+     "default": "We guarantee it you don't have to worry about it."
+    },
+    {
+     "type": "url",
+     "name": "l16",
+     "label": "Link: /faq",
+     "default": "/faq"
+    },
+    {
+     "type": "url",
+     "name": "l17",
+     "label": "Link: /faq",
+     "default": "/faq"
+    },
+    {
+     "type": "text",
+     "name": "t18",
+     "label": "First & Reliable",
+     "default": "First & Reliable"
+    },
+    {
+     "type": "text",
+     "name": "t19",
+     "label": "We believe in everyone's right to privacy & we back policy",
+     "default": "We believe in everyone's right to privacy & we back policy"
+    },
+    {
+     "type": "url",
+     "name": "l20",
+     "label": "Link: /faq",
+     "default": "/faq"
+    }
+   ]
+  },
+  "testimonial": {
+   "label": "Testimonial",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Our Customers Love Us",
+     "default": "Our Customers Love Us"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "From 24/7 support that acts as your extended team to incredi…",
+     "default": "From 24/7 support that acts as your extended team to incredibly fast website performance"
+    },
+    {
+     "type": "textarea",
+     "name": "t3",
+     "label": "Excellent option for those looking for High-End WordPress Ho…",
+     "default": "Excellent option for those looking for High-End WordPress Hosting. I have been using Cloud ways."
+    },
+    {
+     "type": "image",
+     "name": "i4",
+     "label": "Image: author.png",
+     "default": "assets/images/testimonials/author.png"
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": "Jamie Knop",
+     "default": "Jamie Knop"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "Business Owner",
+     "default": "Business Owner"
+    },
+    {
+     "type": "textarea",
+     "name": "t7",
+     "label": "Excellent option for those looking for High-End WordPress Ho…",
+     "default": "Excellent option for those looking for High-End WordPress Hosting. I have been using Cloud ways."
+    },
+    {
+     "type": "image",
+     "name": "i8",
+     "label": "Image: author-2.png",
+     "default": "assets/images/testimonials/author-2.png"
+    },
+    {
+     "type": "text",
+     "name": "t9",
+     "label": "Jahed Khan",
+     "default": "Jahed Khan"
+    },
+    {
+     "type": "text",
+     "name": "t10",
+     "label": "Business Owner",
+     "default": "Business Owner"
+    },
+    {
+     "type": "textarea",
+     "name": "t11",
+     "label": "Excellent option for those looking for High-End WordPress Ho…",
+     "default": "Excellent option for those looking for High-End WordPress Hosting. I have been using Cloud ways."
+    },
+    {
+     "type": "image",
+     "name": "i12",
+     "label": "Image: author-3.png",
+     "default": "assets/images/testimonials/author-3.png"
+    },
+    {
+     "type": "text",
+     "name": "t13",
+     "label": "Samira Khan",
+     "default": "Samira Khan"
+    },
+    {
+     "type": "text",
+     "name": "t14",
+     "label": "Digital Marketer",
+     "default": "Digital Marketer"
+    },
+    {
+     "type": "textarea",
+     "name": "t15",
+     "label": "Excellent option for those looking for High-End WordPress Ho…",
+     "default": "Excellent option for those looking for High-End WordPress Hosting. I have been using Cloud ways."
+    },
+    {
+     "type": "image",
+     "name": "i16",
+     "label": "Image: author.png",
+     "default": "assets/images/testimonials/author.png"
+    },
+    {
+     "type": "text",
+     "name": "t17",
+     "label": "Jamie Knop",
+     "default": "Jamie Knop"
+    },
+    {
+     "type": "text",
+     "name": "t18",
+     "label": "Business Owner",
+     "default": "Business Owner"
+    }
+   ]
+  },
+  "support_area": {
+   "label": "Support Area",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "24/7 World-Class Support",
+     "default": "24/7 World-Class Support"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Run into trouble? Contact our Customer Success team any time…",
+     "default": "Run into trouble? Contact our Customer Success team any time via live chat or email."
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "Receive professional MERN Hosting support",
+     "default": "Receive professional MERN Hosting support"
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "Our MERN specialists are available round",
+     "default": "Our MERN specialists are available round"
+    },
+    {
+     "type": "url",
+     "name": "l5",
+     "label": "Link: /support",
+     "default": "/support"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "Get Support",
+     "default": "Get Support"
+    },
+    {
+     "type": "image",
+     "name": "i7",
+     "label": "Image: support__image.svg",
+     "default": "assets/images/support/support__image.svg"
+    }
+   ]
+  },
+  "shared_hosting_faq": {
+   "label": "Shared Hosting Faq",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "MERN Hosting FAQ",
+     "default": "MERN Hosting FAQ"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "What is MERN hosting?",
+     "default": "What is MERN hosting?"
+    },
+    {
+     "type": "textarea",
+     "name": "t3",
+     "label": "MERN hosting refers to hosting services specifically optimiz…",
+     "default": "MERN hosting refers to hosting services specifically optimized for deploying and managing web applications built using the MERN stack. This includes support for MongoDB, Express.js, React.js, and Node.js, along with features tailored to the requirements of these technologies."
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "What are the key components of MERN hosting?",
+     "default": "What are the key components of MERN hosting?"
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": "The key components of MERN hosting typically include:",
+     "default": "The key components of MERN hosting typically include:"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "Server infrastructure capable of running Node.js application…",
+     "default": "Server infrastructure capable of running Node.js applications."
+    },
+    {
+     "type": "text",
+     "name": "t7",
+     "label": "Support for MongoDB databases.",
+     "default": "Support for MongoDB databases."
+    },
+    {
+     "type": "text",
+     "name": "t8",
+     "label": "Integration with deployment tools for React.js applications.",
+     "default": "Integration with deployment tools for React.js applications."
+    },
+    {
+     "type": "textarea",
+     "name": "t9",
+     "label": "Features like load balancing, auto-scaling, and containeriza…",
+     "default": "Features like load balancing, auto-scaling, and containerization for optimal performance and scalability."
+    },
+    {
+     "type": "text",
+     "name": "t10",
+     "label": "Do I need specialized hosting for MERN applications?",
+     "default": "Do I need specialized hosting for MERN applications?"
+    },
+    {
+     "type": "textarea",
+     "name": "t11",
+     "label": "While it's possible to host MERN applications on generic hos…",
+     "default": "While it's possible to host MERN applications on generic hosting platforms, specialized MERN hosting offers advantages such as pre-configured environments, streamlined deployment processes, and support for specific requirements of MERN technologies."
+    },
+    {
+     "type": "text",
+     "name": "t12",
+     "label": "What are the advantages of MERN hosting?",
+     "default": "What are the advantages of MERN hosting?"
+    },
+    {
+     "type": "text",
+     "name": "t13",
+     "label": "Advantages of MERN hosting include:",
+     "default": "Advantages of MERN hosting include:"
+    },
+    {
+     "type": "text",
+     "name": "t14",
+     "label": "Simplified deployment processes tailored to MERN application…",
+     "default": "Simplified deployment processes tailored to MERN applications."
+    },
+    {
+     "type": "text",
+     "name": "t15",
+     "label": "Optimized performance and scalability for Node.js and MongoD…",
+     "default": "Optimized performance and scalability for Node.js and MongoDB."
+    },
+    {
+     "type": "text",
+     "name": "t16",
+     "label": "Integrated development tools and workflows.",
+     "default": "Integrated development tools and workflows."
+    },
+    {
+     "type": "text",
+     "name": "t17",
+     "label": "Dedicated support for troubleshooting MERN-specific issues.",
+     "default": "Dedicated support for troubleshooting MERN-specific issues."
+    },
+    {
+     "type": "text",
+     "name": "t18",
+     "label": "What deployment options are available for MERN hosting?",
+     "default": "What deployment options are available for MERN hosting?"
+    },
+    {
+     "type": "text",
+     "name": "t19",
+     "label": "MERN hosting providers typically offer various deployment op…",
+     "default": "MERN hosting providers typically offer various deployment options, including:"
+    },
+    {
+     "type": "text",
+     "name": "t20",
+     "label": "Manual deployment via SSH or FTP.",
+     "default": "Manual deployment via SSH or FTP."
+    },
+    {
+     "type": "textarea",
+     "name": "t21",
+     "label": "Integration with version control systems like Git for contin…",
+     "default": "Integration with version control systems like Git for continuous integration and deployment (CI/CD)."
+    },
+    {
+     "type": "text",
+     "name": "t22",
+     "label": "Docker and Kubernetes support for containerized deployments.",
+     "default": "Docker and Kubernetes support for containerized deployments."
+    },
+    {
+     "type": "text",
+     "name": "t23",
+     "label": "One-click deployment through platform-specific tools and int…",
+     "default": "One-click deployment through platform-specific tools and interfaces."
+    }
+   ]
+  },
+  "brand_area": {
+   "label": "Brand Area",
+   "fields": [
+    {
+     "type": "image",
+     "name": "i1",
+     "label": "Image: 01.svg",
+     "default": "assets/images/brand/01.svg"
+    },
+    {
+     "type": "image",
+     "name": "i2",
+     "label": "Image: 02.svg",
+     "default": "assets/images/brand/02.svg"
+    },
+    {
+     "type": "image",
+     "name": "i3",
+     "label": "Image: 03.svg",
+     "default": "assets/images/brand/03.svg"
+    },
+    {
+     "type": "image",
+     "name": "i4",
+     "label": "Image: 04.svg",
+     "default": "assets/images/brand/04.svg"
+    },
+    {
+     "type": "image",
+     "name": "i5",
+     "label": "Image: 05.svg",
+     "default": "assets/images/brand/05.svg"
+    },
+    {
+     "type": "image",
+     "name": "i6",
+     "label": "Image: 06.svg",
+     "default": "assets/images/brand/06.svg"
+    },
+    {
+     "type": "image",
+     "name": "i7",
+     "label": "Image: 07.svg",
+     "default": "assets/images/brand/07.svg"
+    },
+    {
+     "type": "image",
+     "name": "i8",
+     "label": "Image: 08.svg",
+     "default": "assets/images/brand/08.svg"
+    },
+    {
+     "type": "image",
+     "name": "i9",
+     "label": "Image: 01.svg",
+     "default": "assets/images/brand/01.svg"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,2664 @@
+{
+ "label": "Home Seven",
+ "group": "Home Pages",
+ "sections": {
+  "seo": {
+   "label": "SEO",
+   "fields": [
+    {
+     "type": "text",
+     "name": "title",
+     "label": "Page title",
+     "default": "Index Seven"
+    },
+    {
+     "type": "textarea",
+     "name": "description",
+     "label": "Meta description",
+     "default": ""
+    }
+   ]
+  },
+  "hero_banner_one": {
+   "label": "Hero Banner One",
+   "fields": [
+    {
+     "type": "image",
+     "name": "i1",
+     "label": "Image: game.svg",
+     "default": "assets/images/icon/game.svg"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "30% Discount first month purchase",
+     "default": "30% Discount first month purchase"
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "Power Up with Our Premium Game Hosting Solutions",
+     "default": "Power Up with Our Premium Game Hosting Solutions"
+    },
+    {
+     "type": "image",
+     "name": "i4",
+     "label": "Image: game-4.svg",
+     "default": "assets/images/icon/game-4.svg"
+    },
+    {
+     "type": "url",
+     "name": "l5",
+     "label": "Link: /pricing",
+     "default": "/pricing"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "get started",
+     "default": "get started"
+    },
+    {
+     "type": "url",
+     "name": "l7",
+     "label": "Link: /pricing-package",
+     "default": "/pricing-package"
+    },
+    {
+     "type": "text",
+     "name": "t8",
+     "label": "Buy Now",
+     "default": "Buy Now"
+    },
+    {
+     "type": "image",
+     "name": "i9",
+     "label": "Image: banner__seven__image.png",
+     "default": "assets/images/banner/banner__seven__image.png"
+    },
+    {
+     "type": "text",
+     "name": "t10",
+     "label": "Popular Game Server",
+     "default": "Popular Game Server"
+    },
+    {
+     "type": "textarea",
+     "name": "t11",
+     "label": "Choosing a game server hosting provider, consider factors su…",
+     "default": "Choosing a game server hosting provider, consider factors such as server performance, reliability, customer support."
+    },
+    {
+     "type": "image",
+     "name": "i12",
+     "label": "Image: game-1.svg",
+     "default": "assets/images/icon/game-1.svg"
+    },
+    {
+     "type": "text",
+     "name": "t13",
+     "label": "GameServers.com",
+     "default": "GameServers.com"
+    },
+    {
+     "type": "textarea",
+     "name": "t14",
+     "label": "Provides game server hosting for a wide range of games, with…",
+     "default": "Provides game server hosting for a wide range of games, with options for dedicated and shared servers."
+    },
+    {
+     "type": "image",
+     "name": "i15",
+     "label": "Image: game-2.svg",
+     "default": "assets/images/icon/game-2.svg"
+    },
+    {
+     "type": "text",
+     "name": "t16",
+     "label": "Game Server Hosting",
+     "default": "Game Server Hosting"
+    },
+    {
+     "type": "text",
+     "name": "t17",
+     "label": "Provide dedicated or shared servers optimized for hosting sp…",
+     "default": "Provide dedicated or shared servers optimized for hosting specific games or game types."
+    },
+    {
+     "type": "image",
+     "name": "i18",
+     "label": "Image: game-3.svg",
+     "default": "assets/images/icon/game-3.svg"
+    },
+    {
+     "type": "text",
+     "name": "t19",
+     "label": "Dedicated Server Rental",
+     "default": "Dedicated Server Rental"
+    },
+    {
+     "type": "textarea",
+     "name": "t20",
+     "label": "Offer dedicated servers exclusively for users' gaming needs,…",
+     "default": "Offer dedicated servers exclusively for users' gaming needs, providing full control and customization options."
+    },
+    {
+     "type": "image",
+     "name": "i21",
+     "label": "Image: banner__bg.png",
+     "default": "assets/images/game/banner__bg.png"
+    },
+    {
+     "type": "image",
+     "name": "i22",
+     "label": "Image: game.svg",
+     "default": "assets/images/icon/game.svg"
+    },
+    {
+     "type": "text",
+     "name": "t23",
+     "label": "Purchase Game",
+     "default": "Purchase Game"
+    },
+    {
+     "type": "text",
+     "name": "t24",
+     "label": "Explore New Worlds: Create Your Own Saga",
+     "default": "Explore New Worlds: Create Your Own Saga"
+    },
+    {
+     "type": "textarea",
+     "name": "t25",
+     "label": "Welcome to a world where adventure awaits at every turn. Imm…",
+     "default": "Welcome to a world where adventure awaits at every turn. Immerse yourself in epic battles, thrilling challenges, and boundless excitement as you embark on a journey like no other."
+    },
+    {
+     "type": "url",
+     "name": "l26",
+     "label": "Link: /pricing",
+     "default": "/pricing"
+    },
+    {
+     "type": "text",
+     "name": "t27",
+     "label": "Purchase Now",
+     "default": "Purchase Now"
+    },
+    {
+     "type": "image",
+     "name": "i28",
+     "label": "Image: banner__image.png",
+     "default": "assets/images/game/banner__image.png"
+    },
+    {
+     "type": "image",
+     "name": "i29",
+     "label": "Image: feature.png",
+     "default": "assets/images/game/feature.png"
+    },
+    {
+     "type": "text",
+     "name": "t30",
+     "label": "Game Server Solution Powering Your Online Gaming Experience",
+     "default": "Game Server Solution Powering Your Online Gaming Experience"
+    },
+    {
+     "type": "image",
+     "name": "i31",
+     "label": "Image: feature-1.svg",
+     "default": "assets/images/icon/feature-1.svg"
+    },
+    {
+     "type": "text",
+     "name": "t32",
+     "label": "High-Performance Hardware",
+     "default": "High-Performance Hardware"
+    },
+    {
+     "type": "image",
+     "name": "i33",
+     "label": "Image: feature-2.svg",
+     "default": "assets/images/icon/feature-2.svg"
+    },
+    {
+     "type": "text",
+     "name": "t34",
+     "label": "Customization Options",
+     "default": "Customization Options"
+    },
+    {
+     "type": "image",
+     "name": "i35",
+     "label": "Image: feature-3.svg",
+     "default": "assets/images/icon/feature-3.svg"
+    },
+    {
+     "type": "text",
+     "name": "t36",
+     "label": "24/7 Technical Support",
+     "default": "24/7 Technical Support"
+    }
+   ]
+  },
+  "pricing_plan": {
+   "label": "Pricing Plan",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Unleash Online Growth",
+     "default": "Unleash Online Growth"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Not Budgets.",
+     "default": "Not Budgets."
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "monthly",
+     "default": "monthly"
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "yearly",
+     "default": "yearly"
+    },
+    {
+     "type": "image",
+     "name": "i5",
+     "label": "Image: offer__vactor-2.svg",
+     "default": "assets/images/pricing/offer__vactor-2.svg"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "20% save",
+     "default": "20% save"
+    }
+   ]
+  },
+  "pricing_plan_2": {
+   "label": "Pricing Plan",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Basic Plan",
+     "default": "Basic Plan"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Added privacy and security features",
+     "default": "Added privacy and security features"
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "Free Domain ($9.99 value)",
+     "default": "Free Domain ($9.99 value)"
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "Staging Environment",
+     "default": "Staging Environment"
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": "24/7/365 Support",
+     "default": "24/7/365 Support"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "Free Domain ($9.99 value)",
+     "default": "Free Domain ($9.99 value)"
+    },
+    {
+     "type": "text",
+     "name": "t7",
+     "label": "Price: $12.36",
+     "default": "Price: $12.36"
+    },
+    {
+     "type": "text",
+     "name": "t8",
+     "label": "Premium Plan",
+     "default": "Premium Plan"
+    },
+    {
+     "type": "text",
+     "name": "t9",
+     "label": "Added privacy and security features",
+     "default": "Added privacy and security features"
+    },
+    {
+     "type": "text",
+     "name": "t10",
+     "label": "24/7 Real-time Monitoring",
+     "default": "24/7 Real-time Monitoring"
+    },
+    {
+     "type": "text",
+     "name": "t11",
+     "label": "Regular Security Patching",
+     "default": "Regular Security Patching"
+    },
+    {
+     "type": "text",
+     "name": "t12",
+     "label": "Unlimited Application Installation",
+     "default": "Unlimited Application Installation"
+    },
+    {
+     "type": "text",
+     "name": "t13",
+     "label": "Free Object Cache Pro",
+     "default": "Free Object Cache Pro"
+    },
+    {
+     "type": "text",
+     "name": "t14",
+     "label": "Price: $99.36",
+     "default": "Price: $99.36"
+    },
+    {
+     "type": "text",
+     "name": "t15",
+     "label": "Cloud Startup",
+     "default": "Cloud Startup"
+    },
+    {
+     "type": "text",
+     "name": "t16",
+     "label": "Added privacy and security features",
+     "default": "Added privacy and security features"
+    },
+    {
+     "type": "text",
+     "name": "t17",
+     "label": "Free Object Cache Pro",
+     "default": "Free Object Cache Pro"
+    },
+    {
+     "type": "text",
+     "name": "t18",
+     "label": "HTTP/2 Enabled Servers",
+     "default": "HTTP/2 Enabled Servers"
+    },
+    {
+     "type": "text",
+     "name": "t19",
+     "label": "24/7/365 Support",
+     "default": "24/7/365 Support"
+    },
+    {
+     "type": "text",
+     "name": "t20",
+     "label": "Optimized With Advanced Caches",
+     "default": "Optimized With Advanced Caches"
+    },
+    {
+     "type": "text",
+     "name": "t21",
+     "label": "Price: $55.36",
+     "default": "Price: $55.36"
+    },
+    {
+     "type": "text",
+     "name": "t22",
+     "label": "Basic Plan",
+     "default": "Basic Plan"
+    },
+    {
+     "type": "text",
+     "name": "t23",
+     "label": "Added privacy and security features",
+     "default": "Added privacy and security features"
+    },
+    {
+     "type": "text",
+     "name": "t24",
+     "label": "Free Domain ($9.99 value)",
+     "default": "Free Domain ($9.99 value)"
+    },
+    {
+     "type": "text",
+     "name": "t25",
+     "label": "Staging Environment",
+     "default": "Staging Environment"
+    },
+    {
+     "type": "text",
+     "name": "t26",
+     "label": "24/7/365 Support",
+     "default": "24/7/365 Support"
+    },
+    {
+     "type": "text",
+     "name": "t27",
+     "label": "Free Domain ($9.99 value)",
+     "default": "Free Domain ($9.99 value)"
+    },
+    {
+     "type": "text",
+     "name": "t28",
+     "label": "Price: $144.36",
+     "default": "Price: $144.36"
+    },
+    {
+     "type": "text",
+     "name": "t29",
+     "label": "Premium Plan",
+     "default": "Premium Plan"
+    },
+    {
+     "type": "text",
+     "name": "t30",
+     "label": "Added privacy and security features",
+     "default": "Added privacy and security features"
+    },
+    {
+     "type": "text",
+     "name": "t31",
+     "label": "24/7 Real-time Monitoring",
+     "default": "24/7 Real-time Monitoring"
+    },
+    {
+     "type": "text",
+     "name": "t32",
+     "label": "Regular Security Patching",
+     "default": "Regular Security Patching"
+    },
+    {
+     "type": "text",
+     "name": "t33",
+     "label": "Unlimited Application Installation",
+     "default": "Unlimited Application Installation"
+    },
+    {
+     "type": "text",
+     "name": "t34",
+     "label": "Free Object Cache Pro",
+     "default": "Free Object Cache Pro"
+    },
+    {
+     "type": "text",
+     "name": "t35",
+     "label": "Price: $1000.36",
+     "default": "Price: $1000.36"
+    },
+    {
+     "type": "text",
+     "name": "t36",
+     "label": "Cloud Startup",
+     "default": "Cloud Startup"
+    },
+    {
+     "type": "text",
+     "name": "t37",
+     "label": "Added privacy and security features",
+     "default": "Added privacy and security features"
+    },
+    {
+     "type": "text",
+     "name": "t38",
+     "label": "Free Object Cache Pro",
+     "default": "Free Object Cache Pro"
+    },
+    {
+     "type": "text",
+     "name": "t39",
+     "label": "HTTP/2 Enabled Servers",
+     "default": "HTTP/2 Enabled Servers"
+    },
+    {
+     "type": "text",
+     "name": "t40",
+     "label": "24/7/365 Support",
+     "default": "24/7/365 Support"
+    },
+    {
+     "type": "text",
+     "name": "t41",
+     "label": "Optimized With Advanced Caches",
+     "default": "Optimized With Advanced Caches"
+    },
+    {
+     "type": "text",
+     "name": "t42",
+     "label": "Price: $448.36",
+     "default": "Price: $448.36"
+    },
+    {
+     "type": "text",
+     "name": "t43",
+     "label": "Our Game Collection",
+     "default": "Our Game Collection"
+    },
+    {
+     "type": "text",
+     "name": "t44",
+     "label": "All Games",
+     "default": "All Games"
+    },
+    {
+     "type": "text",
+     "name": "t45",
+     "label": "Action",
+     "default": "Action"
+    },
+    {
+     "type": "text",
+     "name": "t46",
+     "label": "Strategy",
+     "default": "Strategy"
+    },
+    {
+     "type": "text",
+     "name": "t47",
+     "label": "Puzzle",
+     "default": "Puzzle"
+    },
+    {
+     "type": "text",
+     "name": "t48",
+     "label": "Horror",
+     "default": "Horror"
+    },
+    {
+     "type": "text",
+     "name": "t49",
+     "label": "Multi Player",
+     "default": "Multi Player"
+    },
+    {
+     "type": "url",
+     "name": "l50",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "image",
+     "name": "i51",
+     "label": "Image: 01.jpg",
+     "default": "assets/images/game/collection/01.jpg"
+    },
+    {
+     "type": "text",
+     "name": "t52",
+     "label": "50% off",
+     "default": "50% off"
+    },
+    {
+     "type": "url",
+     "name": "l53",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "text",
+     "name": "t54",
+     "label": "Buy Now",
+     "default": "Buy Now"
+    },
+    {
+     "type": "url",
+     "name": "l55",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "text",
+     "name": "t56",
+     "label": "Legacy of the Stars",
+     "default": "Legacy of the Stars"
+    },
+    {
+     "type": "text",
+     "name": "t57",
+     "label": "$59.00",
+     "default": "$59.00"
+    },
+    {
+     "type": "text",
+     "name": "t58",
+     "label": "$29.00",
+     "default": "$29.00"
+    },
+    {
+     "type": "url",
+     "name": "l59",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "image",
+     "name": "i60",
+     "label": "Image: 02.jpg",
+     "default": "assets/images/game/collection/02.jpg"
+    },
+    {
+     "type": "text",
+     "name": "t61",
+     "label": "50% off",
+     "default": "50% off"
+    },
+    {
+     "type": "url",
+     "name": "l62",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "text",
+     "name": "t63",
+     "label": "Buy Now",
+     "default": "Buy Now"
+    },
+    {
+     "type": "url",
+     "name": "l64",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "text",
+     "name": "t65",
+     "label": "Nebula Nexus",
+     "default": "Nebula Nexus"
+    },
+    {
+     "type": "text",
+     "name": "t66",
+     "label": "$29.00",
+     "default": "$29.00"
+    },
+    {
+     "type": "url",
+     "name": "l67",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "image",
+     "name": "i68",
+     "label": "Image: 03.jpg",
+     "default": "assets/images/game/collection/03.jpg"
+    },
+    {
+     "type": "text",
+     "name": "t69",
+     "label": "50% off",
+     "default": "50% off"
+    },
+    {
+     "type": "url",
+     "name": "l70",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "text",
+     "name": "t71",
+     "label": "Buy Now",
+     "default": "Buy Now"
+    },
+    {
+     "type": "url",
+     "name": "l72",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "text",
+     "name": "t73",
+     "label": "Shadowrealm Saga",
+     "default": "Shadowrealm Saga"
+    },
+    {
+     "type": "text",
+     "name": "t74",
+     "label": "$59.00",
+     "default": "$59.00"
+    },
+    {
+     "type": "text",
+     "name": "t75",
+     "label": "$29.00",
+     "default": "$29.00"
+    },
+    {
+     "type": "url",
+     "name": "l76",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "image",
+     "name": "i77",
+     "label": "Image: 04.jpg",
+     "default": "assets/images/game/collection/04.jpg"
+    },
+    {
+     "type": "text",
+     "name": "t78",
+     "label": "50% off",
+     "default": "50% off"
+    },
+    {
+     "type": "url",
+     "name": "l79",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "text",
+     "name": "t80",
+     "label": "Buy Now",
+     "default": "Buy Now"
+    },
+    {
+     "type": "url",
+     "name": "l81",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "text",
+     "name": "t82",
+     "label": "Warzone Assault",
+     "default": "Warzone Assault"
+    },
+    {
+     "type": "text",
+     "name": "t83",
+     "label": "$59.00",
+     "default": "$59.00"
+    },
+    {
+     "type": "text",
+     "name": "t84",
+     "label": "$29.00",
+     "default": "$29.00"
+    },
+    {
+     "type": "url",
+     "name": "l85",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "image",
+     "name": "i86",
+     "label": "Image: 05.jpg",
+     "default": "assets/images/game/collection/05.jpg"
+    },
+    {
+     "type": "text",
+     "name": "t87",
+     "label": "50% off",
+     "default": "50% off"
+    },
+    {
+     "type": "url",
+     "name": "l88",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "text",
+     "name": "t89",
+     "label": "Buy Now",
+     "default": "Buy Now"
+    },
+    {
+     "type": "url",
+     "name": "l90",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "text",
+     "name": "t91",
+     "label": "Eternal Odyssey",
+     "default": "Eternal Odyssey"
+    },
+    {
+     "type": "text",
+     "name": "t92",
+     "label": "$59.00",
+     "default": "$59.00"
+    },
+    {
+     "type": "text",
+     "name": "t93",
+     "label": "$29.00",
+     "default": "$29.00"
+    },
+    {
+     "type": "url",
+     "name": "l94",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "image",
+     "name": "i95",
+     "label": "Image: 06.jpg",
+     "default": "assets/images/game/collection/06.jpg"
+    },
+    {
+     "type": "text",
+     "name": "t96",
+     "label": "50% off",
+     "default": "50% off"
+    },
+    {
+     "type": "url",
+     "name": "l97",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "text",
+     "name": "t98",
+     "label": "Buy Now",
+     "default": "Buy Now"
+    },
+    {
+     "type": "url",
+     "name": "l99",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "text",
+     "name": "t100",
+     "label": "Magic and Mystery",
+     "default": "Magic and Mystery"
+    },
+    {
+     "type": "text",
+     "name": "t101",
+     "label": "$29.00",
+     "default": "$29.00"
+    },
+    {
+     "type": "url",
+     "name": "l102",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "image",
+     "name": "i103",
+     "label": "Image: 07.jpg",
+     "default": "assets/images/game/collection/07.jpg"
+    },
+    {
+     "type": "text",
+     "name": "t104",
+     "label": "50% off",
+     "default": "50% off"
+    },
+    {
+     "type": "url",
+     "name": "l105",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "text",
+     "name": "t106",
+     "label": "Buy Now",
+     "default": "Buy Now"
+    },
+    {
+     "type": "url",
+     "name": "l107",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "text",
+     "name": "t108",
+     "label": "Reign of Fire",
+     "default": "Reign of Fire"
+    },
+    {
+     "type": "text",
+     "name": "t109",
+     "label": "$59.00",
+     "default": "$59.00"
+    },
+    {
+     "type": "text",
+     "name": "t110",
+     "label": "$29.00",
+     "default": "$29.00"
+    },
+    {
+     "type": "url",
+     "name": "l111",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "image",
+     "name": "i112",
+     "label": "Image: 08.jpg",
+     "default": "assets/images/game/collection/08.jpg"
+    },
+    {
+     "type": "text",
+     "name": "t113",
+     "label": "50% off",
+     "default": "50% off"
+    },
+    {
+     "type": "url",
+     "name": "l114",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "text",
+     "name": "t115",
+     "label": "Buy Now",
+     "default": "Buy Now"
+    },
+    {
+     "type": "url",
+     "name": "l116",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "text",
+     "name": "t117",
+     "label": "Guardians of the Cosmos",
+     "default": "Guardians of the Cosmos"
+    },
+    {
+     "type": "text",
+     "name": "t118",
+     "label": "$59.00",
+     "default": "$59.00"
+    },
+    {
+     "type": "text",
+     "name": "t119",
+     "label": "$29.00",
+     "default": "$29.00"
+    },
+    {
+     "type": "url",
+     "name": "l120",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "image",
+     "name": "i121",
+     "label": "Image: 06.jpg",
+     "default": "assets/images/game/collection/06.jpg"
+    },
+    {
+     "type": "text",
+     "name": "t122",
+     "label": "50% off",
+     "default": "50% off"
+    },
+    {
+     "type": "url",
+     "name": "l123",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "text",
+     "name": "t124",
+     "label": "Buy Now",
+     "default": "Buy Now"
+    },
+    {
+     "type": "url",
+     "name": "l125",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "text",
+     "name": "t126",
+     "label": "Magic and Mystery",
+     "default": "Magic and Mystery"
+    },
+    {
+     "type": "text",
+     "name": "t127",
+     "label": "$29.00",
+     "default": "$29.00"
+    },
+    {
+     "type": "url",
+     "name": "l128",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "image",
+     "name": "i129",
+     "label": "Image: 03.jpg",
+     "default": "assets/images/game/collection/03.jpg"
+    },
+    {
+     "type": "text",
+     "name": "t130",
+     "label": "50% off",
+     "default": "50% off"
+    },
+    {
+     "type": "url",
+     "name": "l131",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "text",
+     "name": "t132",
+     "label": "Buy Now",
+     "default": "Buy Now"
+    },
+    {
+     "type": "url",
+     "name": "l133",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "text",
+     "name": "t134",
+     "label": "Shadowrealm Saga",
+     "default": "Shadowrealm Saga"
+    },
+    {
+     "type": "text",
+     "name": "t135",
+     "label": "$59.00",
+     "default": "$59.00"
+    },
+    {
+     "type": "text",
+     "name": "t136",
+     "label": "$29.00",
+     "default": "$29.00"
+    },
+    {
+     "type": "url",
+     "name": "l137",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "image",
+     "name": "i138",
+     "label": "Image: 05.jpg",
+     "default": "assets/images/game/collection/05.jpg"
+    },
+    {
+     "type": "text",
+     "name": "t139",
+     "label": "50% off",
+     "default": "50% off"
+    },
+    {
+     "type": "url",
+     "name": "l140",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "text",
+     "name": "t141",
+     "label": "Buy Now",
+     "default": "Buy Now"
+    },
+    {
+     "type": "url",
+     "name": "l142",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "text",
+     "name": "t143",
+     "label": "Eternal Odyssey",
+     "default": "Eternal Odyssey"
+    },
+    {
+     "type": "text",
+     "name": "t144",
+     "label": "$59.00",
+     "default": "$59.00"
+    },
+    {
+     "type": "text",
+     "name": "t145",
+     "label": "$29.00",
+     "default": "$29.00"
+    },
+    {
+     "type": "url",
+     "name": "l146",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "image",
+     "name": "i147",
+     "label": "Image: 01.jpg",
+     "default": "assets/images/game/collection/01.jpg"
+    },
+    {
+     "type": "text",
+     "name": "t148",
+     "label": "50% off",
+     "default": "50% off"
+    },
+    {
+     "type": "url",
+     "name": "l149",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "text",
+     "name": "t150",
+     "label": "Buy Now",
+     "default": "Buy Now"
+    },
+    {
+     "type": "url",
+     "name": "l151",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "text",
+     "name": "t152",
+     "label": "Legacy of the Stars",
+     "default": "Legacy of the Stars"
+    },
+    {
+     "type": "text",
+     "name": "t153",
+     "label": "$59.00",
+     "default": "$59.00"
+    },
+    {
+     "type": "text",
+     "name": "t154",
+     "label": "$29.00",
+     "default": "$29.00"
+    },
+    {
+     "type": "url",
+     "name": "l155",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "image",
+     "name": "i156",
+     "label": "Image: 07.jpg",
+     "default": "assets/images/game/collection/07.jpg"
+    },
+    {
+     "type": "text",
+     "name": "t157",
+     "label": "50% off",
+     "default": "50% off"
+    },
+    {
+     "type": "url",
+     "name": "l158",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "text",
+     "name": "t159",
+     "label": "Buy Now",
+     "default": "Buy Now"
+    },
+    {
+     "type": "url",
+     "name": "l160",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "text",
+     "name": "t161",
+     "label": "Reign of Fire",
+     "default": "Reign of Fire"
+    },
+    {
+     "type": "text",
+     "name": "t162",
+     "label": "$59.00",
+     "default": "$59.00"
+    },
+    {
+     "type": "text",
+     "name": "t163",
+     "label": "$29.00",
+     "default": "$29.00"
+    },
+    {
+     "type": "url",
+     "name": "l164",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "image",
+     "name": "i165",
+     "label": "Image: 08.jpg",
+     "default": "assets/images/game/collection/08.jpg"
+    },
+    {
+     "type": "text",
+     "name": "t166",
+     "label": "50% off",
+     "default": "50% off"
+    },
+    {
+     "type": "url",
+     "name": "l167",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "text",
+     "name": "t168",
+     "label": "Buy Now",
+     "default": "Buy Now"
+    },
+    {
+     "type": "url",
+     "name": "l169",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "text",
+     "name": "t170",
+     "label": "Guardians of the Cosmos",
+     "default": "Guardians of the Cosmos"
+    },
+    {
+     "type": "text",
+     "name": "t171",
+     "label": "$59.00",
+     "default": "$59.00"
+    },
+    {
+     "type": "text",
+     "name": "t172",
+     "label": "$29.00",
+     "default": "$29.00"
+    },
+    {
+     "type": "url",
+     "name": "l173",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "image",
+     "name": "i174",
+     "label": "Image: 01.jpg",
+     "default": "assets/images/game/collection/01.jpg"
+    },
+    {
+     "type": "text",
+     "name": "t175",
+     "label": "50% off",
+     "default": "50% off"
+    },
+    {
+     "type": "url",
+     "name": "l176",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "text",
+     "name": "t177",
+     "label": "Buy Now",
+     "default": "Buy Now"
+    },
+    {
+     "type": "url",
+     "name": "l178",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "text",
+     "name": "t179",
+     "label": "Legacy of the Stars",
+     "default": "Legacy of the Stars"
+    },
+    {
+     "type": "text",
+     "name": "t180",
+     "label": "$59.00",
+     "default": "$59.00"
+    },
+    {
+     "type": "text",
+     "name": "t181",
+     "label": "$29.00",
+     "default": "$29.00"
+    },
+    {
+     "type": "url",
+     "name": "l182",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "image",
+     "name": "i183",
+     "label": "Image: 03.jpg",
+     "default": "assets/images/game/collection/03.jpg"
+    },
+    {
+     "type": "text",
+     "name": "t184",
+     "label": "50% off",
+     "default": "50% off"
+    },
+    {
+     "type": "url",
+     "name": "l185",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "text",
+     "name": "t186",
+     "label": "Buy Now",
+     "default": "Buy Now"
+    },
+    {
+     "type": "url",
+     "name": "l187",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "text",
+     "name": "t188",
+     "label": "Shadowrealm Saga",
+     "default": "Shadowrealm Saga"
+    },
+    {
+     "type": "text",
+     "name": "t189",
+     "label": "$59.00",
+     "default": "$59.00"
+    },
+    {
+     "type": "text",
+     "name": "t190",
+     "label": "$29.00",
+     "default": "$29.00"
+    },
+    {
+     "type": "url",
+     "name": "l191",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "image",
+     "name": "i192",
+     "label": "Image: 05.jpg",
+     "default": "assets/images/game/collection/05.jpg"
+    },
+    {
+     "type": "text",
+     "name": "t193",
+     "label": "50% off",
+     "default": "50% off"
+    },
+    {
+     "type": "url",
+     "name": "l194",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "text",
+     "name": "t195",
+     "label": "Buy Now",
+     "default": "Buy Now"
+    },
+    {
+     "type": "url",
+     "name": "l196",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "text",
+     "name": "t197",
+     "label": "Eternal Odyssey",
+     "default": "Eternal Odyssey"
+    },
+    {
+     "type": "text",
+     "name": "t198",
+     "label": "$59.00",
+     "default": "$59.00"
+    },
+    {
+     "type": "text",
+     "name": "t199",
+     "label": "$29.00",
+     "default": "$29.00"
+    },
+    {
+     "type": "url",
+     "name": "l200",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "image",
+     "name": "i201",
+     "label": "Image: 06.jpg",
+     "default": "assets/images/game/collection/06.jpg"
+    },
+    {
+     "type": "text",
+     "name": "t202",
+     "label": "50% off",
+     "default": "50% off"
+    },
+    {
+     "type": "url",
+     "name": "l203",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "text",
+     "name": "t204",
+     "label": "Buy Now",
+     "default": "Buy Now"
+    },
+    {
+     "type": "url",
+     "name": "l205",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "text",
+     "name": "t206",
+     "label": "Magic and Mystery",
+     "default": "Magic and Mystery"
+    },
+    {
+     "type": "text",
+     "name": "t207",
+     "label": "$29.00",
+     "default": "$29.00"
+    },
+    {
+     "type": "url",
+     "name": "l208",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "image",
+     "name": "i209",
+     "label": "Image: 07.jpg",
+     "default": "assets/images/game/collection/07.jpg"
+    },
+    {
+     "type": "text",
+     "name": "t210",
+     "label": "50% off",
+     "default": "50% off"
+    },
+    {
+     "type": "url",
+     "name": "l211",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "text",
+     "name": "t212",
+     "label": "Buy Now",
+     "default": "Buy Now"
+    },
+    {
+     "type": "url",
+     "name": "l213",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "text",
+     "name": "t214",
+     "label": "Reign of Fire",
+     "default": "Reign of Fire"
+    },
+    {
+     "type": "text",
+     "name": "t215",
+     "label": "$59.00",
+     "default": "$59.00"
+    },
+    {
+     "type": "text",
+     "name": "t216",
+     "label": "$29.00",
+     "default": "$29.00"
+    },
+    {
+     "type": "url",
+     "name": "l217",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "image",
+     "name": "i218",
+     "label": "Image: 01.jpg",
+     "default": "assets/images/game/collection/01.jpg"
+    },
+    {
+     "type": "text",
+     "name": "t219",
+     "label": "50% off",
+     "default": "50% off"
+    },
+    {
+     "type": "url",
+     "name": "l220",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "text",
+     "name": "t221",
+     "label": "Buy Now",
+     "default": "Buy Now"
+    },
+    {
+     "type": "url",
+     "name": "l222",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "text",
+     "name": "t223",
+     "label": "Legacy of the Stars",
+     "default": "Legacy of the Stars"
+    },
+    {
+     "type": "text",
+     "name": "t224",
+     "label": "$59.00",
+     "default": "$59.00"
+    },
+    {
+     "type": "text",
+     "name": "t225",
+     "label": "$29.00",
+     "default": "$29.00"
+    },
+    {
+     "type": "url",
+     "name": "l226",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "image",
+     "name": "i227",
+     "label": "Image: 04.jpg",
+     "default": "assets/images/game/collection/04.jpg"
+    },
+    {
+     "type": "text",
+     "name": "t228",
+     "label": "50% off",
+     "default": "50% off"
+    },
+    {
+     "type": "url",
+     "name": "l229",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "text",
+     "name": "t230",
+     "label": "Buy Now",
+     "default": "Buy Now"
+    },
+    {
+     "type": "url",
+     "name": "l231",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "text",
+     "name": "t232",
+     "label": "Warzone Assault",
+     "default": "Warzone Assault"
+    },
+    {
+     "type": "text",
+     "name": "t233",
+     "label": "$59.00",
+     "default": "$59.00"
+    },
+    {
+     "type": "text",
+     "name": "t234",
+     "label": "$29.00",
+     "default": "$29.00"
+    },
+    {
+     "type": "url",
+     "name": "l235",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "image",
+     "name": "i236",
+     "label": "Image: 05.jpg",
+     "default": "assets/images/game/collection/05.jpg"
+    },
+    {
+     "type": "text",
+     "name": "t237",
+     "label": "50% off",
+     "default": "50% off"
+    },
+    {
+     "type": "url",
+     "name": "l238",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "text",
+     "name": "t239",
+     "label": "Buy Now",
+     "default": "Buy Now"
+    },
+    {
+     "type": "url",
+     "name": "l240",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "text",
+     "name": "t241",
+     "label": "Eternal Odyssey",
+     "default": "Eternal Odyssey"
+    },
+    {
+     "type": "text",
+     "name": "t242",
+     "label": "$59.00",
+     "default": "$59.00"
+    },
+    {
+     "type": "text",
+     "name": "t243",
+     "label": "$29.00",
+     "default": "$29.00"
+    },
+    {
+     "type": "url",
+     "name": "l244",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "image",
+     "name": "i245",
+     "label": "Image: 06.jpg",
+     "default": "assets/images/game/collection/06.jpg"
+    },
+    {
+     "type": "text",
+     "name": "t246",
+     "label": "50% off",
+     "default": "50% off"
+    },
+    {
+     "type": "url",
+     "name": "l247",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "text",
+     "name": "t248",
+     "label": "Buy Now",
+     "default": "Buy Now"
+    },
+    {
+     "type": "url",
+     "name": "l249",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "text",
+     "name": "t250",
+     "label": "Magic and Mystery",
+     "default": "Magic and Mystery"
+    },
+    {
+     "type": "text",
+     "name": "t251",
+     "label": "$29.00",
+     "default": "$29.00"
+    },
+    {
+     "type": "url",
+     "name": "l252",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "image",
+     "name": "i253",
+     "label": "Image: 07.jpg",
+     "default": "assets/images/game/collection/07.jpg"
+    },
+    {
+     "type": "text",
+     "name": "t254",
+     "label": "50% off",
+     "default": "50% off"
+    },
+    {
+     "type": "url",
+     "name": "l255",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "text",
+     "name": "t256",
+     "label": "Buy Now",
+     "default": "Buy Now"
+    },
+    {
+     "type": "url",
+     "name": "l257",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "text",
+     "name": "t258",
+     "label": "Reign of Fire",
+     "default": "Reign of Fire"
+    },
+    {
+     "type": "text",
+     "name": "t259",
+     "label": "$59.00",
+     "default": "$59.00"
+    },
+    {
+     "type": "text",
+     "name": "t260",
+     "label": "$29.00",
+     "default": "$29.00"
+    },
+    {
+     "type": "url",
+     "name": "l261",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "image",
+     "name": "i262",
+     "label": "Image: 08.jpg",
+     "default": "assets/images/game/collection/08.jpg"
+    },
+    {
+     "type": "text",
+     "name": "t263",
+     "label": "50% off",
+     "default": "50% off"
+    },
+    {
+     "type": "url",
+     "name": "l264",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "text",
+     "name": "t265",
+     "label": "Buy Now",
+     "default": "Buy Now"
+    },
+    {
+     "type": "url",
+     "name": "l266",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "text",
+     "name": "t267",
+     "label": "Guardians of the Cosmos",
+     "default": "Guardians of the Cosmos"
+    },
+    {
+     "type": "text",
+     "name": "t268",
+     "label": "$59.00",
+     "default": "$59.00"
+    },
+    {
+     "type": "text",
+     "name": "t269",
+     "label": "$29.00",
+     "default": "$29.00"
+    },
+    {
+     "type": "url",
+     "name": "l270",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "image",
+     "name": "i271",
+     "label": "Image: 01.jpg",
+     "default": "assets/images/game/collection/01.jpg"
+    },
+    {
+     "type": "text",
+     "name": "t272",
+     "label": "50% off",
+     "default": "50% off"
+    },
+    {
+     "type": "url",
+     "name": "l273",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "text",
+     "name": "t274",
+     "label": "Buy Now",
+     "default": "Buy Now"
+    },
+    {
+     "type": "url",
+     "name": "l275",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "text",
+     "name": "t276",
+     "label": "Legacy of the Stars",
+     "default": "Legacy of the Stars"
+    },
+    {
+     "type": "text",
+     "name": "t277",
+     "label": "$59.00",
+     "default": "$59.00"
+    },
+    {
+     "type": "text",
+     "name": "t278",
+     "label": "$29.00",
+     "default": "$29.00"
+    },
+    {
+     "type": "url",
+     "name": "l279",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "image",
+     "name": "i280",
+     "label": "Image: 02.jpg",
+     "default": "assets/images/game/collection/02.jpg"
+    },
+    {
+     "type": "text",
+     "name": "t281",
+     "label": "50% off",
+     "default": "50% off"
+    },
+    {
+     "type": "url",
+     "name": "l282",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "text",
+     "name": "t283",
+     "label": "Buy Now",
+     "default": "Buy Now"
+    },
+    {
+     "type": "url",
+     "name": "l284",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "text",
+     "name": "t285",
+     "label": "Nebula Nexus",
+     "default": "Nebula Nexus"
+    },
+    {
+     "type": "text",
+     "name": "t286",
+     "label": "$29.00",
+     "default": "$29.00"
+    },
+    {
+     "type": "url",
+     "name": "l287",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "image",
+     "name": "i288",
+     "label": "Image: 04.jpg",
+     "default": "assets/images/game/collection/04.jpg"
+    },
+    {
+     "type": "text",
+     "name": "t289",
+     "label": "50% off",
+     "default": "50% off"
+    },
+    {
+     "type": "url",
+     "name": "l290",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "text",
+     "name": "t291",
+     "label": "Buy Now",
+     "default": "Buy Now"
+    },
+    {
+     "type": "url",
+     "name": "l292",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "text",
+     "name": "t293",
+     "label": "Warzone Assault",
+     "default": "Warzone Assault"
+    },
+    {
+     "type": "text",
+     "name": "t294",
+     "label": "$59.00",
+     "default": "$59.00"
+    },
+    {
+     "type": "text",
+     "name": "t295",
+     "label": "$29.00",
+     "default": "$29.00"
+    },
+    {
+     "type": "url",
+     "name": "l296",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "image",
+     "name": "i297",
+     "label": "Image: 05.jpg",
+     "default": "assets/images/game/collection/05.jpg"
+    },
+    {
+     "type": "text",
+     "name": "t298",
+     "label": "50% off",
+     "default": "50% off"
+    },
+    {
+     "type": "url",
+     "name": "l299",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "text",
+     "name": "t300",
+     "label": "Buy Now",
+     "default": "Buy Now"
+    },
+    {
+     "type": "url",
+     "name": "l301",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "text",
+     "name": "t302",
+     "label": "Eternal Odyssey",
+     "default": "Eternal Odyssey"
+    },
+    {
+     "type": "text",
+     "name": "t303",
+     "label": "$59.00",
+     "default": "$59.00"
+    },
+    {
+     "type": "text",
+     "name": "t304",
+     "label": "$29.00",
+     "default": "$29.00"
+    },
+    {
+     "type": "url",
+     "name": "l305",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "image",
+     "name": "i306",
+     "label": "Image: 07.jpg",
+     "default": "assets/images/game/collection/07.jpg"
+    },
+    {
+     "type": "text",
+     "name": "t307",
+     "label": "50% off",
+     "default": "50% off"
+    },
+    {
+     "type": "url",
+     "name": "l308",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "text",
+     "name": "t309",
+     "label": "Buy Now",
+     "default": "Buy Now"
+    },
+    {
+     "type": "url",
+     "name": "l310",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "text",
+     "name": "t311",
+     "label": "Reign of Fire",
+     "default": "Reign of Fire"
+    },
+    {
+     "type": "text",
+     "name": "t312",
+     "label": "$59.00",
+     "default": "$59.00"
+    },
+    {
+     "type": "text",
+     "name": "t313",
+     "label": "$29.00",
+     "default": "$29.00"
+    },
+    {
+     "type": "url",
+     "name": "l314",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "image",
+     "name": "i315",
+     "label": "Image: 08.jpg",
+     "default": "assets/images/game/collection/08.jpg"
+    },
+    {
+     "type": "text",
+     "name": "t316",
+     "label": "50% off",
+     "default": "50% off"
+    },
+    {
+     "type": "url",
+     "name": "l317",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "text",
+     "name": "t318",
+     "label": "Buy Now",
+     "default": "Buy Now"
+    },
+    {
+     "type": "url",
+     "name": "l319",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "text",
+     "name": "t320",
+     "label": "Guardians of the Cosmos",
+     "default": "Guardians of the Cosmos"
+    },
+    {
+     "type": "text",
+     "name": "t321",
+     "label": "$59.00",
+     "default": "$59.00"
+    },
+    {
+     "type": "text",
+     "name": "t322",
+     "label": "$29.00",
+     "default": "$29.00"
+    },
+    {
+     "type": "url",
+     "name": "l323",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "image",
+     "name": "i324",
+     "label": "Image: 02.jpg",
+     "default": "assets/images/game/collection/02.jpg"
+    },
+    {
+     "type": "text",
+     "name": "t325",
+     "label": "50% off",
+     "default": "50% off"
+    },
+    {
+     "type": "url",
+     "name": "l326",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "text",
+     "name": "t327",
+     "label": "Buy Now",
+     "default": "Buy Now"
+    },
+    {
+     "type": "url",
+     "name": "l328",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "text",
+     "name": "t329",
+     "label": "Nebula Nexus",
+     "default": "Nebula Nexus"
+    },
+    {
+     "type": "text",
+     "name": "t330",
+     "label": "$29.00",
+     "default": "$29.00"
+    },
+    {
+     "type": "url",
+     "name": "l331",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "image",
+     "name": "i332",
+     "label": "Image: 05.jpg",
+     "default": "assets/images/game/collection/05.jpg"
+    },
+    {
+     "type": "text",
+     "name": "t333",
+     "label": "50% off",
+     "default": "50% off"
+    },
+    {
+     "type": "url",
+     "name": "l334",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "text",
+     "name": "t335",
+     "label": "Buy Now",
+     "default": "Buy Now"
+    },
+    {
+     "type": "url",
+     "name": "l336",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "text",
+     "name": "t337",
+     "label": "Eternal Odyssey",
+     "default": "Eternal Odyssey"
+    },
+    {
+     "type": "text",
+     "name": "t338",
+     "label": "$59.00",
+     "default": "$59.00"
+    },
+    {
+     "type": "text",
+     "name": "t339",
+     "label": "$29.00",
+     "default": "$29.00"
+    },
+    {
+     "type": "url",
+     "name": "l340",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "image",
+     "name": "i341",
+     "label": "Image: 06.jpg",
+     "default": "assets/images/game/collection/06.jpg"
+    },
+    {
+     "type": "text",
+     "name": "t342",
+     "label": "50% off",
+     "default": "50% off"
+    },
+    {
+     "type": "url",
+     "name": "l343",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "text",
+     "name": "t344",
+     "label": "Buy Now",
+     "default": "Buy Now"
+    },
+    {
+     "type": "url",
+     "name": "l345",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "text",
+     "name": "t346",
+     "label": "Magic and Mystery",
+     "default": "Magic and Mystery"
+    },
+    {
+     "type": "text",
+     "name": "t347",
+     "label": "$29.00",
+     "default": "$29.00"
+    },
+    {
+     "type": "url",
+     "name": "l348",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "image",
+     "name": "i349",
+     "label": "Image: 07.jpg",
+     "default": "assets/images/game/collection/07.jpg"
+    },
+    {
+     "type": "text",
+     "name": "t350",
+     "label": "50% off",
+     "default": "50% off"
+    },
+    {
+     "type": "url",
+     "name": "l351",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "text",
+     "name": "t352",
+     "label": "Buy Now",
+     "default": "Buy Now"
+    },
+    {
+     "type": "url",
+     "name": "l353",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "text",
+     "name": "t354",
+     "label": "Reign of Fire",
+     "default": "Reign of Fire"
+    },
+    {
+     "type": "text",
+     "name": "t355",
+     "label": "$59.00",
+     "default": "$59.00"
+    },
+    {
+     "type": "text",
+     "name": "t356",
+     "label": "$29.00",
+     "default": "$29.00"
+    },
+    {
+     "type": "url",
+     "name": "l357",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "image",
+     "name": "i358",
+     "label": "Image: 08.jpg",
+     "default": "assets/images/game/collection/08.jpg"
+    },
+    {
+     "type": "text",
+     "name": "t359",
+     "label": "50% off",
+     "default": "50% off"
+    },
+    {
+     "type": "url",
+     "name": "l360",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "text",
+     "name": "t361",
+     "label": "Buy Now",
+     "default": "Buy Now"
+    },
+    {
+     "type": "url",
+     "name": "l362",
+     "label": "Link: /game-details",
+     "default": "/game-details"
+    },
+    {
+     "type": "text",
+     "name": "t363",
+     "label": "Guardians of the Cosmos",
+     "default": "Guardians of the Cosmos"
+    },
+    {
+     "type": "text",
+     "name": "t364",
+     "label": "$59.00",
+     "default": "$59.00"
+    },
+    {
+     "type": "text",
+     "name": "t365",
+     "label": "$29.00",
+     "default": "$29.00"
+    }
+   ]
+  },
+  "testimonial": {
+   "label": "Testimonial",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Our Customers Love Us",
+     "default": "Our Customers Love Us"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "From 24/7 support that acts as your extended team to incredi…",
+     "default": "From 24/7 support that acts as your extended team to incredibly fast website performance"
+    },
+    {
+     "type": "textarea",
+     "name": "t3",
+     "label": "Excellent option for those looking for High-End WordPress Ho…",
+     "default": "Excellent option for those looking for High-End WordPress Hosting. I have been using Cloud ways."
+    },
+    {
+     "type": "image",
+     "name": "i4",
+     "label": "Image: author.png",
+     "default": "assets/images/testimonials/author.png"
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": "Jamie Knop",
+     "default": "Jamie Knop"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "Business Owner",
+     "default": "Business Owner"
+    },
+    {
+     "type": "textarea",
+     "name": "t7",
+     "label": "Excellent option for those looking for High-End WordPress Ho…",
+     "default": "Excellent option for those looking for High-End WordPress Hosting. I have been using Cloud ways."
+    },
+    {
+     "type": "image",
+     "name": "i8",
+     "label": "Image: author-2.png",
+     "default": "assets/images/testimonials/author-2.png"
+    },
+    {
+     "type": "text",
+     "name": "t9",
+     "label": "Jahed Khan",
+     "default": "Jahed Khan"
+    },
+    {
+     "type": "text",
+     "name": "t10",
+     "label": "Business Owner",
+     "default": "Business Owner"
+    },
+    {
+     "type": "textarea",
+     "name": "t11",
+     "label": "Excellent option for those looking for High-End WordPress Ho…",
+     "default": "Excellent option for those looking for High-End WordPress Hosting. I have been using Cloud ways."
+    },
+    {
+     "type": "image",
+     "name": "i12",
+     "label": "Image: author-3.png",
+     "default": "assets/images/testimonials/author-3.png"
+    },
+    {
+     "type": "text",
+     "name": "t13",
+     "label": "Samira Khan",
+     "default": "Samira Khan"
+    },
+    {
+     "type": "text",
+     "name": "t14",
+     "label": "Digital Marketer",
+     "default": "Digital Marketer"
+    },
+    {
+     "type": "textarea",
+     "name": "t15",
+     "label": "Excellent option for those looking for High-End WordPress Ho…",
+     "default": "Excellent option for those looking for High-End WordPress Hosting. I have been using Cloud ways."
+    },
+    {
+     "type": "image",
+     "name": "i16",
+     "label": "Image: author.png",
+     "default": "assets/images/testimonials/author.png"
+    },
+    {
+     "type": "text",
+     "name": "t17",
+     "label": "Jamie Knop",
+     "default": "Jamie Knop"
+    },
+    {
+     "type": "text",
+     "name": "t18",
+     "label": "Business Owner",
+     "default": "Business Owner"
+    }
+   ]
+  },
+  "shared_hosting_faq": {
+   "label": "Shared Hosting Faq",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Frequently asked questions",
+     "default": "Frequently asked questions"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Why buy a domain name from hostie?",
+     "default": "Why buy a domain name from hostie?"
+    },
+    {
+     "type": "textarea",
+     "name": "t3",
+     "label": "Above all else, we strive to deliver outstanding customer ex…",
+     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from hostie, we guarantee it will be handed over."
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "How does domain registration work?",
+     "default": "How does domain registration work?"
+    },
+    {
+     "type": "textarea",
+     "name": "t5",
+     "label": "Above all else, we strive to deliver outstanding customer ex…",
+     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from hostie, we guarantee it will be handed over."
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "Why is domain name registration required?",
+     "default": "Why is domain name registration required?"
+    },
+    {
+     "type": "textarea",
+     "name": "t7",
+     "label": "Above all else, we strive to deliver outstanding customer ex…",
+     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from hostie, we guarantee it will be handed over."
+    },
+    {
+     "type": "text",
+     "name": "t8",
+     "label": "Why is domain name registration required?",
+     "default": "Why is domain name registration required?"
+    },
+    {
+     "type": "textarea",
+     "name": "t9",
+     "label": "Above all else, we strive to deliver outstanding customer ex…",
+     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from hostie, we guarantee it will be handed over."
+    },
+    {
+     "type": "text",
+     "name": "t10",
+     "label": "Why is domain name registration required?",
+     "default": "Why is domain name registration required?"
+    },
+    {
+     "type": "textarea",
+     "name": "t11",
+     "label": "Above all else, we strive to deliver outstanding customer ex…",
+     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from hostie, we guarantee it will be handed over."
+    }
+   ]
+  }
+ }
+}

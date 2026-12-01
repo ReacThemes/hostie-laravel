@@ -1,0 +1,1761 @@
+{
+ "label": "Home One",
+ "group": "Home Pages",
+ "sections": {
+  "seo": {
+   "label": "SEO",
+   "fields": [
+    {
+     "type": "text",
+     "name": "title",
+     "label": "Page title",
+     "default": "Index One"
+    },
+    {
+     "type": "textarea",
+     "name": "description",
+     "label": "Meta description",
+     "default": ""
+    }
+   ]
+  },
+  "hero_banner_one": {
+   "label": "Hero Banner One",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "30% Discount first month purchase",
+     "default": "30% Discount first month purchase"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Premium Hosting Technologies",
+     "default": "Premium Hosting Technologies"
+    },
+    {
+     "type": "textarea",
+     "name": "t3",
+     "label": "Developing smart solutions in-house and adopting the latest …",
+     "default": "Developing smart solutions in-house and adopting the latest speed and security technologies is our passion."
+    },
+    {
+     "type": "url",
+     "name": "l4",
+     "label": "Link: /pricing",
+     "default": "/pricing"
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": "Get Started",
+     "default": "Get Started"
+    },
+    {
+     "type": "url",
+     "name": "l6",
+     "label": "Link: /pricing-package",
+     "default": "/pricing-package"
+    },
+    {
+     "type": "text",
+     "name": "t7",
+     "label": "Plans & Pricing",
+     "default": "Plans & Pricing"
+    },
+    {
+     "type": "image",
+     "name": "i8",
+     "label": "Image: dollar.svg",
+     "default": "assets/images/icon/dollar.svg"
+    },
+    {
+     "type": "text",
+     "name": "t9",
+     "label": "Starting from",
+     "default": "Starting from"
+    },
+    {
+     "type": "text",
+     "name": "t10",
+     "label": "2.95",
+     "default": "2.95"
+    },
+    {
+     "type": "text",
+     "name": "t11",
+     "label": "per month",
+     "default": "per month"
+    },
+    {
+     "type": "image",
+     "name": "i12",
+     "label": "Image: hosting-01.svg",
+     "default": "assets/images/banner/hosting-01.svg"
+    },
+    {
+     "type": "image",
+     "name": "i13",
+     "label": "Image: hosting.svg",
+     "default": "assets/images/banner/hosting.svg"
+    },
+    {
+     "type": "image",
+     "name": "i14",
+     "label": "Image: left.svg",
+     "default": "assets/images/banner/left.svg"
+    },
+    {
+     "type": "image",
+     "name": "i15",
+     "label": "Image: left.svg",
+     "default": "assets/images/banner/left.svg"
+    },
+    {
+     "type": "image",
+     "name": "i16",
+     "label": "Image: top.svg",
+     "default": "assets/images/banner/top.svg"
+    },
+    {
+     "type": "image",
+     "name": "i17",
+     "label": "Image: right.svg",
+     "default": "assets/images/banner/right.svg"
+    }
+   ]
+  },
+  "brand_area": {
+   "label": "Brand Area",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Hosting solutions trusted by the owners of",
+     "default": "Hosting solutions trusted by the owners of"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "2,800,000",
+     "default": "2,800,000"
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "domains.",
+     "default": "domains."
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "Excellent",
+     "default": "Excellent"
+    },
+    {
+     "type": "image",
+     "name": "i5",
+     "label": "Image: review-star.svg",
+     "default": "assets/images/brand/review-star.svg"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "954 reviews on",
+     "default": "954 reviews on"
+    },
+    {
+     "type": "image",
+     "name": "i7",
+     "label": "Image: trust-pilot.svg",
+     "default": "assets/images/brand/trust-pilot.svg"
+    },
+    {
+     "type": "image",
+     "name": "i8",
+     "label": "Image: 01.svg",
+     "default": "assets/images/brand/01.svg"
+    },
+    {
+     "type": "image",
+     "name": "i9",
+     "label": "Image: 02.svg",
+     "default": "assets/images/brand/02.svg"
+    },
+    {
+     "type": "image",
+     "name": "i10",
+     "label": "Image: 03.svg",
+     "default": "assets/images/brand/03.svg"
+    },
+    {
+     "type": "image",
+     "name": "i11",
+     "label": "Image: 04.svg",
+     "default": "assets/images/brand/04.svg"
+    },
+    {
+     "type": "image",
+     "name": "i12",
+     "label": "Image: 05.svg",
+     "default": "assets/images/brand/05.svg"
+    },
+    {
+     "type": "image",
+     "name": "i13",
+     "label": "Image: 06.svg",
+     "default": "assets/images/brand/06.svg"
+    },
+    {
+     "type": "image",
+     "name": "i14",
+     "label": "Image: 07.svg",
+     "default": "assets/images/brand/07.svg"
+    },
+    {
+     "type": "image",
+     "name": "i15",
+     "label": "Image: 08.svg",
+     "default": "assets/images/brand/08.svg"
+    },
+    {
+     "type": "image",
+     "name": "i16",
+     "label": "Image: 01.svg",
+     "default": "assets/images/brand/01.svg"
+    }
+   ]
+  },
+  "hosting_option": {
+   "label": "Hosting Option",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Multiple Hosting Options",
+     "default": "Multiple Hosting Options"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "No matter your hosting requirements, our platform will fit y…",
+     "default": "No matter your hosting requirements, our platform will fit your needs."
+    },
+    {
+     "type": "image",
+     "name": "i3",
+     "label": "Image: 03.svg",
+     "default": "assets/images/hosting/03.svg"
+    },
+    {
+     "type": "url",
+     "name": "l4",
+     "label": "Link: /wordpress-hosting",
+     "default": "/wordpress-hosting"
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": "WordPress Hosting",
+     "default": "WordPress Hosting"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "Manage your WordPress sites easily and more freedom.",
+     "default": "Manage your WordPress sites easily and more freedom."
+    },
+    {
+     "type": "text",
+     "name": "t7",
+     "label": "Starting from",
+     "default": "Starting from"
+    },
+    {
+     "type": "text",
+     "name": "t8",
+     "label": "2.95",
+     "default": "2.95"
+    },
+    {
+     "type": "text",
+     "name": "t9",
+     "label": "/month",
+     "default": "/month"
+    },
+    {
+     "type": "url",
+     "name": "l10",
+     "label": "Link: /wordpress-hosting",
+     "default": "/wordpress-hosting"
+    },
+    {
+     "type": "text",
+     "name": "t11",
+     "label": "See Plan",
+     "default": "See Plan"
+    },
+    {
+     "type": "image",
+     "name": "i12",
+     "label": "Image: 04.svg",
+     "default": "assets/images/hosting/04.svg"
+    },
+    {
+     "type": "url",
+     "name": "l13",
+     "label": "Link: /wordpress-hosting",
+     "default": "/wordpress-hosting"
+    },
+    {
+     "type": "text",
+     "name": "t14",
+     "label": "Web Hosting",
+     "default": "Web Hosting"
+    },
+    {
+     "type": "text",
+     "name": "t15",
+     "label": "Manage your WordPress sites easily and more freedom.",
+     "default": "Manage your WordPress sites easily and more freedom."
+    },
+    {
+     "type": "text",
+     "name": "t16",
+     "label": "Starting from",
+     "default": "Starting from"
+    },
+    {
+     "type": "text",
+     "name": "t17",
+     "label": "2.95",
+     "default": "2.95"
+    },
+    {
+     "type": "text",
+     "name": "t18",
+     "label": "/month",
+     "default": "/month"
+    },
+    {
+     "type": "url",
+     "name": "l19",
+     "label": "Link: /wordpress-hosting",
+     "default": "/wordpress-hosting"
+    },
+    {
+     "type": "text",
+     "name": "t20",
+     "label": "See Plan",
+     "default": "See Plan"
+    },
+    {
+     "type": "image",
+     "name": "i21",
+     "label": "Image: 02.svg",
+     "default": "assets/images/hosting/02.svg"
+    },
+    {
+     "type": "url",
+     "name": "l22",
+     "label": "Link: /vps-hosting",
+     "default": "/vps-hosting"
+    },
+    {
+     "type": "text",
+     "name": "t23",
+     "label": "Vps Hosting",
+     "default": "Vps Hosting"
+    },
+    {
+     "type": "text",
+     "name": "t24",
+     "label": "Manage your WordPress sites easily and more freedom.",
+     "default": "Manage your WordPress sites easily and more freedom."
+    },
+    {
+     "type": "text",
+     "name": "t25",
+     "label": "Starting from",
+     "default": "Starting from"
+    },
+    {
+     "type": "text",
+     "name": "t26",
+     "label": "2.95",
+     "default": "2.95"
+    },
+    {
+     "type": "text",
+     "name": "t27",
+     "label": "/month",
+     "default": "/month"
+    },
+    {
+     "type": "url",
+     "name": "l28",
+     "label": "Link: /vps-hosting",
+     "default": "/vps-hosting"
+    },
+    {
+     "type": "text",
+     "name": "t29",
+     "label": "See Plan",
+     "default": "See Plan"
+    },
+    {
+     "type": "image",
+     "name": "i30",
+     "label": "Image: 01.svg",
+     "default": "assets/images/hosting/01.svg"
+    },
+    {
+     "type": "url",
+     "name": "l31",
+     "label": "Link: /shared-hosting",
+     "default": "/shared-hosting"
+    },
+    {
+     "type": "text",
+     "name": "t32",
+     "label": "Shared Hosting",
+     "default": "Shared Hosting"
+    },
+    {
+     "type": "text",
+     "name": "t33",
+     "label": "Manage your WordPress sites easily and more freedom.",
+     "default": "Manage your WordPress sites easily and more freedom."
+    },
+    {
+     "type": "text",
+     "name": "t34",
+     "label": "Starting from",
+     "default": "Starting from"
+    },
+    {
+     "type": "text",
+     "name": "t35",
+     "label": "2.95",
+     "default": "2.95"
+    },
+    {
+     "type": "text",
+     "name": "t36",
+     "label": "/month",
+     "default": "/month"
+    },
+    {
+     "type": "url",
+     "name": "l37",
+     "label": "Link: /shared-hosting",
+     "default": "/shared-hosting"
+    },
+    {
+     "type": "text",
+     "name": "t38",
+     "label": "See Plan",
+     "default": "See Plan"
+    }
+   ]
+  },
+  "about_us": {
+   "label": "About Us",
+   "fields": [
+    {
+     "type": "image",
+     "name": "i1",
+     "label": "Image: about-big.png",
+     "default": "assets/images/about/about-big.png"
+    },
+    {
+     "type": "image",
+     "name": "i2",
+     "label": "Image: about-shape-01.svg",
+     "default": "assets/images/about/about-shape-01.svg"
+    },
+    {
+     "type": "image",
+     "name": "i3",
+     "label": "Image: about-shape-02.svg",
+     "default": "assets/images/about/about-shape-02.svg"
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "We build Our Business For Your Success.",
+     "default": "We build Our Business For Your Success."
+    },
+    {
+     "type": "textarea",
+     "name": "t5",
+     "label": "Whether you need a simple blog, want to highlight your busin…",
+     "default": "Whether you need a simple blog, want to highlight your business, sell products through an eCommerce."
+    },
+    {
+     "type": "image",
+     "name": "i6",
+     "label": "Image: 01.svg",
+     "default": "assets/images/about/01.svg"
+    },
+    {
+     "type": "text",
+     "name": "t7",
+     "label": "Web Hosting",
+     "default": "Web Hosting"
+    },
+    {
+     "type": "textarea",
+     "name": "t8",
+     "label": "The most popular hosting plan available and comes at one of …",
+     "default": "The most popular hosting plan available and comes at one of the most affordable price points."
+    },
+    {
+     "type": "image",
+     "name": "i9",
+     "label": "Image: 02.svg",
+     "default": "assets/images/about/02.svg"
+    },
+    {
+     "type": "text",
+     "name": "t10",
+     "label": "Managed WordPress Hosting",
+     "default": "Managed WordPress Hosting"
+    },
+    {
+     "type": "text",
+     "name": "t11",
+     "label": "Our Managed WordPress Hosting gives you speed and performanc…",
+     "default": "Our Managed WordPress Hosting gives you speed and performance with a full set of features."
+    }
+   ]
+  },
+  "search_domain": {
+   "label": "Search Domain",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "A name that looks good on a billboard.",
+     "default": "A name that looks good on a billboard."
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Placeholder: Register a domain name to start",
+     "default": "Register a domain name to start"
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "search domain",
+     "default": "search domain"
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "Compare:",
+     "default": "Compare:"
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": ".com",
+     "default": ".com"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "only",
+     "default": "only"
+    },
+    {
+     "type": "text",
+     "name": "t7",
+     "label": "6.19",
+     "default": "6.19"
+    },
+    {
+     "type": "text",
+     "name": "t8",
+     "label": ".net",
+     "default": ".net"
+    },
+    {
+     "type": "text",
+     "name": "t9",
+     "label": "only",
+     "default": "only"
+    },
+    {
+     "type": "text",
+     "name": "t10",
+     "label": "6.19",
+     "default": "6.19"
+    },
+    {
+     "type": "text",
+     "name": "t11",
+     "label": ".info",
+     "default": ".info"
+    },
+    {
+     "type": "text",
+     "name": "t12",
+     "label": "only",
+     "default": "only"
+    },
+    {
+     "type": "text",
+     "name": "t13",
+     "label": "6.19",
+     "default": "6.19"
+    },
+    {
+     "type": "text",
+     "name": "t14",
+     "label": ".org",
+     "default": ".org"
+    },
+    {
+     "type": "text",
+     "name": "t15",
+     "label": "only",
+     "default": "only"
+    },
+    {
+     "type": "text",
+     "name": "t16",
+     "label": "6.19",
+     "default": "6.19"
+    }
+   ]
+  },
+  "our_services": {
+   "label": "Our Services",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "We Provide Hosting Solution",
+     "default": "We Provide Hosting Solution"
+    },
+    {
+     "type": "textarea",
+     "name": "t2",
+     "label": "Select your solution and we will help you narrow down our be…",
+     "default": "Select your solution and we will help you narrow down our best high-speed options to fit your needs."
+    },
+    {
+     "type": "image",
+     "name": "i3",
+     "label": "Image: shared__hosting.svg",
+     "default": "assets/images/service/shared__hosting.svg"
+    },
+    {
+     "type": "url",
+     "name": "l4",
+     "label": "Link: /shared-hosting",
+     "default": "/shared-hosting"
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": "Shared Hosting",
+     "default": "Shared Hosting"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "The most popular hosting plan available and comes at one of …",
+     "default": "The most popular hosting plan available and comes at one of the most."
+    },
+    {
+     "type": "url",
+     "name": "l7",
+     "label": "Link: /shared-hosting",
+     "default": "/shared-hosting"
+    },
+    {
+     "type": "text",
+     "name": "t8",
+     "label": "View Details",
+     "default": "View Details"
+    },
+    {
+     "type": "image",
+     "name": "i9",
+     "label": "Image: email__hosting.svg",
+     "default": "assets/images/service/email__hosting.svg"
+    },
+    {
+     "type": "url",
+     "name": "l10",
+     "label": "Link: /business-mail",
+     "default": "/business-mail"
+    },
+    {
+     "type": "text",
+     "name": "t11",
+     "label": "Email Hosting",
+     "default": "Email Hosting"
+    },
+    {
+     "type": "text",
+     "name": "t12",
+     "label": "The most popular hosting plan available and comes at one of …",
+     "default": "The most popular hosting plan available and comes at one of the most."
+    },
+    {
+     "type": "url",
+     "name": "l13",
+     "label": "Link: /business-mail",
+     "default": "/business-mail"
+    },
+    {
+     "type": "text",
+     "name": "t14",
+     "label": "View Details",
+     "default": "View Details"
+    },
+    {
+     "type": "image",
+     "name": "i15",
+     "label": "Image: shared__hosting.svg",
+     "default": "assets/images/service/shared__hosting.svg"
+    },
+    {
+     "type": "url",
+     "name": "l16",
+     "label": "Link: /wordpress-hosting",
+     "default": "/wordpress-hosting"
+    },
+    {
+     "type": "text",
+     "name": "t17",
+     "label": "WordPress Hosting",
+     "default": "WordPress Hosting"
+    },
+    {
+     "type": "text",
+     "name": "t18",
+     "label": "The most popular hosting plan available and comes at one of …",
+     "default": "The most popular hosting plan available and comes at one of the most."
+    },
+    {
+     "type": "url",
+     "name": "l19",
+     "label": "Link: /wordpress-hosting",
+     "default": "/wordpress-hosting"
+    },
+    {
+     "type": "text",
+     "name": "t20",
+     "label": "View Details",
+     "default": "View Details"
+    },
+    {
+     "type": "image",
+     "name": "i21",
+     "label": "Image: dedicated__hosting.svg",
+     "default": "assets/images/service/dedicated__hosting.svg"
+    },
+    {
+     "type": "url",
+     "name": "l22",
+     "label": "Link: /dedicated-hosting",
+     "default": "/dedicated-hosting"
+    },
+    {
+     "type": "text",
+     "name": "t23",
+     "label": "dedicated Hosting",
+     "default": "dedicated Hosting"
+    },
+    {
+     "type": "text",
+     "name": "t24",
+     "label": "The most popular hosting plan available and comes at one of …",
+     "default": "The most popular hosting plan available and comes at one of the most."
+    },
+    {
+     "type": "url",
+     "name": "l25",
+     "label": "Link: /dedicated-hosting",
+     "default": "/dedicated-hosting"
+    },
+    {
+     "type": "text",
+     "name": "t26",
+     "label": "View Details",
+     "default": "View Details"
+    },
+    {
+     "type": "image",
+     "name": "i27",
+     "label": "Image: vps__hosting.svg",
+     "default": "assets/images/service/vps__hosting.svg"
+    },
+    {
+     "type": "url",
+     "name": "l28",
+     "label": "Link: /vps-hosting",
+     "default": "/vps-hosting"
+    },
+    {
+     "type": "text",
+     "name": "t29",
+     "label": "VPS Hosting",
+     "default": "VPS Hosting"
+    },
+    {
+     "type": "text",
+     "name": "t30",
+     "label": "The most popular hosting plan available and comes at one of …",
+     "default": "The most popular hosting plan available and comes at one of the most."
+    },
+    {
+     "type": "url",
+     "name": "l31",
+     "label": "Link: /vps-hosting",
+     "default": "/vps-hosting"
+    },
+    {
+     "type": "text",
+     "name": "t32",
+     "label": "View Details",
+     "default": "View Details"
+    },
+    {
+     "type": "image",
+     "name": "i33",
+     "label": "Image: eccommerce__hosting.svg",
+     "default": "assets/images/service/eccommerce__hosting.svg"
+    },
+    {
+     "type": "url",
+     "name": "l34",
+     "label": "Link: /wordpress-hosting",
+     "default": "/wordpress-hosting"
+    },
+    {
+     "type": "text",
+     "name": "t35",
+     "label": "eccommerce Hosting",
+     "default": "eccommerce Hosting"
+    },
+    {
+     "type": "text",
+     "name": "t36",
+     "label": "The most popular hosting plan available and comes at one of …",
+     "default": "The most popular hosting plan available and comes at one of the most."
+    },
+    {
+     "type": "url",
+     "name": "l37",
+     "label": "Link: /wordpress-hosting",
+     "default": "/wordpress-hosting"
+    },
+    {
+     "type": "text",
+     "name": "t38",
+     "label": "View Details",
+     "default": "View Details"
+    },
+    {
+     "type": "image",
+     "name": "i39",
+     "label": "Image: resseller__hosting.svg",
+     "default": "assets/images/service/resseller__hosting.svg"
+    },
+    {
+     "type": "url",
+     "name": "l40",
+     "label": "Link: /reseller-hosting",
+     "default": "/reseller-hosting"
+    },
+    {
+     "type": "text",
+     "name": "t41",
+     "label": "Reseller Hosting",
+     "default": "Reseller Hosting"
+    },
+    {
+     "type": "text",
+     "name": "t42",
+     "label": "The most popular hosting plan available and comes at one of …",
+     "default": "The most popular hosting plan available and comes at one of the most."
+    },
+    {
+     "type": "url",
+     "name": "l43",
+     "label": "Link: /reseller-hosting",
+     "default": "/reseller-hosting"
+    },
+    {
+     "type": "text",
+     "name": "t44",
+     "label": "View Details",
+     "default": "View Details"
+    },
+    {
+     "type": "image",
+     "name": "i45",
+     "label": "Image: cloud__hosting.svg",
+     "default": "assets/images/service/cloud__hosting.svg"
+    },
+    {
+     "type": "url",
+     "name": "l46",
+     "label": "Link: /cloud-hosting",
+     "default": "/cloud-hosting"
+    },
+    {
+     "type": "text",
+     "name": "t47",
+     "label": "cloud Hosting",
+     "default": "cloud Hosting"
+    },
+    {
+     "type": "text",
+     "name": "t48",
+     "label": "The most popular hosting plan available and comes at one of …",
+     "default": "The most popular hosting plan available and comes at one of the most."
+    },
+    {
+     "type": "url",
+     "name": "l49",
+     "label": "Link: /cloud-hosting",
+     "default": "/cloud-hosting"
+    },
+    {
+     "type": "text",
+     "name": "t50",
+     "label": "View Details",
+     "default": "View Details"
+    }
+   ]
+  },
+  "data_center_area": {
+   "label": "Data Center Area",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Data Centers All Around the World",
+     "default": "Data Centers All Around the World"
+    },
+    {
+     "type": "textarea",
+     "name": "t2",
+     "label": "Our web hosting, WordPress hosting, and cloud hosting plans …",
+     "default": "Our web hosting, WordPress hosting, and cloud hosting plans offer server locations in: USA, Germany Egypt , India, Chaina, Brazil, Canada, Russia, Australia and South Africa."
+    },
+    {
+     "type": "image",
+     "name": "i3",
+     "label": "Image: data__center.png",
+     "default": "assets/images/data__center.png"
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "Canada",
+     "default": "Canada"
+    },
+    {
+     "type": "image",
+     "name": "i5",
+     "label": "Image: flag-01.svg",
+     "default": "assets/images/flag-01.svg"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "Germany",
+     "default": "Germany"
+    },
+    {
+     "type": "image",
+     "name": "i7",
+     "label": "Image: flag-02.svg",
+     "default": "assets/images/flag-02.svg"
+    },
+    {
+     "type": "text",
+     "name": "t8",
+     "label": "Russia",
+     "default": "Russia"
+    },
+    {
+     "type": "image",
+     "name": "i9",
+     "label": "Image: flag-03.svg",
+     "default": "assets/images/flag-03.svg"
+    },
+    {
+     "type": "text",
+     "name": "t10",
+     "label": "USA",
+     "default": "USA"
+    },
+    {
+     "type": "image",
+     "name": "i11",
+     "label": "Image: flag-04.svg",
+     "default": "assets/images/flag-04.svg"
+    },
+    {
+     "type": "text",
+     "name": "t12",
+     "label": "egypt",
+     "default": "egypt"
+    },
+    {
+     "type": "image",
+     "name": "i13",
+     "label": "Image: flag-05.svg",
+     "default": "assets/images/flag-05.svg"
+    },
+    {
+     "type": "text",
+     "name": "t14",
+     "label": "india",
+     "default": "india"
+    },
+    {
+     "type": "image",
+     "name": "i15",
+     "label": "Image: flag-06.svg",
+     "default": "assets/images/flag-06.svg"
+    },
+    {
+     "type": "text",
+     "name": "t16",
+     "label": "china",
+     "default": "china"
+    },
+    {
+     "type": "image",
+     "name": "i17",
+     "label": "Image: flag-07.svg",
+     "default": "assets/images/flag-07.svg"
+    },
+    {
+     "type": "text",
+     "name": "t18",
+     "label": "Brazil",
+     "default": "Brazil"
+    },
+    {
+     "type": "image",
+     "name": "i19",
+     "label": "Image: flag-08.svg",
+     "default": "assets/images/flag-08.svg"
+    },
+    {
+     "type": "text",
+     "name": "t20",
+     "label": "arfa",
+     "default": "arfa"
+    },
+    {
+     "type": "image",
+     "name": "i21",
+     "label": "Image: flag-09.svg",
+     "default": "assets/images/flag-09.svg"
+    },
+    {
+     "type": "text",
+     "name": "t22",
+     "label": "Australia",
+     "default": "Australia"
+    },
+    {
+     "type": "image",
+     "name": "i23",
+     "label": "Image: flag-10.svg",
+     "default": "assets/images/flag-10.svg"
+    }
+   ]
+  },
+  "flash_sell_area": {
+   "label": "Flash Sell Area",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Hosting Flash Sale",
+     "default": "Hosting Flash Sale"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "For a limited time, launch your website with incredible savi…",
+     "default": "For a limited time, launch your website with incredible savings."
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "See Details",
+     "default": "See Details"
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "for a limited Time",
+     "default": "for a limited Time"
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": "67% Off",
+     "default": "67% Off"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "hosting",
+     "default": "hosting"
+    },
+    {
+     "type": "image",
+     "name": "i7",
+     "label": "Image: cloud.svg",
+     "default": "assets/images/icon/cloud.svg"
+    },
+    {
+     "type": "text",
+     "name": "t8",
+     "label": "for a limited Time",
+     "default": "for a limited Time"
+    },
+    {
+     "type": "text",
+     "name": "t9",
+     "label": "90% Off",
+     "default": "90% Off"
+    },
+    {
+     "type": "text",
+     "name": "t10",
+     "label": "hosting",
+     "default": "hosting"
+    },
+    {
+     "type": "image",
+     "name": "i11",
+     "label": "Image: domain.svg",
+     "default": "assets/images/icon/domain.svg"
+    }
+   ]
+  },
+  "why_choose_us": {
+   "label": "Why Choose Us",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Why Choose Hostie Hosting for Your Hosting Needs",
+     "default": "Why Choose Hostie Hosting for Your Hosting Needs"
+    },
+    {
+     "type": "image",
+     "name": "i2",
+     "label": "Image: speed.svg",
+     "default": "assets/images/icon/speed.svg"
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "Up To 20xFaster Turbo",
+     "default": "Up To 20xFaster Turbo"
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "That means better SEO rankings, lower bounce rates & higher …",
+     "default": "That means better SEO rankings, lower bounce rates & higher conversion rates!"
+    },
+    {
+     "type": "image",
+     "name": "i5",
+     "label": "Image: support.svg",
+     "default": "assets/images/icon/support.svg"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "Guru Crew Support",
+     "default": "Guru Crew Support"
+    },
+    {
+     "type": "text",
+     "name": "t7",
+     "label": "Our knowledgeable and friendly support team is available 24/…",
+     "default": "Our knowledgeable and friendly support team is available 24/7/365 to help!"
+    },
+    {
+     "type": "image",
+     "name": "i8",
+     "label": "Image: money-back.svg",
+     "default": "assets/images/icon/money-back.svg"
+    },
+    {
+     "type": "text",
+     "name": "t9",
+     "label": "Money-Back Guarantee",
+     "default": "Money-Back Guarantee"
+    },
+    {
+     "type": "text",
+     "name": "t10",
+     "label": "Give our high-speed hosting service a try completely risk-fr…",
+     "default": "Give our high-speed hosting service a try completely risk-free!"
+    },
+    {
+     "type": "image",
+     "name": "i11",
+     "label": "Image: whychoose.svg",
+     "default": "assets/images/whychoose.svg"
+    },
+    {
+     "type": "image",
+     "name": "i12",
+     "label": "Image: paper-plane.svg",
+     "default": "assets/images/paper-plane.svg"
+    },
+    {
+     "type": "image",
+     "name": "i13",
+     "label": "Image: wifi.svg",
+     "default": "assets/images/wifi.svg"
+    }
+   ]
+  },
+  "hosting_plan": {
+   "label": "Hosting Plan",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Choose Your Web Hosting Plan",
+     "default": "Choose Your Web Hosting Plan"
+    },
+    {
+     "type": "textarea",
+     "name": "t2",
+     "label": "Shared hosting is the easiest, most economical way to get yo…",
+     "default": "Shared hosting is the easiest, most economical way to get your website connected to the Internet so you can start building it."
+    }
+   ]
+  },
+  "plan": {
+   "label": "Plan",
+   "fields": [
+    {
+     "type": "image",
+     "name": "i1",
+     "label": "Image: pricing-image.svg",
+     "default": "assets/images/pricing/pricing-image.svg"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Basic",
+     "default": "Basic"
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "Starting at",
+     "default": "Starting at"
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "3.75",
+     "default": "3.75"
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": "/mo*",
+     "default": "/mo*"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "$3.75/mo",
+     "default": "$3.75/mo"
+    },
+    {
+     "type": "text",
+     "name": "t7",
+     "label": "$10.75/mo",
+     "default": "$10.75/mo"
+    },
+    {
+     "type": "text",
+     "name": "t8",
+     "label": "By Now",
+     "default": "By Now"
+    },
+    {
+     "type": "text",
+     "name": "t9",
+     "label": "Deluxe",
+     "default": "Deluxe"
+    },
+    {
+     "type": "text",
+     "name": "t10",
+     "label": "Starting at",
+     "default": "Starting at"
+    },
+    {
+     "type": "text",
+     "name": "t11",
+     "label": "3.75",
+     "default": "3.75"
+    },
+    {
+     "type": "text",
+     "name": "t12",
+     "label": "/mo*",
+     "default": "/mo*"
+    },
+    {
+     "type": "text",
+     "name": "t13",
+     "label": "$3.75/mo",
+     "default": "$3.75/mo"
+    },
+    {
+     "type": "text",
+     "name": "t14",
+     "label": "$10.75/mo",
+     "default": "$10.75/mo"
+    },
+    {
+     "type": "text",
+     "name": "t15",
+     "label": "By Now",
+     "default": "By Now"
+    },
+    {
+     "type": "text",
+     "name": "t16",
+     "label": "Ultra",
+     "default": "Ultra"
+    },
+    {
+     "type": "text",
+     "name": "t17",
+     "label": "Starting at",
+     "default": "Starting at"
+    },
+    {
+     "type": "text",
+     "name": "t18",
+     "label": "3.75",
+     "default": "3.75"
+    },
+    {
+     "type": "text",
+     "name": "t19",
+     "label": "/mo*",
+     "default": "/mo*"
+    },
+    {
+     "type": "text",
+     "name": "t20",
+     "label": "$3.75/mo",
+     "default": "$3.75/mo"
+    },
+    {
+     "type": "text",
+     "name": "t21",
+     "label": "$10.75/mo",
+     "default": "$10.75/mo"
+    },
+    {
+     "type": "text",
+     "name": "t22",
+     "label": "By Now",
+     "default": "By Now"
+    },
+    {
+     "type": "text",
+     "name": "t23",
+     "label": "Websites",
+     "default": "Websites"
+    },
+    {
+     "type": "text",
+     "name": "t24",
+     "label": "1",
+     "default": "1"
+    },
+    {
+     "type": "text",
+     "name": "t25",
+     "label": "Unlimited",
+     "default": "Unlimited"
+    },
+    {
+     "type": "text",
+     "name": "t26",
+     "label": "Unlimited",
+     "default": "Unlimited"
+    },
+    {
+     "type": "text",
+     "name": "t27",
+     "label": "Disk storage",
+     "default": "Disk storage"
+    },
+    {
+     "type": "text",
+     "name": "t28",
+     "label": "Unlimited",
+     "default": "Unlimited"
+    },
+    {
+     "type": "text",
+     "name": "t29",
+     "label": "Unlimited",
+     "default": "Unlimited"
+    },
+    {
+     "type": "text",
+     "name": "t30",
+     "label": "Unlimited",
+     "default": "Unlimited"
+    },
+    {
+     "type": "text",
+     "name": "t31",
+     "label": "Bandwidth",
+     "default": "Bandwidth"
+    },
+    {
+     "type": "text",
+     "name": "t32",
+     "label": "Scaleable",
+     "default": "Scaleable"
+    },
+    {
+     "type": "text",
+     "name": "t33",
+     "label": "Scaleable",
+     "default": "Scaleable"
+    },
+    {
+     "type": "text",
+     "name": "t34",
+     "label": "Scaleable",
+     "default": "Scaleable"
+    },
+    {
+     "type": "text",
+     "name": "t35",
+     "label": "FTP users",
+     "default": "FTP users"
+    },
+    {
+     "type": "text",
+     "name": "t36",
+     "label": "6",
+     "default": "6"
+    },
+    {
+     "type": "text",
+     "name": "t37",
+     "label": "27",
+     "default": "27"
+    },
+    {
+     "type": "text",
+     "name": "t38",
+     "label": "Unlimited",
+     "default": "Unlimited"
+    },
+    {
+     "type": "text",
+     "name": "t39",
+     "label": "MySQL databases",
+     "default": "MySQL databases"
+    },
+    {
+     "type": "text",
+     "name": "t40",
+     "label": "10",
+     "default": "10"
+    },
+    {
+     "type": "text",
+     "name": "t41",
+     "label": "27",
+     "default": "27"
+    },
+    {
+     "type": "text",
+     "name": "t42",
+     "label": "Unlimited",
+     "default": "Unlimited"
+    },
+    {
+     "type": "text",
+     "name": "t43",
+     "label": "Free SSl certificate",
+     "default": "Free SSl certificate"
+    },
+    {
+     "type": "text",
+     "name": "t44",
+     "label": "Free Domain for the first year",
+     "default": "Free Domain for the first year"
+    }
+   ]
+  },
+  "testimonial": {
+   "label": "Testimonial",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Our Customers Love Us",
+     "default": "Our Customers Love Us"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "From 24/7 support that acts as your extended team to incredi…",
+     "default": "From 24/7 support that acts as your extended team to incredibly fast website performance"
+    },
+    {
+     "type": "textarea",
+     "name": "t3",
+     "label": "Excellent option for those looking for High-End WordPress Ho…",
+     "default": "Excellent option for those looking for High-End WordPress Hosting. I have been using Cloud ways."
+    },
+    {
+     "type": "image",
+     "name": "i4",
+     "label": "Image: author.png",
+     "default": "assets/images/testimonials/author.png"
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": "Jamie Knop",
+     "default": "Jamie Knop"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "Business Owner",
+     "default": "Business Owner"
+    },
+    {
+     "type": "textarea",
+     "name": "t7",
+     "label": "Excellent option for those looking for High-End WordPress Ho…",
+     "default": "Excellent option for those looking for High-End WordPress Hosting. I have been using Cloud ways."
+    },
+    {
+     "type": "image",
+     "name": "i8",
+     "label": "Image: author-2.png",
+     "default": "assets/images/testimonials/author-2.png"
+    },
+    {
+     "type": "text",
+     "name": "t9",
+     "label": "Jahed Khan",
+     "default": "Jahed Khan"
+    },
+    {
+     "type": "text",
+     "name": "t10",
+     "label": "Business Owner",
+     "default": "Business Owner"
+    },
+    {
+     "type": "textarea",
+     "name": "t11",
+     "label": "Excellent option for those looking for High-End WordPress Ho…",
+     "default": "Excellent option for those looking for High-End WordPress Hosting. I have been using Cloud ways."
+    },
+    {
+     "type": "image",
+     "name": "i12",
+     "label": "Image: author-3.png",
+     "default": "assets/images/testimonials/author-3.png"
+    },
+    {
+     "type": "text",
+     "name": "t13",
+     "label": "Samira Khan",
+     "default": "Samira Khan"
+    },
+    {
+     "type": "text",
+     "name": "t14",
+     "label": "Digital Marketer",
+     "default": "Digital Marketer"
+    },
+    {
+     "type": "textarea",
+     "name": "t15",
+     "label": "Excellent option for those looking for High-End WordPress Ho…",
+     "default": "Excellent option for those looking for High-End WordPress Hosting. I have been using Cloud ways."
+    },
+    {
+     "type": "image",
+     "name": "i16",
+     "label": "Image: author.png",
+     "default": "assets/images/testimonials/author.png"
+    },
+    {
+     "type": "text",
+     "name": "t17",
+     "label": "Jamie Knop",
+     "default": "Jamie Knop"
+    },
+    {
+     "type": "text",
+     "name": "t18",
+     "label": "Business Owner",
+     "default": "Business Owner"
+    }
+   ]
+  },
+  "faq": {
+   "label": "Faq",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Got questions? Well, we've got answers.",
+     "default": "Got questions? Well, we've got answers."
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "From 24/7 support that acts as your extended team to incredi…",
+     "default": "From 24/7 support that acts as your extended team to incredibly fast website performance"
+    },
+    {
+     "type": "image",
+     "name": "i3",
+     "label": "Image: faq.svg",
+     "default": "assets/images/faq/faq.svg"
+    },
+    {
+     "type": "image",
+     "name": "i4",
+     "label": "Image: faq__animated.svg",
+     "default": "assets/images/faq/faq__animated.svg"
+    },
+    {
+     "type": "text",
+     "name": "t5",
+     "label": "domain",
+     "default": "domain"
+    },
+    {
+     "type": "text",
+     "name": "t6",
+     "label": "hosting",
+     "default": "hosting"
+    },
+    {
+     "type": "text",
+     "name": "t7",
+     "label": "Why buy a domain name from hostie?",
+     "default": "Why buy a domain name from hostie?"
+    },
+    {
+     "type": "textarea",
+     "name": "t8",
+     "label": "Above all else, we strive to deliver outstanding customer ex…",
+     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from hostie, we guarantee it will be handed over."
+    },
+    {
+     "type": "text",
+     "name": "t9",
+     "label": "How does domain registration work?",
+     "default": "How does domain registration work?"
+    },
+    {
+     "type": "textarea",
+     "name": "t10",
+     "label": "Above all else, we strive to deliver outstanding customer ex…",
+     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from hostie, we guarantee it will be handed over."
+    },
+    {
+     "type": "text",
+     "name": "t11",
+     "label": "Why is domain name registration required?",
+     "default": "Why is domain name registration required?"
+    },
+    {
+     "type": "textarea",
+     "name": "t12",
+     "label": "Above all else, we strive to deliver outstanding customer ex…",
+     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from hostie, we guarantee it will be handed over."
+    },
+    {
+     "type": "text",
+     "name": "t13",
+     "label": "Why is domain name registration required?",
+     "default": "Why is domain name registration required?"
+    },
+    {
+     "type": "textarea",
+     "name": "t14",
+     "label": "Above all else, we strive to deliver outstanding customer ex…",
+     "default": "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from hostie, we guarantee it will be handed over."
+    }
+   ]
+  },
+  "cta_area": {
+   "label": "Cta Area",
+   "fields": [
+    {
+     "type": "text",
+     "name": "t1",
+     "label": "Experience the Hostie Hosting Difference Today!",
+     "default": "Experience the Hostie Hosting Difference Today!"
+    },
+    {
+     "type": "textarea",
+     "name": "t2",
+     "label": "Above all else, we strive deliver outstanding customer exper…",
+     "default": "Above all else, we strive deliver outstanding customer experiences When you buy a domain name from."
+    },
+    {
+     "type": "text",
+     "name": "t3",
+     "label": "get started",
+     "default": "get started"
+    },
+    {
+     "type": "image",
+     "name": "i4",
+     "label": "Image: cta__hosting.svg",
+     "default": "assets/images/cta/cta__hosting.svg"
+    },
+    {
+     "type": "image",
+     "name": "i5",
+     "label": "Image: cta__person.svg",
+     "default": "assets/images/cta/cta__person.svg"
+    }
+   ]
+  }
+ }
+}

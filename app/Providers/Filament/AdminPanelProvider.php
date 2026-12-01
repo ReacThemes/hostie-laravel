@@ -43,6 +43,7 @@ class AdminPanelProvider extends PanelProvider
             ->navigationGroups([
                 NavigationGroup::make('Menus')->icon('heroicon-o-bars-3-bottom-left'),
                 NavigationGroup::make('Content')->icon('heroicon-o-pencil-square'),
+                NavigationGroup::make('Home Pages')->icon('heroicon-o-home')->collapsed(),
                 NavigationGroup::make('Blog')->icon('heroicon-o-newspaper'),
                 NavigationGroup::make('Inbox')->icon('heroicon-o-inbox'),
                 NavigationGroup::make('Pages')->icon('heroicon-o-document-duplicate')->collapsed(),

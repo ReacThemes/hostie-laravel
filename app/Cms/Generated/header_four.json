@@ -1,0 +1,52 @@
+{
+ "label": "Header 4",
+ "group": "Other Layouts",
+ "sections": {
+  "for_logo": {
+   "label": "For Logo",
+   "fields": [
+    {
+     "type": "url",
+     "name": "l1",
+     "label": "Link: /",
+     "default": "/"
+    },
+    {
+     "type": "image",
+     "name": "i2",
+     "label": "Image: logo-5.svg",
+     "default": "assets/images/logo/logo-5.svg"
+    }
+   ]
+  },
+  "for_header_right": {
+   "label": "For Header Right",
+   "fields": [
+    {
+     "type": "url",
+     "name": "l1",
+     "label": "Link: /sing-in",
+     "default": "/sing-in"
+    },
+    {
+     "type": "text",
+     "name": "t2",
+     "label": "Login",
+     "default": "Login"
+    },
+    {
+     "type": "url",
+     "name": "l3",
+     "label": "Link: /sing-up",
+     "default": "/sing-up"
+    },
+    {
+     "type": "text",
+     "name": "t4",
+     "label": "Get Started",
+     "default": "Get Started"
+    }
+   ]
+  }
+ }
+}
