@@ -8,9 +8,7 @@ use Illuminate\Mail\Mailables\Envelope;
 
 class ContactAutoReply extends Mailable
 {
-    public function __construct(public string $body, public string $subjectLine = 'We received your message')
-    {
-    }
+    public function __construct(public string $body, public string $subjectLine = 'We received your message') {}
 
     public function envelope(): Envelope
     {

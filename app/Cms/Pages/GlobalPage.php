@@ -111,7 +111,7 @@ class GlobalPage
                     F::textarea('address', 'Address (one line per row)', "1811 Silverside Rd, Wilmington\nDE 19810, USA"),
                     F::text('phone_label', 'Phone (display)', '+806 (000) 88 99'),
                     F::text('phone_link', 'Phone (dial number)', '8060008899'),
-                    F::text('email', 'Email', 'info@hostie.com'),
+                    F::text('email', 'Email', 'info@example.com'),
 
                     F::text('col1_title', 'Column 1 title', 'Company'),
                     F::repeater('col1_links', 'Column 1 links', [

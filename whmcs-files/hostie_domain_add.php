@@ -1,4 +1,7 @@
 <?php
+
+use WHMCS\Config\Setting;
+
 /**
  * Hostie: add a domain registration straight to the WHMCS cart.
  *
@@ -11,21 +14,21 @@
  * WHMCS domain search for that name instead.
  */
 
-require __DIR__ . '/init.php';
+require __DIR__.'/init.php';
 
 $domain = strtolower(trim((string) ($_GET['domain'] ?? '')));
 $valid = strlen($domain) <= 100
     && preg_match('/^[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?(?:\.[a-z]{2,24}){1,2}$/', $domain);
 
-$base = rtrim((string) \WHMCS\Config\Setting::getValue('SystemURL'), '/');
-$search = $base . '/cart.php?a=add&domain=register&query=' . rawurlencode($domain);
-if (!$valid) {
-    header('Location: ' . $base . '/cart.php?a=add&domain=register', true, 302);
+$base = rtrim((string) Setting::getValue('SystemURL'), '/');
+$search = $base.'/cart.php?a=add&domain=register&query='.rawurlencode($domain);
+if (! $valid) {
+    header('Location: '.$base.'/cart.php?a=add&domain=register', true, 302);
     exit;
 }
 
 $token = generate_token('plain');
-$company = (string) \WHMCS\Config\Setting::getValue('CompanyName');
+$company = (string) Setting::getValue('CompanyName');
 $e = fn ($s) => htmlspecialchars((string) $s, ENT_QUOTES, 'UTF-8');
 $json = fn ($s) => json_encode((string) $s, JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT | JSON_UNESCAPED_SLASHES);
 

@@ -2,17 +2,20 @@
 
 namespace App\Providers\Filament;
 
+use App\Filament\Widgets\LatestMessages;
+use App\Filament\Widgets\QuickLinks;
+use App\Filament\Widgets\SiteStats;
 use Filament\Http\Middleware\Authenticate;
 use Filament\Http\Middleware\AuthenticateSession;
 use Filament\Http\Middleware\DisableBladeIconComponents;
 use Filament\Http\Middleware\DispatchServingFilamentEvent;
-use Filament\Pages\Dashboard;
 use Filament\Navigation\NavigationGroup;
+use Filament\Pages\Dashboard;
 use Filament\Panel;
-use Filament\View\PanelsRenderHook;
-use Filament\Support\Enums\Width;
 use Filament\PanelProvider;
 use Filament\Support\Colors\Color;
+use Filament\Support\Enums\Width;
+use Filament\View\PanelsRenderHook;
 use Illuminate\Cookie\Middleware\AddQueuedCookiesToResponse;
 use Illuminate\Cookie\Middleware\EncryptCookies;
 use Illuminate\Foundation\Http\Middleware\PreventRequestForgery;
@@ -60,9 +63,9 @@ class AdminPanelProvider extends PanelProvider
             ])
             ->discoverWidgets(in: app_path('Filament/Widgets'), for: 'App\Filament\Widgets')
             ->widgets([
-                \App\Filament\Widgets\SiteStats::class,
-                \App\Filament\Widgets\QuickLinks::class,
-                \App\Filament\Widgets\LatestMessages::class,
+                SiteStats::class,
+                QuickLinks::class,
+                LatestMessages::class,
             ])
             ->middleware([
                 EncryptCookies::class,

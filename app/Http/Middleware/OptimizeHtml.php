@@ -49,7 +49,7 @@ class OptimizeHtml
                 : preg_replace('/<img\b/i', '<img loading="lazy" decoding="async"', $m[0], 1);
         }, $part);
 
-        $html = $cut === false ? $this->lazyAfter($html, self::EAGER_IMAGES) : $menuLazy($head) . $lazy($rest);
+        $html = $cut === false ? $this->lazyAfter($html, self::EAGER_IMAGES) : $menuLazy($head).$lazy($rest);
 
         // Hero text must not wait for JavaScript: drop its scroll-in animation (the rest of the page keeps it).
         $h1 = stripos($html, '<h1');
@@ -59,7 +59,7 @@ class OptimizeHtml
             $start = max(0, $h1 - 1500);
             $hero = substr($html, $start, $end - $start);
             $hero = preg_replace('/\sdata-sal(?:-delay|-duration|-easing)?="[^"]*"/i', '', $hero) ?? $hero;
-            $html = substr($html, 0, $start) . $hero . substr($html, $end);
+            $html = substr($html, 0, $start).$hero.substr($html, $end);
         }
 
         // The big hero picture on inner pages is usually the LCP element: fetch it first.
@@ -111,7 +111,7 @@ class OptimizeHtml
                 return $all; // the image alt is the accessible name
             }
 
-            return '<a aria-label="' . e($this->linkLabel($attrs, $inner)) . '"' . $attrs . '>' . $inner . '</a>';
+            return '<a aria-label="'.e($this->linkLabel($attrs, $inner)).'"'.$attrs.'>'.$inner.'</a>';
         }, $html);
 
         // Icon-only buttons (newsletter submit etc.)
@@ -122,9 +122,9 @@ class OptimizeHtml
                 || preg_match('/<img\b[^>]*\balt\s*=\s*"[^"]+"/i', $inner)) {
                 return $all;
             }
-            $label = preg_match('/\bnewsletter|subscribe/i', $attrs . $inner) ? 'Subscribe' : 'Submit';
+            $label = preg_match('/\bnewsletter|subscribe/i', $attrs.$inner) ? 'Subscribe' : 'Submit';
 
-            return '<button aria-label="' . $label . '"' . $attrs . '>' . $inner . '</button>';
+            return '<button aria-label="'.$label.'"'.$attrs.'>'.$inner.'</button>';
         }, $html);
 
         // Bootstrap tooltips on plain <span>/<i>: give them a valid role + name.
@@ -136,7 +136,7 @@ class OptimizeHtml
             $attrs = preg_replace('/\saria-label\s*=\s*"[^"]*"/i', '', $attrs);
             $name = preg_match('/\b(?:title|data-bs-original-title)\s*=\s*"([^"]*)"/i', $attrs, $t) ? $t[1] : 'More info';
 
-            return '<' . $tag . ' role="img" aria-label="' . $name . '"' . $attrs . '>';
+            return '<'.$tag.' role="img" aria-label="'.$name.'"'.$attrs.'>';
         }, $html);
 
         // Iframes without a title
@@ -146,7 +146,7 @@ class OptimizeHtml
             }
             $title = stripos($m[1], 'maps') !== false ? 'Map' : (stripos($m[1], 'youtube') !== false ? 'Video' : 'Embedded content');
 
-            return '<iframe title="' . $title . '"' . $m[1] . '>';
+            return '<iframe title="'.$title.'"'.$m[1].'>';
         }, $html);
 
         // Selects without any label
@@ -156,7 +156,7 @@ class OptimizeHtml
             }
             $name = preg_match('/\bname\s*=\s*"([^"\[\]]+)/i', $m[1], $n) ? ucwords(str_replace(['_', '-'], ' ', $n[1])) : 'Select option';
 
-            return '<select aria-label="' . e($name) . '"' . $m[1] . '>';
+            return '<select aria-label="'.e($name).'"'.$m[1].'>';
         }, $html);
 
         return $html;

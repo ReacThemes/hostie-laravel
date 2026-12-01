@@ -12,7 +12,7 @@
 
                     <div class="contact-method">
                         <a href="tel:8060008899"><span><i class="fa-regular fa-phone"></i></span>{{ cms('footer_three.top.t5') }}</a>
-                        <a href="mailto:info@hostie.com"><span><i class="fa-light fa-envelope"></i></span>{{ cms('footer_three.top.t6') }}</a>
+                        <a href="mailto:{{ cms('global.footer.email') }}"><span><i class="fa-light fa-envelope"></i></span>{{ cms('footer_three.top.t6') }}</a>
                     </div>
                 </div>
             </div>

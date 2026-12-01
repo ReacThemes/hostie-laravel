@@ -20,7 +20,9 @@ class UsersTable
                 TextColumn::make('email')->searchable()->copyable(),
                 TextColumn::make('role')->badge()
                     ->formatStateUsing(fn (string $state) => User::ROLES[$state] ?? $state)
-                    ->color(fn (string $state) => match ($state) { 'admin' => 'danger', 'editor' => 'info', default => 'gray' }),
+                    ->color(fn (string $state) => match ($state) {
+                        'admin' => 'danger', 'editor' => 'info', default => 'gray'
+                    }),
                 TextColumn::make('created_at')->label('Added')->date('d M Y')->sortable(),
             ])
             ->defaultSort('created_at')

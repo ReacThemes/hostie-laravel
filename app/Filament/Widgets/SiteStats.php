@@ -38,7 +38,7 @@ class SiteStats extends StatsOverviewWidget
         }
         if ($user?->canManage('blog')) {
             $stats[] = Stat::make('Published posts', Post::published()->count())
-                ->description(Post::where('status', 'draft')->count() . ' drafts')
+                ->description(Post::where('status', 'draft')->count().' drafts')
                 ->descriptionIcon('heroicon-m-newspaper')
                 ->url(PostResource::getUrl());
         }

@@ -23,7 +23,7 @@ class UserForm
                 Select::make('role')->required()->native(false)->options(User::ROLES)->default('editor')->live()
                     ->helperText('Choose what this person is allowed to do.'),
                 Placeholder::make('role_help')->hiddenLabel()->content(fn ($get) => new HtmlString(
-                    '<div style="font-size:13px;opacity:.75">' . e(User::ROLE_HELP[$get('role')] ?? '') . '</div>'
+                    '<div style="font-size:13px;opacity:.75">'.e(User::ROLE_HELP[$get('role')] ?? '').'</div>'
                 )),
             ])->columns(2),
 

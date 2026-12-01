@@ -8,7 +8,7 @@ if (! function_exists('asset_v')) {
     {
         $file = public_path($path);
 
-        return asset($path) . (is_file($file) ? '?v=' . filemtime($file) : '');
+        return asset($path).(is_file($file) ? '?v='.filemtime($file) : '');
     }
 }
 

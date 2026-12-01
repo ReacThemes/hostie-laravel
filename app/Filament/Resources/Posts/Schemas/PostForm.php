@@ -34,7 +34,7 @@ class PostForm
             ->formatStateUsing(fn ($state) => str_starts_with((string) $state, 'assets/') ? null : $state)
             ->dehydrateStateUsing(fn ($state, ?Model $record) => filled($state) ? $state : $record?->getAttribute($name))
             ->helperText(fn (?Model $record) => $record && str_starts_with((string) $record->getAttribute($name), 'assets/')
-                ? 'Currently using the template image: ' . basename($record->getAttribute($name)) . '. Upload to replace it.'
+                ? 'Currently using the template image: '.basename($record->getAttribute($name)).'. Upload to replace it.'
                 : 'JPG, PNG, WebP or GIF, up to 4 MB.');
     }
 

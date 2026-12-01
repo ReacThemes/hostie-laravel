@@ -30,13 +30,13 @@ class ContentSeeder extends Seeder
             'Lorem ipsum dolor sit amet, consectetur adipisicing elit. Qui facere architecto obcaecati quam temporibus aut sunt, perferendis mollitia nisi, vel hic nostrum? Numquam eos autem vel rem minima sint natus, voluptatem voluptatum quia nulla fugiat reprehenderit porro, harum fuga? Neque explicabo voluptatem expedita consectetur in, sunt nisi non id doloremque.',
         ];
 
-        return '<p>' . $p[0] . '</p>'
-            . '<p>' . $p[1] . '</p>'
-            . '<blockquote><p>' . $p[2] . '</p></blockquote>'
-            . '<h3>Building smart business solution for you</h3>'
-            . '<p>' . $p[3] . '</p>'
-            . '<ul><li>How will activities traditional manufacturing</li><li>All these digital and projects aim to enhance</li><li>I monitor my software that takes screenshots</li><li>Laoreet dolore niacin sodium glutimate</li><li>Minim veniam sodium glutimate nostrud</li></ul>'
-            . '<p>' . $p[4] . '</p>';
+        return '<p>'.$p[0].'</p>'
+            .'<p>'.$p[1].'</p>'
+            .'<blockquote><p>'.$p[2].'</p></blockquote>'
+            .'<h3>Building smart business solution for you</h3>'
+            .'<p>'.$p[3].'</p>'
+            .'<ul><li>How will activities traditional manufacturing</li><li>All these digital and projects aim to enhance</li><li>I monitor my software that takes screenshots</li><li>Laoreet dolore niacin sodium glutimate</li><li>Minim veniam sodium glutimate nostrud</li></ul>'
+            .'<p>'.$p[4].'</p>';
     }
 
     private function posts(): void
@@ -67,9 +67,9 @@ class ContentSeeder extends Seeder
             [$name, $role, $avatar] = $authors[$i % count($authors)];
             Post::create([
                 'title' => $title,
-                'excerpt' => 'Cloudways is excited to announce the addition 16 new data centers Consisting of ' . strtolower($category) . ' improvements.',
+                'excerpt' => 'Cloudways is excited to announce the addition 16 new data centers Consisting of '.strtolower($category).' improvements.',
                 'content' => $this->body(),
-                'image' => 'assets/images/blog/' . $image,
+                'image' => 'assets/images/blog/'.$image,
                 'category' => $category,
                 'tags' => $tags,
                 'author_name' => $name,
@@ -89,7 +89,7 @@ class ContentSeeder extends Seeder
             'title' => 'Terms of Use',
             'slug' => 'terms-of-use',
             'subtitle' => 'The rules for using our website and services.',
-            'content' => $notice . '<h3>1. Using our services</h3><p>Describe how customers may use your services.</p><h3>2. Payments and refunds</h3><p>Describe your billing and refund policy.</p>',
+            'content' => $notice.'<h3>1. Using our services</h3><p>Describe how customers may use your services.</p><h3>2. Payments and refunds</h3><p>Describe your billing and refund policy.</p>',
             'status' => 'published',
         ]);
 
@@ -97,7 +97,7 @@ class ContentSeeder extends Seeder
             'title' => 'Privacy Policy',
             'slug' => 'privacy-policy',
             'subtitle' => 'How we collect and use your information.',
-            'content' => $notice . '<h3>Information we collect</h3><p>Describe the data you collect.</p><h3>How we use it</h3><p>Describe how you use and protect it.</p>',
+            'content' => $notice.'<h3>Information we collect</h3><p>Describe the data you collect.</p><h3>How we use it</h3><p>Describe how you use and protect it.</p>',
             'status' => 'published',
         ]);
     }

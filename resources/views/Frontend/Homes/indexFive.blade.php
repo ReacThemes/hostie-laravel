@@ -136,7 +136,8 @@
                     </div>
                     <div class="col-lg-6 col-xl-7 col-md-10">
                         <div class="rts-hero__content">
-                            <form action="https://hostie-whmcs.themewant.com/cart.php">
+                            @php $wf = whmcs_search_form(); @endphp
+                            <form action="{{ $wf['action'] }}" target="{{ $wf['target'] }}">
                                 <div class="rts-hero__form-area">
                                     <input type="hidden" name="domain" value="register">
                                     <input type="hidden" name="a" value="add">

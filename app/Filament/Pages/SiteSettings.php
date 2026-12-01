@@ -47,7 +47,7 @@ class SiteSettings extends CmsPage
                         ->title($log ? 'Written to the log only' : 'Test email sent')
                         ->body($log
                             ? 'The site is still in "log" mode, so nothing was really emailed. Turn on "Use these email settings" in the Email Server tab.'
-                            : 'Sent to ' . $data['to'] . '. Check the inbox (and spam folder).')
+                            : 'Sent to '.$data['to'].'. Check the inbox (and spam folder).')
                         ->{$log ? 'warning' : 'success'}()
                         ->send();
                 }),

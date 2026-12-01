@@ -271,7 +271,8 @@
                 <div class="col-12">
                     <div class="rts-domain-finder__content domain-finder-bg">
                         <h3 data-sal="slide-down" data-sal-delay="300" data-sal-duration="800">{{ cms('homeOne.search_domain.t1') }}</h3>
-                        <form action="https://hostie-whmcs.themewant.com/cart.php" class="domain-checker" data-sal="slide-down" data-sal-delay="400" data-sal-duration="800">
+                        @php $wf = whmcs_search_form(); @endphp
+                        <form action="{{ $wf['action'] }}" target="{{ $wf['target'] }}" class="domain-checker" data-sal="slide-down" data-sal-delay="400" data-sal-duration="800">
                             <input type="text" id="domain-name" name="query" placeholder="{{ cms('homeOne.search_domain.t2') }}" required>
                             <input type="hidden" name="domain" value="register">
                             <input type="hidden" name="a" value="add">

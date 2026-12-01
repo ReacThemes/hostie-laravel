@@ -14,7 +14,7 @@ class MailTest extends Command
 
     public function handle(): int
     {
-        $this->line('Mailer: ' . config('mail.default') . '  |  From: ' . config('mail.from.address'));
+        $this->line('Mailer: '.config('mail.default').'  |  From: '.config('mail.from.address'));
 
         if (config('mail.default') === 'log') {
             $this->warn('MAIL_MAILER is "log": nothing is really sent, the email is only written to storage/logs/laravel.log.');
@@ -25,12 +25,12 @@ class MailTest extends Command
                 $m->to($this->argument('to'))->subject('Website mail test');
             });
         } catch (Throwable $e) {
-            $this->error('Sending failed: ' . $e->getMessage());
+            $this->error('Sending failed: '.$e->getMessage());
 
             return self::FAILURE;
         }
 
-        $this->info('Test email handed to the mail server for ' . $this->argument('to'));
+        $this->info('Test email handed to the mail server for '.$this->argument('to'));
 
         return self::SUCCESS;
     }

@@ -6,6 +6,7 @@ use App\Cms\Cms;
 use Filament\Actions\Action;
 use Filament\Forms\Components\FileUpload;
 use Filament\Forms\Components\Hidden;
+use Filament\Forms\Components\Placeholder;
 use Filament\Forms\Components\Repeater;
 use Filament\Forms\Components\Select;
 use Filament\Forms\Components\Textarea;
@@ -17,12 +18,13 @@ use Filament\Schemas\Components\Actions;
 use Filament\Schemas\Components\EmbeddedSchema;
 use Filament\Schemas\Components\Form;
 use Filament\Schemas\Components\Section;
-use Filament\Schemas\Components\Utilities\Get;
 use Filament\Schemas\Components\Tabs;
 use Filament\Schemas\Components\Tabs\Tab;
+use Filament\Schemas\Components\Utilities\Get;
 use Filament\Schemas\Schema;
-use Filament\Forms\Components\Placeholder;
+use Illuminate\Support\Facades\Crypt;
 use Illuminate\Support\HtmlString;
+use Illuminate\Support\Str;
 
 /**
  * Generic admin editor for any page registered in App\Cms\Cms::PAGES.
@@ -95,7 +97,7 @@ abstract class CmsPage extends Page
                 ->statePath($key)
                 ->schema(array_merge(
                     filled($section['description'] ?? '')
-                        ? [Placeholder::make('desc_' . $key)->hiddenLabel()->content($section['description'])]
+                        ? [Placeholder::make('desc_'.$key)->hiddenLabel()->content($section['description'])]
                         : [],
                     self::components($section['fields'])
                 ));
@@ -140,8 +142,8 @@ abstract class CmsPage extends Page
         $out = [];
         foreach ($fields as $f) {
             if (($f['type'] ?? '') === 'heading') {
-                $out[] = Placeholder::make('h_' . md5($f['title']))->hiddenLabel()
-                    ->content(new HtmlString('<div style="font-size:1.35rem;font-weight:800;letter-spacing:-.01em">' . e($f['title']) . '</div>'));
+                $out[] = Placeholder::make('h_'.md5($f['title']))->hiddenLabel()
+                    ->content(new HtmlString('<div style="font-size:1.35rem;font-weight:800;letter-spacing:-.01em">'.e($f['title']).'</div>'));
 
                 continue;
             }
@@ -155,7 +157,7 @@ abstract class CmsPage extends Page
                 continue;
             }
             if (($f['type'] ?? '') === 'tabs') {
-                $out[] = Tabs::make('tabs_' . md5(json_encode(array_column($f['tabs'], 'label'))))
+                $out[] = Tabs::make('tabs_'.md5(json_encode(array_column($f['tabs'], 'label'))))
                     ->tabs(array_map(
                         fn ($t) => Tab::make($t['label'])->schema(self::components($t['fields'])),
                         $f['tabs']
@@ -217,13 +219,13 @@ abstract class CmsPage extends Page
                     ->hiddenLabel()
                     ->content(fn (Get $get): HtmlString => new HtmlString(
                         $get($name)
-                            ? '<img src="' . e(Cms::image($get($name))) . '" style="max-height:70px;max-width:220px;background:#eee;border-radius:6px;padding:4px">'
+                            ? '<img src="'.e(Cms::image($get($name))).'" style="max-height:70px;max-width:220px;background:#eee;border-radius:6px;padding:4px">'
                             : '<em>No image</em>'
                     )),
                 FileUpload::make("{$name}__upload")
                     ->label('Upload new image')
                     ->image()
-                    ->acceptedFileTypes(['image/jpeg', 'image/png', 'image/webp', 'image/gif', 'image/svg+xml'])
+                    ->acceptedFileTypes(['image/jpeg', 'image/png', 'image/webp', 'image/gif'])
                     ->maxSize(4096)
                     ->disk('public')
                     ->directory('cms')
@@ -236,7 +238,7 @@ abstract class CmsPage extends Page
     {
         foreach (['title', 'name', 'label', 'text', 'quote', 'author'] as $k) {
             if (! empty($state[$k]) && is_string($state[$k])) {
-                return \Illuminate\Support\Str::limit(strip_tags($state[$k]), 60);
+                return Str::limit(strip_tags($state[$k]), 60);
             }
         }
 
@@ -254,7 +256,7 @@ abstract class CmsPage extends Page
             if ($f['type'] === 'password') {
                 // encrypt a newly typed password, otherwise keep the one already stored
                 $value = filled($values[$name] ?? null)
-                    ? \Illuminate\Support\Facades\Crypt::encryptString($values[$name])
+                    ? Crypt::encryptString($values[$name])
                     : ($existing[$name] ?? '');
             } elseif ($f['type'] === 'image') {
                 $upload = $values["{$name}__upload"] ?? null;

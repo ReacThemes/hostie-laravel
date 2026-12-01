@@ -1,20 +1,20 @@
 <?php
 
-use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\FrontendController\BlogController;
 use App\Http\Controllers\FrontendController\ContactController;
-use App\Http\Controllers\FrontendController\NewsletterController;
 use App\Http\Controllers\FrontendController\CustomPageController;
-use App\Http\Controllers\FrontendController\HomeController;
-use App\Http\Controllers\FrontendController\PageController;
-use App\Http\Controllers\FrontendController\HostingPageController;
 use App\Http\Controllers\FrontendController\DomainPageController;
+use App\Http\Controllers\FrontendController\HomeController;
+use App\Http\Controllers\FrontendController\HostingPageController;
+use App\Http\Controllers\FrontendController\NewsletterController;
+use App\Http\Controllers\FrontendController\PageController;
+use Illuminate\Support\Facades\Route;
 
-//******************//
+// ******************//
 /**
  *    Frontend
  */
-//******************// 
+// ******************//
 // All Index Pages Routing
 Route::get('/', [HomeController::class, 'index'])->name('home');
 
@@ -74,16 +74,14 @@ Route::controller(PageController::class)->group(function () {
     Route::get('error', 'errorPage')->name('errorPage');
 });
 
-
-
-//******************//
+// ******************//
 /**
  *    Customer accounts live in WHMCS: these old URLs just forward there.
  */
-//******************//
+// ******************//
 $toWhmcs = function (string $key, string $default) {
     return function () use ($key, $default) {
-        $url = whmcs_url(cms('global.whmcs.' . $key) ?: $default);
+        $url = whmcs_url(cms('global.whmcs.'.$key) ?: $default);
 
         return $url === '#' ? redirect()->route('home') : redirect()->away($url);
     };
@@ -93,11 +91,11 @@ Route::get('sing-up', $toWhmcs('register_path', 'register.php'))->name('signUp')
 Route::get('forgot-password', $toWhmcs('reset_path', 'pwreset.php'))->name('password.request');
 Route::redirect('login', '/admin/login')->name('login');
 
-//******************//
+// ******************//
 /**
  *    Blog, contact, custom pages
  */
-//******************//
+// ******************//
 Route::get('blog', [BlogController::class, 'index'])->name('blog');
 Route::get('blog-grid', [BlogController::class, 'grid'])->name('blogGrid');
 Route::get('blog-list', [BlogController::class, 'list'])->name('blogList');

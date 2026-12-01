@@ -43,7 +43,8 @@
                     <h1 data-sal="slide-down" data-sal-delay="100" data-sal-duration="800">{{ cms('homeFour.domain_checker.t1') }}
                     </h1>
                     <p class="description" data-sal="slide-down" data-sal-delay="100" data-sal-duration="800">{{ cms('homeFour.domain_checker.t2') }}</p>
-                    <form action="https://hostie-whmcs.themewant.com/cart.php">
+                    @php $wf = whmcs_search_form(); @endphp
+                    <form action="{{ $wf['action'] }}" target="{{ $wf['target'] }}">
                         <div class="rts-hero__form-area">
                             <input type="hidden" name="domain" value="register">
                             <input type="hidden" name="a" value="add">

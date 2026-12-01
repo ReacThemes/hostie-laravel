@@ -49,6 +49,6 @@ class ContactController extends Controller
             report($e);
         }
 
-        return redirect(url()->previous() . '#send-message')->with('contact_status', $settings['success_message']);
+        return redirect($this->previousUrl(route('contact')).'#send-message')->with('contact_status', $settings['success_message']);
     }
 }

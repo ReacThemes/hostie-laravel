@@ -3,7 +3,6 @@
 namespace App\Filament\Resources\ContactMessages\Tables;
 
 use App\Models\ContactMessage;
-use Filament\Actions\Action;
 use Filament\Actions\BulkAction;
 use Filament\Actions\BulkActionGroup;
 use Filament\Actions\DeleteAction;

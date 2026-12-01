@@ -2,6 +2,7 @@
 
 namespace App\Filament\Resources\ContactMessages\Schemas;
 
+use Filament\Actions\Action;
 use Filament\Forms\Components\Textarea;
 use Filament\Forms\Components\TextInput;
 use Filament\Schemas\Components\Section;
@@ -15,7 +16,7 @@ class ContactMessageForm
             Section::make('Message')->schema([
                 TextInput::make('name')->disabled(),
                 TextInput::make('email')->disabled()->suffixAction(
-                    \Filament\Actions\Action::make('reply')->icon('heroicon-o-envelope')->url(fn ($record) => 'mailto:' . $record?->email)
+                    Action::make('reply')->icon('heroicon-o-envelope')->url(fn ($record) => 'mailto:'.$record?->email)
                 ),
                 TextInput::make('phone')->disabled(),
                 TextInput::make('country')->disabled(),

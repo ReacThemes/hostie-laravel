@@ -27,7 +27,7 @@ class BlogController extends Controller
             $query->whereJsonContains('tags', $tag);
         }
         if ($s = $request->string('s')->trim()->value()) {
-            $like = '%' . addcslashes($s, '%_\\') . '%';
+            $like = '%'.addcslashes($s, '%_\\').'%';
             $query->where(fn ($q) => $q->where('title', 'like', $like)->orWhere('excerpt', 'like', $like)->orWhere('content', 'like', $like));
         }
 

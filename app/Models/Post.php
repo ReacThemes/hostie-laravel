@@ -29,7 +29,7 @@ class Post extends Model
             $base = $post->slug = Str::slug($post->slug);
             $i = 2;
             while (static::where('slug', $post->slug)->where('id', '!=', $post->id ?? 0)->exists()) {
-                $post->slug = $base . '-' . $i++;
+                $post->slug = $base.'-'.$i++;
             }
             if ($post->status === 'published' && ! $post->published_at) {
                 $post->published_at = now();

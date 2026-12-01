@@ -54,6 +54,7 @@
                     <p>{{ $f['newsletter_text'] }}</p>
                     <form action="{{ route('newsletter.subscribe') }}" method="POST" id="newsletter" class="newsletter">
                         @csrf
+                        <div style="position:absolute;left:-9999px;top:-9999px" aria-hidden="true"><input type="text" name="website" tabindex="-1" autocomplete="off"></div>
                         @if (session('newsletter_status'))<p style="color:#1e6b34;font-size:14px;margin-bottom:8px">{{ session('newsletter_status') }}</p>@endif
                         @if ($errors->newsletter->any())<p style="color:#b3261e;font-size:14px;margin-bottom:8px">{{ $errors->newsletter->first() }}</p>@endif
                         <input type="email" name="email" placeholder="{{ $f['newsletter_placeholder'] }}" required>

@@ -130,7 +130,7 @@ class Cms
         }
 
         // asset() follows the host the visitor is actually on, so uploads work on any domain/port.
-        return asset('storage/' . ltrim($path, '/'));
+        return asset('storage/'.ltrim($path, '/'));
     }
 
     /**
@@ -145,7 +145,7 @@ class Cms
         }
 
         $disk = storage_path('app/public');
-        $thumb = 'thumbs/' . md5($path) . '-' . $maxWidth . '.webp';
+        $thumb = 'thumbs/'.md5($path).'-'.$maxWidth.'.webp';
         if (is_file("$disk/$thumb")) {
             return filesize("$disk/$thumb") > 0 ? $thumb : $path; // an empty file means "keep the original"
         }
@@ -203,7 +203,7 @@ class Cms
             return '#';
         }
 
-        return rtrim($base, '/') . ($path !== '' ? '/' . ltrim($path, '/') : '');
+        return rtrim($base, '/').($path !== '' ? '/'.ltrim($path, '/') : '');
     }
 
     /** Resolve a link: absolute, anchor, mailto/tel stay as-is, paths become site URLs. */
@@ -218,6 +218,9 @@ class Cms
         }
         if (preg_match('#^(https?:|mailto:|tel:|//|\#)#i', $url)) {
             return $url;
+        }
+        if (preg_match('#^[a-z][a-z0-9+.\-]*:#i', $url)) {
+            return '#'; // javascript:, data: and other schemes are never allowed in links
         }
 
         return url($url);

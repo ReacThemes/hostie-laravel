@@ -19,7 +19,7 @@ class CustomPagesTable
         return $table
             ->columns([
                 TextColumn::make('title')->searchable()->weight('bold'),
-                TextColumn::make('slug')->formatStateUsing(fn ($state) => '/' . $state),
+                TextColumn::make('slug')->formatStateUsing(fn ($state) => '/'.$state),
                 TextColumn::make('status')->badge()->color(fn (string $state) => $state === 'published' ? 'success' : 'gray'),
                 IconColumn::make('show_in_menu')->label('In menu')->boolean(),
                 TextColumn::make('updated_at')->since()->sortable(),

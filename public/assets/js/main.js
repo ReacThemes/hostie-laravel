@@ -514,7 +514,7 @@
       });
     });
   } catch (error) {
-    console.log('Feature show hide js code not working this page')
+    // this page has no feature list
   }
 
   // HOSTING PACKAGE CARDS: clicking a card selects it; the selected card stays highlighted (one per table)

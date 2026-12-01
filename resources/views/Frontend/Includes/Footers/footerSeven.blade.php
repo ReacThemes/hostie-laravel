@@ -12,7 +12,7 @@
 
                     <div class="contact-method">
                         <a href="tell:121"><span><i class="fa-regular fa-phone"></i></span>{{ cms('footer_seven.top.t5') }}</a>
-                        <a href="mailto:contact@reactheme.com"><span><i class="fa-light fa-envelope"></i></span>{{ cms('footer_seven.top.t6') }}</a>
+                        <a href="mailto:{{ cms('global.footer.email') }}"><span><i class="fa-light fa-envelope"></i></span>{{ cms('footer_seven.top.t6') }}</a>
                     </div>
                 </div>
             </div>

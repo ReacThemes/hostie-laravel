@@ -3,6 +3,7 @@
 namespace Database\Seeders;
 
 use App\Cms\Cms;
+use App\Models\CmsSection;
 use Illuminate\Database\Seeder;
 
 class CmsSeeder extends Seeder
@@ -13,7 +14,7 @@ class CmsSeeder extends Seeder
         foreach (Cms::pages() as $page) {
             foreach (array_keys(Cms::definition($page)['sections']) as $section) {
                 // Never overwrite something an admin already edited.
-                if (\App\Models\CmsSection::where(compact('page', 'section'))->exists()) {
+                if (CmsSection::where(compact('page', 'section'))->exists()) {
                     continue;
                 }
                 Cms::save($page, $section, Cms::defaults($page, $section));

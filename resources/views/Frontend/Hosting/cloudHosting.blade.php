@@ -18,7 +18,7 @@
                         <p class="slogan" data-sal="slide-down" data-sal-delay="300" data-sal-duration="800">{{ cms('cloudHosting.header_area.t3') }}</p>
                         <div class="hosting-action">
                             <a href="{{ cms_url(cms('cloudHosting.header_area.l4')) }}" class="btn__two secondary__bg secondary__color">{{ cms('cloudHosting.header_area.t5') }} <i class="fa-regular fa-arrow-right"></i></a>
-                            <a href="{{('pricingPackage')}}" class="btn__white">{{ cms('cloudHosting.header_area.t6') }}</a>
+                            <a href="{{ route('pricingPackage') }}" class="btn__white">{{ cms('cloudHosting.header_area.t6') }}</a>
                         </div>
                     </div>
                     <div class="rts-hosting-banner__image">

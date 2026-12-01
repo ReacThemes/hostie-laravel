@@ -3,8 +3,8 @@
 namespace App\Filament\Resources\Users\Pages;
 
 use App\Filament\Resources\Users\UserResource;
-use Filament\Actions\DeleteAction;
 use App\Models\User;
+use Filament\Actions\DeleteAction;
 use Filament\Notifications\Notification;
 use Filament\Resources\Pages\EditRecord;
 use Filament\Support\Exceptions\Halt;
@@ -29,7 +29,7 @@ class EditUser extends EditRecord
             Notification::make()->danger()->title('Cannot change this role')
                 ->body('This is the only administrator. Make another person an administrator first.')->send();
 
-            throw new Halt();
+            throw new Halt;
         }
     }
 }
