@@ -164,3 +164,31 @@
 }
 .eps-pay__actions .btn__two { display: inline-flex; align-items: center; gap: 8px; min-height: 52px; padding: 0 26px; line-height: 1; margin: 0; }
 @media (max-width: 767px) { .eps-pay__steps ol > li + li { margin-top: 14px; } }
+
+/* Live domain search results (assets/js/domain-search.js) */
+.dsr { margin-top: 18px; text-align: left; background: #fff; border-radius: 14px; box-shadow: 0 18px 50px rgba(16, 24, 64, .16); overflow: hidden; color: var(--color-secondary); position: relative; z-index: 5; }
+.dsr:empty { display: none; }
+.dsr-row { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 14px 20px; border-top: 1px solid #edf1f7; }
+.dsr-row:first-child { border-top: 0; }
+.dsr-row.is-main { padding: 20px; background: #f6faff; }
+.dsr-name { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; min-width: 0; }
+.dsr-domain { font-weight: 600; font-size: 17px; word-break: break-all; }
+.dsr-row.is-main .dsr-domain { font-size: 21px; }
+.dsr-badge { font-size: 13px; font-weight: 600; padding: 3px 10px; border-radius: 999px; background: #eef1f6; color: #5b6475; white-space: nowrap; }
+.dsr-row.is-available .dsr-badge { background: #e3f6ec; color: #0b7a3e; }
+.dsr-row.is-taken .dsr-badge { background: #fde8e8; color: #b42318; }
+.dsr-row.is-taken .dsr-domain { color: #8a93a3; text-decoration: line-through; }
+.dsr-right { display: flex; align-items: center; gap: 14px; flex-shrink: 0; }
+.dsr-price { font-weight: 700; font-size: 17px; white-space: nowrap; }
+.dsr-price small { font-weight: 500; font-size: 13px; color: #6b7385; }
+.dsr-btn { display: inline-flex; align-items: center; padding: 9px 18px; border-radius: 8px; background: var(--color-primary); color: #fff; font-weight: 600; font-size: 15px; white-space: nowrap; transition: background .2s ease; }
+.dsr-btn:hover { background: var(--color-secondary); color: #fff; }
+.dsr-row.is-loading .dsr-btn, .dsr-row.is-loading .dsr-price { visibility: hidden; }
+.dsr-row.is-unknown .dsr-btn { background: #fff; color: var(--color-primary); border: 1px solid var(--color-primary); }
+.dsr-head { padding: 10px 20px; font-size: 13px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: #6b7385; background: #fafbfd; border-top: 1px solid #edf1f7; }
+.dsr-msg { padding: 16px 20px; display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; }
+.dsr-link { color: var(--color-primary); font-weight: 600; text-decoration: underline; }
+@media (max-width: 575px) {
+  .dsr-row { flex-direction: column; align-items: flex-start; padding: 14px 16px; }
+  .dsr-right { width: 100%; justify-content: space-between; }
+}

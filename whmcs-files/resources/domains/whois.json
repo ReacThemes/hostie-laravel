@@ -1,0 +1,57 @@
+[
+    {
+        "extensions": ".online",
+        "uri": "socket://whois.nic.online",
+        "available": "is available for registration"
+    },
+    {
+        "extensions": ".site",
+        "uri": "socket://whois.nic.site",
+        "available": "is available for registration"
+    },
+    {
+        "extensions": ".store",
+        "uri": "socket://whois.nic.store",
+        "available": "is available for registration"
+    },
+    {
+        "extensions": ".tech",
+        "uri": "socket://whois.nic.tech",
+        "available": "is available for registration"
+    },
+    {
+        "extensions": ".press",
+        "uri": "socket://whois.nic.press",
+        "available": "is available for registration"
+    },
+    {
+        "extensions": ".space",
+        "uri": "socket://whois.nic.space",
+        "available": "is available for registration"
+    },
+    {
+        "extensions": ".website",
+        "uri": "socket://whois.nic.website",
+        "available": "is available for registration"
+    },
+    {
+        "extensions": ".host",
+        "uri": "socket://whois.nic.host",
+        "available": "is available for registration"
+    },
+    {
+        "extensions": ".blog",
+        "uri": "socket://whois.nic.blog",
+        "available": "Not found:"
+    },
+    {
+        "extensions": ".mobi",
+        "uri": "socket://whois.dotmobiregistry.net",
+        "available": "Domain not found"
+    },
+    {
+        "extensions": ".info",
+        "uri": "https://rdap.identitydigital.services/rdap/domain/",
+        "available": "Object not found"
+    }
+]

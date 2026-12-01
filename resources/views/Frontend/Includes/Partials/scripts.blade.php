@@ -12,5 +12,10 @@
     <script defer src="{{ asset_v('assets/js/plugins.min.js') }}"></script>
     <!-- main js -->
     <script defer src="{{ asset_v('assets/js/main.js') }}"></script>
+    <!-- live domain search (availability + price from WHMCS) -->
+    @php $dsForm = whmcs_search_form(); @endphp
+    @if ($dsForm['action'] !== '#')
+    <script defer src="{{ asset_v('assets/js/domain-search.js') }}" data-api="{{ whmcs_url('hostixe_domain_check.php') }}" data-cart="{{ $dsForm['action'] }}"></script>
+    @endif
 </body>
 </html>
