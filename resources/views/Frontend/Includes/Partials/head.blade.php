@@ -26,7 +26,7 @@
 
 <title>{{ $fullTitle }}</title>
 <!-- Fonts used above the fold (self-hosted) -->
-<link rel="preload" href="/assets/fonts/site/plus-jakarta-sans-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/assets/fonts/site/inter-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ asset('assets/fonts/site/plus-jakarta-sans-normal-latin.woff2') }}" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ asset('assets/fonts/site/inter-normal-latin.woff2') }}" as="font" type="font/woff2" crossorigin>
 <!-- All styles in one file: built by scripts/build-css.sh from fonts, plugins, fontawesome, style and custom css -->
 <link rel="stylesheet" href="{{ asset_v('assets/css/site.min.css') }}">
