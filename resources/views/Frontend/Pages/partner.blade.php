@@ -23,7 +23,7 @@
                                 </ul>
                             </div>
                             <div class="hosting-action">
-                                <a href="{{ cms_url(cms('partner.header_area.l5')) }}" class="btn__two secondary__bg secondary__color">{{ cms('partner.header_area.t6') }} <i class="fa-regular fa-arrow-right"></i></a>
+                                <a href="{{ cms_url(cms('partner.header_area.l5')) }}" class="btn__two secondary__bg secondary__color">{{ cms('partner.header_area.t6') }} <i class="fa-solid fa-arrow-right"></i></a>
                             </div>
                         </div>
                         <div class="rts-hosting-banner__image partner">
@@ -110,7 +110,7 @@
                                 <li class="feature__item">{{ cms('partner.support_area.t4') }}</li>
                             </ul>
                         </div>
-                        <a href="{{ cms_url(cms('partner.support_area.l5')) }}" class="rts-btn rts-btn-primary support-btn">{{ cms('partner.support_area.t6') }} <i class="fa-regular fa-chevron-right"></i></a>
+                        <a href="{{ cms_url(cms('partner.support_area.l5')) }}" class="rts-btn rts-btn-primary support-btn">{{ cms('partner.support_area.t6') }} <i class="fa-solid fa-chevron-right"></i></a>
                     </div>
                     <div class="rts-support__wrapper--image" data-sal="slide-left" data-sal-delay="400" data-sal-duration="800">
                         <img src="{{ cms_img(cms('partner.support_area.i7')) }}" alt="">

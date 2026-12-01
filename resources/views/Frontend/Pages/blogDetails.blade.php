@@ -18,7 +18,7 @@
                         </h1>
                         <p class="slogan">{{ cms('blogDetails.header_area.t3') }}</p>
                         <div class="hosting-action">
-                            <a href="{{ cms_url(cms('blogDetails.header_area.l4')) }}" class="btn__two secondary__bg secondary__color">{{ cms('blogDetails.header_area.t5') }} <i class="fa-regular fa-arrow-right"></i></a>
+                            <a href="{{ cms_url(cms('blogDetails.header_area.l4')) }}" class="btn__two secondary__bg secondary__color">{{ cms('blogDetails.header_area.t5') }} <i class="fa-solid fa-arrow-right"></i></a>
                         </div>
                     </div>
                     <div class="rts-hosting-banner__image blog">
@@ -44,9 +44,9 @@
                             </div>
                         @endif
                         <div class="blog-details__article-meta mt--40">
-                            @if ($post->author_name)<a href="#"><span><i class="fa-light fa-user"></i></span>{{ $post->author_name }}</a>@endif
-                            <span><span><i class="fa-light fa-clock"></i></span>{{ $post->published_at?->format('d M Y, h:i a') }}</span>
-                            @if ($post->category)<a href="{{ route('blog', ['category' => $post->category]) }}"><span><i class="fa-sharp fa-light fa-tags"></i></span>{{ $post->category }}</a>@endif
+                            @if ($post->author_name)<a href="#"><span><i class="fa-regular fa-user"></i></span>{{ $post->author_name }}</a>@endif
+                            <span><span><i class="fa-regular fa-clock"></i></span>{{ $post->published_at?->format('d M Y, h:i a') }}</span>
+                            @if ($post->category)<a href="{{ route('blog', ['category' => $post->category]) }}"><span><i class="fa-solid fa-tags"></i></span>{{ $post->category }}</a>@endif
                         </div>
                         <h3 class="blog-title">{{ $post->title }}</h3>
                         {!! $postHtml !!}

@@ -38,9 +38,9 @@
                         </h1>
                         <div class="rts-hero-two__content--btn" data-sal="slide-down" data-sal-delay="500" data-sal-duration="800">
                             <a href="{{ cms_url($hero['btn1_url']) }}" class="rts-btn btn__long secondary__bg secondary__color">{{ $hero['btn1_label'] }}
-                                <i class="fa-regular fa-arrow-right"></i></a>
+                                <i class="fa-solid fa-arrow-right"></i></a>
                             <a href="{{ cms_url($hero['btn2_url']) }}" class="rts-btn btn__long border__white white__color">{{ $hero['btn2_label'] }}
-                                <i class="fa-regular fa-arrow-right"></i></a>
+                                <i class="fa-solid fa-arrow-right"></i></a>
                         </div>
                         <div class="terms" data-aos="fade-down" data-sal="slide-down" data-sal-delay="600" data-sal-duration="800">
                             <img src="{{ cms_img($hero['note_icon']) }}" alt="">
@@ -136,7 +136,7 @@
                                 </div>
                                 <a href="{{ cms_url($item['url']) }}" class="service-title">{{ $item['title'] }}</a>
                                 <p class="description">{{ $item['description'] }}</p>
-                                <a href="{{ cms_url($item['url']) }}" class="service-btn"><i class="fa-regular fa-arrow-right"></i></a>
+                                <a href="{{ cms_url($item['url']) }}" class="service-btn"><i class="fa-solid fa-arrow-right"></i></a>
                             </div>
                         </div>
                     </div>
@@ -286,8 +286,8 @@
                             <p class="description mb-0" data-sal="slide-down" data-sal-delay="300" data-sal-duration="800">{{ $testi['description'] }}</p>
                         </div>
                         <div class="rts-section-button rts-slider__btn__two ">
-                            <div class="slide__btn rts-prev"><i class="fa-regular fa-chevron-left"></i></div>
-                            <div class="slide__btn rts-next"><i class="fa-regular fa-chevron-right"></i></div>
+                            <div class="slide__btn rts-prev"><i class="fa-solid fa-chevron-left"></i></div>
+                            <div class="slide__btn rts-next"><i class="fa-solid fa-chevron-right"></i></div>
                         </div>
                     </div>
                 </div>

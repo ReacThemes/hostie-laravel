@@ -147,7 +147,7 @@
                             <div class="content">
                                 <h4 class="title">{{ cms('homeThree.service_area_start.t2') }}</h4>
                                 <p class="desc">{{ cms('homeThree.service_area_start.t3') }}</p>
-                                <a href="{{ cms_url(cms('homeThree.service_area_start.l4')) }}" class="view-more-btn">{{ cms('homeThree.service_area_start.t5') }} <i class="fa-regular fa-arrow-right"></i></a>
+                                <a href="{{ cms_url(cms('homeThree.service_area_start.l4')) }}" class="view-more-btn">{{ cms('homeThree.service_area_start.t5') }} <i class="fa-solid fa-arrow-right"></i></a>
                             </div>
                             <div class="wrapper-shape">
                                 <img src="{{ cms_img(cms('homeThree.service_area_start.i6')) }}" alt="">
@@ -162,7 +162,7 @@
                             <div class="content">
                                 <h4 class="title">{{ cms('homeThree.service_area_start.t8') }}</h4>
                                 <p class="desc">{{ cms('homeThree.service_area_start.t9') }}</p>
-                                <a href="{{ cms_url(cms('homeThree.service_area_start.l10')) }}" class="view-more-btn">{{ cms('homeThree.service_area_start.t11') }} <i class="fa-regular fa-arrow-right"></i></a>
+                                <a href="{{ cms_url(cms('homeThree.service_area_start.l10')) }}" class="view-more-btn">{{ cms('homeThree.service_area_start.t11') }} <i class="fa-solid fa-arrow-right"></i></a>
                             </div>
                             <div class="wrapper-shape">
                                 <img src="{{ cms_img(cms('homeThree.service_area_start.i12')) }}" alt="">
@@ -177,7 +177,7 @@
                             <div class="content">
                                 <h4 class="title">{{ cms('homeThree.service_area_start.t14') }}</h4>
                                 <p class="desc">{{ cms('homeThree.service_area_start.t15') }}</p>
-                                <a href="{{ cms_url(cms('homeThree.service_area_start.l16')) }}" class="view-more-btn">{{ cms('homeThree.service_area_start.t17') }} <i class="fa-regular fa-arrow-right"></i></a>
+                                <a href="{{ cms_url(cms('homeThree.service_area_start.l16')) }}" class="view-more-btn">{{ cms('homeThree.service_area_start.t17') }} <i class="fa-solid fa-arrow-right"></i></a>
                             </div>
                             <div class="wrapper-shape">
                                 <img src="{{ cms_img(cms('homeThree.service_area_start.i18')) }}" alt="">
@@ -244,67 +244,67 @@
                                     <div class="card-plan__feature">
                                         <ul class="card-plan__feature--list">
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeThree.pricing_plan_2.t8') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Explore, discover, and learn on our innovative and informative website."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeThree.pricing_plan_2.t8') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Explore, discover, and learn on our innovative and informative website."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeThree.pricing_plan_2.t9') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Unlock superior online experiences with our standard performance solutions, ensuring reliability, speed, and seamless functionality for your website needs." ><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeThree.pricing_plan_2.t9') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Unlock superior online experiences with our standard performance solutions, ensuring reliability, speed, and seamless functionality for your website needs." ><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeThree.pricing_plan_2.t10') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Hostie provides reliable 24/7 support for your hosting needs, ensuring assistance whenever you require help."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeThree.pricing_plan_2.t10') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Hostie provides reliable 24/7 support for your hosting needs, ensuring assistance whenever you require help."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-xmark"></i> {{ cms('homeThree.pricing_plan_2.t11') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Hostie offers complimentary email services, empowering your online communication with reliable and secure free email solutions."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-xmark"></i> {{ cms('homeThree.pricing_plan_2.t11') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Hostie offers complimentary email services, empowering your online communication with reliable and secure free email solutions."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-xmark"></i> {{ cms('homeThree.pricing_plan_2.t12') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Hostie provides unlimited bandwidth, ensuring seamless data transfer for your website's optimal performance and user experience."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-xmark"></i> {{ cms('homeThree.pricing_plan_2.t12') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Hostie provides unlimited bandwidth, ensuring seamless data transfer for your website's optimal performance and user experience."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-xmark"></i> {{ cms('homeThree.pricing_plan_2.t13') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Elevate your online presence with Hostie, offering unlimited bandwidth for your domain, ensuring optimal performance and seamless data flow."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-xmark"></i> {{ cms('homeThree.pricing_plan_2.t13') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Elevate your online presence with Hostie, offering unlimited bandwidth for your domain, ensuring optimal performance and seamless data flow."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
 
 
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeThree.pricing_plan_2.t14') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Secure your website with Hostie's unlimited free SSL certificates, ensuring encrypted and safe online transactions for your users."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeThree.pricing_plan_2.t14') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Secure your website with Hostie's unlimited free SSL certificates, ensuring encrypted and safe online transactions for your users."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeThree.pricing_plan_2.t15') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Hostie guarantees 99% uptime, ensuring your website is consistently available and reliable for visitors around the clock."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeThree.pricing_plan_2.t15') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Hostie guarantees 99% uptime, ensuring your website is consistently available and reliable for visitors around the clock."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-xmark"></i> {{ cms('homeThree.pricing_plan_2.t16') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Enhance your website's security with Hostie's Web Application Firewall, protecting against online threats and ensuring a safe online environment."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-xmark"></i> {{ cms('homeThree.pricing_plan_2.t16') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Enhance your website's security with Hostie's Web Application Firewall, protecting against online threats and ensuring a safe online environment."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
                                             <li class="card-plan__feature--list-trigered">
-                                                <span class="text">{{ cms('homeThree.pricing_plan_2.t17') }} <i class="fa-sharp fa-regular fa-chevron-down"></i>
+                                                <span class="text">{{ cms('homeThree.pricing_plan_2.t17') }} <i class="fa-solid fa-chevron-down"></i>
                                                 </span>
                                             </li>
                                         </ul>
                                         <ul class="card-plan__feature--list more__feature">
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeThree.pricing_plan_2.t18') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Hostie offers generous hosting with 100GB SSD storage, providing ample space for your data and ensuring high-performance storage solutions."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeThree.pricing_plan_2.t18') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Hostie offers generous hosting with 100GB SSD storage, providing ample space for your data and ensuring high-performance storage solutions."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeThree.pricing_plan_2.t19') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Secure your website with Hostie's unlimited free SSL certificates, ensuring encrypted and safe online transactions for your users."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeThree.pricing_plan_2.t19') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Secure your website with Hostie's unlimited free SSL certificates, ensuring encrypted and safe online transactions for your users."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeThree.pricing_plan_2.t20') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Hostie guarantees 99% uptime, ensuring your website is consistently available and reliable for visitors around the clock."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeThree.pricing_plan_2.t20') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Hostie guarantees 99% uptime, ensuring your website is consistently available and reliable for visitors around the clock."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-xmark"></i> {{ cms('homeThree.pricing_plan_2.t21') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Enhance your website's security with Hostie's Web Application Firewall, protecting against online threats and ensuring a safe online environment."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-xmark"></i> {{ cms('homeThree.pricing_plan_2.t21') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Enhance your website's security with Hostie's Web Application Firewall, protecting against online threats and ensuring a safe online environment."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
                                             <li class="card-plan__feature--list-trigered">
-                                                <span class="text">{{ cms('homeThree.pricing_plan_2.t22') }} <i class="fa-sharp fa-regular fa-chevron-up"></i>
+                                                <span class="text">{{ cms('homeThree.pricing_plan_2.t22') }} <i class="fa-solid fa-chevron-up"></i>
                                                 </span>
                                             </li>
                                         </ul>
@@ -336,67 +336,67 @@
                                     <div class="card-plan__feature">
                                         <ul class="card-plan__feature--list">
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeThree.pricing_plan_2.t30') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Explore, discover, and learn on our innovative and informative website."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeThree.pricing_plan_2.t30') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Explore, discover, and learn on our innovative and informative website."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeThree.pricing_plan_2.t31') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Unlock superior online experiences with our standard performance solutions, ensuring reliability, speed, and seamless functionality for your website needs."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeThree.pricing_plan_2.t31') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Unlock superior online experiences with our standard performance solutions, ensuring reliability, speed, and seamless functionality for your website needs."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeThree.pricing_plan_2.t32') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Hostie provides reliable 24/7 support for your hosting needs, ensuring assistance whenever you require help."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeThree.pricing_plan_2.t32') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Hostie provides reliable 24/7 support for your hosting needs, ensuring assistance whenever you require help."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-xmark"></i> {{ cms('homeThree.pricing_plan_2.t33') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Hostie offers complimentary email services, empowering your online communication with reliable and secure free email solutions."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-xmark"></i> {{ cms('homeThree.pricing_plan_2.t33') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Hostie offers complimentary email services, empowering your online communication with reliable and secure free email solutions."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-xmark"></i> {{ cms('homeThree.pricing_plan_2.t34') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Hostie provides unlimited bandwidth, ensuring seamless data transfer for your website's optimal performance and user experience."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-xmark"></i> {{ cms('homeThree.pricing_plan_2.t34') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Hostie provides unlimited bandwidth, ensuring seamless data transfer for your website's optimal performance and user experience."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-xmark"></i> {{ cms('homeThree.pricing_plan_2.t35') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Elevate your online presence with Hostie, offering unlimited bandwidth for your domain, ensuring optimal performance and seamless data flow."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-xmark"></i> {{ cms('homeThree.pricing_plan_2.t35') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Elevate your online presence with Hostie, offering unlimited bandwidth for your domain, ensuring optimal performance and seamless data flow."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
 
 
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeThree.pricing_plan_2.t36') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Secure your website with Hostie's unlimited free SSL certificates, ensuring encrypted and safe online transactions for your users."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeThree.pricing_plan_2.t36') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Secure your website with Hostie's unlimited free SSL certificates, ensuring encrypted and safe online transactions for your users."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeThree.pricing_plan_2.t37') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Hostie guarantees 99% uptime, ensuring your website is consistently available and reliable for visitors around the clock."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeThree.pricing_plan_2.t37') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Hostie guarantees 99% uptime, ensuring your website is consistently available and reliable for visitors around the clock."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeThree.pricing_plan_2.t38') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Enhance your website's security with Hostie's Web Application Firewall, protecting against online threats and ensuring a safe online environment."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeThree.pricing_plan_2.t38') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Enhance your website's security with Hostie's Web Application Firewall, protecting against online threats and ensuring a safe online environment."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
                                             <li class="card-plan__feature--list-trigered">
-                                                <span class="text">{{ cms('homeThree.pricing_plan_2.t39') }} <i class="fa-sharp fa-regular fa-chevron-down"></i>
+                                                <span class="text">{{ cms('homeThree.pricing_plan_2.t39') }} <i class="fa-solid fa-chevron-down"></i>
                                                 </span>
                                             </li>
                                         </ul>
                                         <ul class="card-plan__feature--list more__feature">
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeThree.pricing_plan_2.t40') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Hostie offers generous hosting with 100GB SSD storage, providing ample space for your data and ensuring high-performance storage solutions."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeThree.pricing_plan_2.t40') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Hostie offers generous hosting with 100GB SSD storage, providing ample space for your data and ensuring high-performance storage solutions."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeThree.pricing_plan_2.t41') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Secure your website with Hostie's unlimited free SSL certificates, ensuring encrypted and safe online transactions for your users."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeThree.pricing_plan_2.t41') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Secure your website with Hostie's unlimited free SSL certificates, ensuring encrypted and safe online transactions for your users."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeThree.pricing_plan_2.t42') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Hostie guarantees 99% uptime, ensuring your website is consistently available and reliable for visitors around the clock."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeThree.pricing_plan_2.t42') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Hostie guarantees 99% uptime, ensuring your website is consistently available and reliable for visitors around the clock."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-xmark"></i> {{ cms('homeThree.pricing_plan_2.t43') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Enhance your website's security with Hostie's Web Application Firewall, protecting against online threats and ensuring a safe online environment."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-xmark"></i> {{ cms('homeThree.pricing_plan_2.t43') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Enhance your website's security with Hostie's Web Application Firewall, protecting against online threats and ensuring a safe online environment."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
                                             <li class="card-plan__feature--list-trigered">
-                                                <span class="text">{{ cms('homeThree.pricing_plan_2.t44') }} <i class="fa-sharp fa-regular fa-chevron-up"></i>
+                                                <span class="text">{{ cms('homeThree.pricing_plan_2.t44') }} <i class="fa-solid fa-chevron-up"></i>
                                                 </span>
                                             </li>
                                         </ul>
@@ -428,67 +428,67 @@
                                     <div class="card-plan__feature">
                                         <ul class="card-plan__feature--list">
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeThree.pricing_plan_2.t52') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Explore, discover, and learn on our innovative and informative website."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeThree.pricing_plan_2.t52') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Explore, discover, and learn on our innovative and informative website."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeThree.pricing_plan_2.t53') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Unlock superior online experiences with our standard performance solutions, ensuring reliability, speed, and seamless functionality for your website needs."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeThree.pricing_plan_2.t53') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Unlock superior online experiences with our standard performance solutions, ensuring reliability, speed, and seamless functionality for your website needs."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeThree.pricing_plan_2.t54') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Hostie provides reliable 24/7 support for your hosting needs, ensuring assistance whenever you require help."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeThree.pricing_plan_2.t54') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Hostie provides reliable 24/7 support for your hosting needs, ensuring assistance whenever you require help."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-xmark"></i> {{ cms('homeThree.pricing_plan_2.t55') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Hostie offers complimentary email services, empowering your online communication with reliable and secure free email solutions."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-xmark"></i> {{ cms('homeThree.pricing_plan_2.t55') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Hostie offers complimentary email services, empowering your online communication with reliable and secure free email solutions."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-xmark"></i> {{ cms('homeThree.pricing_plan_2.t56') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Hostie provides unlimited bandwidth, ensuring seamless data transfer for your website's optimal performance and user experience."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-xmark"></i> {{ cms('homeThree.pricing_plan_2.t56') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Hostie provides unlimited bandwidth, ensuring seamless data transfer for your website's optimal performance and user experience."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeThree.pricing_plan_2.t57') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Elevate your online presence with Hostie, offering unlimited bandwidth for your domain, ensuring optimal performance and seamless data flow."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeThree.pricing_plan_2.t57') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Elevate your online presence with Hostie, offering unlimited bandwidth for your domain, ensuring optimal performance and seamless data flow."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
 
 
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeThree.pricing_plan_2.t58') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Secure your website with Hostie's unlimited free SSL certificates, ensuring encrypted and safe online transactions for your users."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeThree.pricing_plan_2.t58') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Secure your website with Hostie's unlimited free SSL certificates, ensuring encrypted and safe online transactions for your users."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeThree.pricing_plan_2.t59') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Hostie guarantees 99% uptime, ensuring your website is consistently available and reliable for visitors around the clock."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeThree.pricing_plan_2.t59') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Hostie guarantees 99% uptime, ensuring your website is consistently available and reliable for visitors around the clock."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeThree.pricing_plan_2.t60') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Enhance your website's security with Hostie's Web Application Firewall, protecting against online threats and ensuring a safe online environment."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeThree.pricing_plan_2.t60') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Enhance your website's security with Hostie's Web Application Firewall, protecting against online threats and ensuring a safe online environment."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
                                             <li class="card-plan__feature--list-trigered">
-                                                <span class="text">{{ cms('homeThree.pricing_plan_2.t61') }} <i class="fa-sharp fa-regular fa-chevron-down"></i>
+                                                <span class="text">{{ cms('homeThree.pricing_plan_2.t61') }} <i class="fa-solid fa-chevron-down"></i>
                                                 </span>
                                             </li>
                                         </ul>
                                         <ul class="card-plan__feature--list more__feature">
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeThree.pricing_plan_2.t62') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Hostie offers generous hosting with 100GB SSD storage, providing ample space for your data and ensuring high-performance storage solutions."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeThree.pricing_plan_2.t62') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Hostie offers generous hosting with 100GB SSD storage, providing ample space for your data and ensuring high-performance storage solutions."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeThree.pricing_plan_2.t63') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Secure your website with Hostie's unlimited free SSL certificates, ensuring encrypted and safe online transactions for your users."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeThree.pricing_plan_2.t63') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Secure your website with Hostie's unlimited free SSL certificates, ensuring encrypted and safe online transactions for your users."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeThree.pricing_plan_2.t64') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Hostie guarantees 99% uptime, ensuring your website is consistently available and reliable for visitors around the clock."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeThree.pricing_plan_2.t64') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Hostie guarantees 99% uptime, ensuring your website is consistently available and reliable for visitors around the clock."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-xmark"></i> {{ cms('homeThree.pricing_plan_2.t65') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Enhance your website's security with Hostie's Web Application Firewall, protecting against online threats and ensuring a safe online environment."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-xmark"></i> {{ cms('homeThree.pricing_plan_2.t65') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Enhance your website's security with Hostie's Web Application Firewall, protecting against online threats and ensuring a safe online environment."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
                                             <li class="card-plan__feature--list-trigered">
-                                                <span class="text">{{ cms('homeThree.pricing_plan_2.t66') }} <i class="fa-sharp fa-regular fa-chevron-up"></i>
+                                                <span class="text">{{ cms('homeThree.pricing_plan_2.t66') }} <i class="fa-solid fa-chevron-up"></i>
                                                 </span>
                                             </li>
                                         </ul>
@@ -527,67 +527,67 @@
                                     <div class="card-plan__feature">
                                         <ul class="card-plan__feature--list">
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeThree.pricing_plan_3.t8') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Explore, discover, and learn on our innovative and informative website."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeThree.pricing_plan_3.t8') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Explore, discover, and learn on our innovative and informative website."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeThree.pricing_plan_3.t9') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Unlock superior online experiences with our standard performance solutions, ensuring reliability, speed, and seamless functionality for your website needs."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeThree.pricing_plan_3.t9') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Unlock superior online experiences with our standard performance solutions, ensuring reliability, speed, and seamless functionality for your website needs."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeThree.pricing_plan_3.t10') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Hostie provides reliable 24/7 support for your hosting needs, ensuring assistance whenever you require help."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeThree.pricing_plan_3.t10') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Hostie provides reliable 24/7 support for your hosting needs, ensuring assistance whenever you require help."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-xmark"></i> {{ cms('homeThree.pricing_plan_3.t11') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Hostie offers complimentary email services, empowering your online communication with reliable and secure free email solutions."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-xmark"></i> {{ cms('homeThree.pricing_plan_3.t11') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Hostie offers complimentary email services, empowering your online communication with reliable and secure free email solutions."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-xmark"></i> {{ cms('homeThree.pricing_plan_3.t12') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Hostie provides unlimited bandwidth, ensuring seamless data transfer for your website's optimal performance and user experience."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-xmark"></i> {{ cms('homeThree.pricing_plan_3.t12') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Hostie provides unlimited bandwidth, ensuring seamless data transfer for your website's optimal performance and user experience."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-xmark"></i> {{ cms('homeThree.pricing_plan_3.t13') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Elevate your online presence with Hostie, offering unlimited bandwidth for your domain, ensuring optimal performance and seamless data flow."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-xmark"></i> {{ cms('homeThree.pricing_plan_3.t13') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Elevate your online presence with Hostie, offering unlimited bandwidth for your domain, ensuring optimal performance and seamless data flow."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
 
 
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeThree.pricing_plan_3.t14') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Secure your website with Hostie's unlimited free SSL certificates, ensuring encrypted and safe online transactions for your users."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeThree.pricing_plan_3.t14') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Secure your website with Hostie's unlimited free SSL certificates, ensuring encrypted and safe online transactions for your users."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeThree.pricing_plan_3.t15') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Hostie guarantees 99% uptime, ensuring your website is consistently available and reliable for visitors around the clock."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeThree.pricing_plan_3.t15') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Hostie guarantees 99% uptime, ensuring your website is consistently available and reliable for visitors around the clock."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-xmark"></i> {{ cms('homeThree.pricing_plan_3.t16') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Enhance your website's security with Hostie's Web Application Firewall, protecting against online threats and ensuring a safe online environment."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-xmark"></i> {{ cms('homeThree.pricing_plan_3.t16') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Enhance your website's security with Hostie's Web Application Firewall, protecting against online threats and ensuring a safe online environment."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
                                             <li class="card-plan__feature--list-trigered">
-                                                <span class="text">{{ cms('homeThree.pricing_plan_3.t17') }} <i class="fa-sharp fa-regular fa-chevron-down"></i>
+                                                <span class="text">{{ cms('homeThree.pricing_plan_3.t17') }} <i class="fa-solid fa-chevron-down"></i>
                                                 </span>
                                             </li>
                                         </ul>
                                         <ul class="card-plan__feature--list more__feature">
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeThree.pricing_plan_3.t18') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Hostie offers generous hosting with 100GB SSD storage, providing ample space for your data and ensuring high-performance storage solutions."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeThree.pricing_plan_3.t18') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Hostie offers generous hosting with 100GB SSD storage, providing ample space for your data and ensuring high-performance storage solutions."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeThree.pricing_plan_3.t19') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Secure your website with Hostie's unlimited free SSL certificates, ensuring encrypted and safe online transactions for your users."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeThree.pricing_plan_3.t19') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Secure your website with Hostie's unlimited free SSL certificates, ensuring encrypted and safe online transactions for your users."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeThree.pricing_plan_3.t20') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Hostie guarantees 99% uptime, ensuring your website is consistently available and reliable for visitors around the clock."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeThree.pricing_plan_3.t20') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Hostie guarantees 99% uptime, ensuring your website is consistently available and reliable for visitors around the clock."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-xmark"></i> {{ cms('homeThree.pricing_plan_3.t21') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Enhance your website's security with Hostie's Web Application Firewall, protecting against online threats and ensuring a safe online environment."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-xmark"></i> {{ cms('homeThree.pricing_plan_3.t21') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Enhance your website's security with Hostie's Web Application Firewall, protecting against online threats and ensuring a safe online environment."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
                                             <li class="card-plan__feature--list-trigered">
-                                                <span class="text">{{ cms('homeThree.pricing_plan_3.t22') }} <i class="fa-sharp fa-regular fa-chevron-up"></i>
+                                                <span class="text">{{ cms('homeThree.pricing_plan_3.t22') }} <i class="fa-solid fa-chevron-up"></i>
                                                 </span>
                                             </li>
                                         </ul>
@@ -619,67 +619,67 @@
                                     <div class="card-plan__feature">
                                         <ul class="card-plan__feature--list">
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeThree.pricing_plan_3.t30') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Explore, discover, and learn on our innovative and informative website."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeThree.pricing_plan_3.t30') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Explore, discover, and learn on our innovative and informative website."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeThree.pricing_plan_3.t31') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Unlock superior online experiences with our standard performance solutions, ensuring reliability, speed, and seamless functionality for your website needs."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeThree.pricing_plan_3.t31') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Unlock superior online experiences with our standard performance solutions, ensuring reliability, speed, and seamless functionality for your website needs."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeThree.pricing_plan_3.t32') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Hostie provides reliable 24/7 support for your hosting needs, ensuring assistance whenever you require help."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeThree.pricing_plan_3.t32') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Hostie provides reliable 24/7 support for your hosting needs, ensuring assistance whenever you require help."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-xmark"></i> {{ cms('homeThree.pricing_plan_3.t33') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Hostie offers complimentary email services, empowering your online communication with reliable and secure free email solutions."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-xmark"></i> {{ cms('homeThree.pricing_plan_3.t33') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Hostie offers complimentary email services, empowering your online communication with reliable and secure free email solutions."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-xmark"></i> {{ cms('homeThree.pricing_plan_3.t34') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Hostie provides unlimited bandwidth, ensuring seamless data transfer for your website's optimal performance and user experience."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-xmark"></i> {{ cms('homeThree.pricing_plan_3.t34') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Hostie provides unlimited bandwidth, ensuring seamless data transfer for your website's optimal performance and user experience."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-xmark"></i> {{ cms('homeThree.pricing_plan_3.t35') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Elevate your online presence with Hostie, offering unlimited bandwidth for your domain, ensuring optimal performance and seamless data flow."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-xmark"></i> {{ cms('homeThree.pricing_plan_3.t35') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Elevate your online presence with Hostie, offering unlimited bandwidth for your domain, ensuring optimal performance and seamless data flow."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
 
 
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeThree.pricing_plan_3.t36') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Secure your website with Hostie's unlimited free SSL certificates, ensuring encrypted and safe online transactions for your users."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeThree.pricing_plan_3.t36') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Secure your website with Hostie's unlimited free SSL certificates, ensuring encrypted and safe online transactions for your users."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeThree.pricing_plan_3.t37') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Hostie guarantees 99% uptime, ensuring your website is consistently available and reliable for visitors around the clock."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeThree.pricing_plan_3.t37') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Hostie guarantees 99% uptime, ensuring your website is consistently available and reliable for visitors around the clock."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeThree.pricing_plan_3.t38') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Enhance your website's security with Hostie's Web Application Firewall, protecting against online threats and ensuring a safe online environment."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeThree.pricing_plan_3.t38') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Enhance your website's security with Hostie's Web Application Firewall, protecting against online threats and ensuring a safe online environment."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
                                             <li class="card-plan__feature--list-trigered">
-                                                <span class="text">{{ cms('homeThree.pricing_plan_3.t39') }} <i class="fa-sharp fa-regular fa-chevron-down"></i>
+                                                <span class="text">{{ cms('homeThree.pricing_plan_3.t39') }} <i class="fa-solid fa-chevron-down"></i>
                                                 </span>
                                             </li>
                                         </ul>
                                         <ul class="card-plan__feature--list more__feature">
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeThree.pricing_plan_3.t40') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Hostie offers generous hosting with 100GB SSD storage, providing ample space for your data and ensuring high-performance storage solutions."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeThree.pricing_plan_3.t40') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Hostie offers generous hosting with 100GB SSD storage, providing ample space for your data and ensuring high-performance storage solutions."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeThree.pricing_plan_3.t41') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Secure your website with Hostie's unlimited free SSL certificates, ensuring encrypted and safe online transactions for your users."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeThree.pricing_plan_3.t41') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Secure your website with Hostie's unlimited free SSL certificates, ensuring encrypted and safe online transactions for your users."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeThree.pricing_plan_3.t42') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Hostie guarantees 99% uptime, ensuring your website is consistently available and reliable for visitors around the clock."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeThree.pricing_plan_3.t42') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Hostie guarantees 99% uptime, ensuring your website is consistently available and reliable for visitors around the clock."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-xmark"></i> {{ cms('homeThree.pricing_plan_3.t43') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Enhance your website's security with Hostie's Web Application Firewall, protecting against online threats and ensuring a safe online environment."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-xmark"></i> {{ cms('homeThree.pricing_plan_3.t43') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Enhance your website's security with Hostie's Web Application Firewall, protecting against online threats and ensuring a safe online environment."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
                                             <li class="card-plan__feature--list-trigered">
-                                                <span class="text">{{ cms('homeThree.pricing_plan_3.t44') }} <i class="fa-sharp fa-regular fa-chevron-up"></i>
+                                                <span class="text">{{ cms('homeThree.pricing_plan_3.t44') }} <i class="fa-solid fa-chevron-up"></i>
                                                 </span>
                                             </li>
                                         </ul>
@@ -711,67 +711,67 @@
                                     <div class="card-plan__feature">
                                         <ul class="card-plan__feature--list">
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeThree.pricing_plan_3.t52') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Explore, discover, and learn on our innovative and informative website."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeThree.pricing_plan_3.t52') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Explore, discover, and learn on our innovative and informative website."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeThree.pricing_plan_3.t53') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Unlock superior online experiences with our standard performance solutions, ensuring reliability, speed, and seamless functionality for your website needs."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeThree.pricing_plan_3.t53') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Unlock superior online experiences with our standard performance solutions, ensuring reliability, speed, and seamless functionality for your website needs."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeThree.pricing_plan_3.t54') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Hostie provides reliable 24/7 support for your hosting needs, ensuring assistance whenever you require help."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeThree.pricing_plan_3.t54') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Hostie provides reliable 24/7 support for your hosting needs, ensuring assistance whenever you require help."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-xmark"></i> {{ cms('homeThree.pricing_plan_3.t55') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Hostie offers complimentary email services, empowering your online communication with reliable and secure free email solutions."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-xmark"></i> {{ cms('homeThree.pricing_plan_3.t55') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Hostie offers complimentary email services, empowering your online communication with reliable and secure free email solutions."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-xmark"></i> {{ cms('homeThree.pricing_plan_3.t56') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Hostie provides unlimited bandwidth, ensuring seamless data transfer for your website's optimal performance and user experience."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-xmark"></i> {{ cms('homeThree.pricing_plan_3.t56') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Hostie provides unlimited bandwidth, ensuring seamless data transfer for your website's optimal performance and user experience."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeThree.pricing_plan_3.t57') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Elevate your online presence with Hostie, offering unlimited bandwidth for your domain, ensuring optimal performance and seamless data flow."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeThree.pricing_plan_3.t57') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Elevate your online presence with Hostie, offering unlimited bandwidth for your domain, ensuring optimal performance and seamless data flow."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
 
 
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeThree.pricing_plan_3.t58') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Secure your website with Hostie's unlimited free SSL certificates, ensuring encrypted and safe online transactions for your users."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeThree.pricing_plan_3.t58') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Secure your website with Hostie's unlimited free SSL certificates, ensuring encrypted and safe online transactions for your users."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeThree.pricing_plan_3.t59') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Hostie guarantees 99% uptime, ensuring your website is consistently available and reliable for visitors around the clock."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeThree.pricing_plan_3.t59') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Hostie guarantees 99% uptime, ensuring your website is consistently available and reliable for visitors around the clock."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeThree.pricing_plan_3.t60') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Enhance your website's security with Hostie's Web Application Firewall, protecting against online threats and ensuring a safe online environment."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeThree.pricing_plan_3.t60') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Enhance your website's security with Hostie's Web Application Firewall, protecting against online threats and ensuring a safe online environment."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
                                             <li class="card-plan__feature--list-trigered">
-                                                <span class="text">{{ cms('homeThree.pricing_plan_3.t61') }} <i class="fa-sharp fa-regular fa-chevron-down"></i>
+                                                <span class="text">{{ cms('homeThree.pricing_plan_3.t61') }} <i class="fa-solid fa-chevron-down"></i>
                                                 </span>
                                             </li>
                                         </ul>
                                         <ul class="card-plan__feature--list more__feature">
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeThree.pricing_plan_3.t62') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Hostie offers generous hosting with 100GB SSD storage, providing ample space for your data and ensuring high-performance storage solutions."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeThree.pricing_plan_3.t62') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Hostie offers generous hosting with 100GB SSD storage, providing ample space for your data and ensuring high-performance storage solutions."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeThree.pricing_plan_3.t63') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Secure your website with Hostie's unlimited free SSL certificates, ensuring encrypted and safe online transactions for your users."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeThree.pricing_plan_3.t63') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Secure your website with Hostie's unlimited free SSL certificates, ensuring encrypted and safe online transactions for your users."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeThree.pricing_plan_3.t64') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Hostie guarantees 99% uptime, ensuring your website is consistently available and reliable for visitors around the clock."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeThree.pricing_plan_3.t64') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Hostie guarantees 99% uptime, ensuring your website is consistently available and reliable for visitors around the clock."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
                                             <li class="card-plan__feature--list-item">
-                                                <span class="text"><i class="fa-regular fa-xmark"></i> {{ cms('homeThree.pricing_plan_3.t65') }}</span>
-                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Enhance your website's security with Hostie's Web Application Firewall, protecting against online threats and ensuring a safe online environment."><i class="fa-light fa-circle-question"></i></span>
+                                                <span class="text"><i class="fa-solid fa-xmark"></i> {{ cms('homeThree.pricing_plan_3.t65') }}</span>
+                                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Enhance your website's security with Hostie's Web Application Firewall, protecting against online threats and ensuring a safe online environment."><i class="fa-regular fa-circle-question"></i></span>
                                             </li>
                                             <li class="card-plan__feature--list-trigered">
-                                                <span class="text">{{ cms('homeThree.pricing_plan_3.t66') }} <i class="fa-sharp fa-regular fa-chevron-up"></i>
+                                                <span class="text">{{ cms('homeThree.pricing_plan_3.t66') }} <i class="fa-solid fa-chevron-up"></i>
                                                 </span>
                                             </li>
                                         </ul>
@@ -804,7 +804,7 @@
                             <div class="content">
                                 <h4 class="title">{{ cms('homeThree.service_area_start_2.t4') }}</h4>
                                 <p class="desc">{{ cms('homeThree.service_area_start_2.t5') }}</p>
-                                <a href="{{ cms_url(cms('homeThree.service_area_start_2.l6')) }}" class="view-more-btn">{{ cms('homeThree.service_area_start_2.t7') }} <i class="fa-regular fa-arrow-right"></i></a>
+                                <a href="{{ cms_url(cms('homeThree.service_area_start_2.l6')) }}" class="view-more-btn">{{ cms('homeThree.service_area_start_2.t7') }} <i class="fa-solid fa-arrow-right"></i></a>
                             </div>
                             <div class="wrapper-shape">
                                 <img src="{{ cms_img(cms('homeThree.service_area_start_2.i8')) }}" alt="">
@@ -819,7 +819,7 @@
                             <div class="content">
                                 <h4 class="title">{{ cms('homeThree.service_area_start_2.t10') }}</h4>
                                 <p class="desc">{{ cms('homeThree.service_area_start_2.t11') }}</p>
-                                <a href="{{ cms_url(cms('homeThree.service_area_start_2.l12')) }}" class="view-more-btn">{{ cms('homeThree.service_area_start_2.t13') }} <i class="fa-regular fa-arrow-right"></i></a>
+                                <a href="{{ cms_url(cms('homeThree.service_area_start_2.l12')) }}" class="view-more-btn">{{ cms('homeThree.service_area_start_2.t13') }} <i class="fa-solid fa-arrow-right"></i></a>
                             </div>
                             <div class="wrapper-shape">
                                 <img src="{{ cms_img(cms('homeThree.service_area_start_2.i14')) }}" alt="">
@@ -834,7 +834,7 @@
                             <div class="content">
                                 <h4 class="title">{{ cms('homeThree.service_area_start_2.t16') }}</h4>
                                 <p class="desc">{{ cms('homeThree.service_area_start_2.t17') }}</p>
-                                <a href="{{ cms_url(cms('homeThree.service_area_start_2.l18')) }}" class="view-more-btn">{{ cms('homeThree.service_area_start_2.t19') }} <i class="fa-regular fa-arrow-right"></i></a>
+                                <a href="{{ cms_url(cms('homeThree.service_area_start_2.l18')) }}" class="view-more-btn">{{ cms('homeThree.service_area_start_2.t19') }} <i class="fa-solid fa-arrow-right"></i></a>
                             </div>
                             <div class="wrapper-shape">
                                 <img src="{{ cms_img(cms('homeThree.service_area_start_2.i20')) }}" alt="">
@@ -849,7 +849,7 @@
                             <div class="content">
                                 <h4 class="title">{{ cms('homeThree.service_area_start_2.t22') }}</h4>
                                 <p class="desc">{{ cms('homeThree.service_area_start_2.t23') }}</p>
-                                <a href="{{ cms_url(cms('homeThree.service_area_start_2.l24')) }}" class="view-more-btn">{{ cms('homeThree.service_area_start_2.t25') }} <i class="fa-regular fa-arrow-right"></i></a>
+                                <a href="{{ cms_url(cms('homeThree.service_area_start_2.l24')) }}" class="view-more-btn">{{ cms('homeThree.service_area_start_2.t25') }} <i class="fa-solid fa-arrow-right"></i></a>
                             </div>
                             <div class="wrapper-shape">
                                 <img src="{{ cms_img(cms('homeThree.service_area_start_2.i26')) }}" alt="">
@@ -864,7 +864,7 @@
                             <div class="content">
                                 <h4 class="title">{{ cms('homeThree.service_area_start_2.t28') }}</h4>
                                 <p class="desc">{{ cms('homeThree.service_area_start_2.t29') }}</p>
-                                <a href="{{ cms_url(cms('homeThree.service_area_start_2.l30')) }}" class="view-more-btn">{{ cms('homeThree.service_area_start_2.t31') }} <i class="fa-regular fa-arrow-right"></i></a>
+                                <a href="{{ cms_url(cms('homeThree.service_area_start_2.l30')) }}" class="view-more-btn">{{ cms('homeThree.service_area_start_2.t31') }} <i class="fa-solid fa-arrow-right"></i></a>
                             </div>
                             <div class="wrapper-shape">
                                 <img src="{{ cms_img(cms('homeThree.service_area_start_2.i32')) }}" alt="">
@@ -879,7 +879,7 @@
                             <div class="content">
                                 <h4 class="title">{{ cms('homeThree.service_area_start_2.t34') }}</h4>
                                 <p class="desc">{{ cms('homeThree.service_area_start_2.t35') }}</p>
-                                <a href="{{ cms_url(cms('homeThree.service_area_start_2.l36')) }}" class="view-more-btn">{{ cms('homeThree.service_area_start_2.t37') }} <i class="fa-regular fa-arrow-right"></i></a>
+                                <a href="{{ cms_url(cms('homeThree.service_area_start_2.l36')) }}" class="view-more-btn">{{ cms('homeThree.service_area_start_2.t37') }} <i class="fa-solid fa-arrow-right"></i></a>
                             </div>
                             <div class="wrapper-shape">
                                 <img src="{{ cms_img(cms('homeThree.service_area_start_2.i38')) }}" alt="">
@@ -988,7 +988,7 @@
                                 <li class="two" data-sal="slide-down" data-sal-delay="500" data-sal-duration="800"><i class="fa-solid fa-circle-check"></i>{{ cms('homeThree.hosting_feature_area_start.t5') }}</li>
                                 <li class="three" data-sal="slide-down" data-sal-delay="600" data-sal-duration="800"><i class="fa-solid fa-circle-check"></i>{{ cms('homeThree.hosting_feature_area_start.t6') }}</li>
                             </ul>
-                            <a href="{{ cms_url(cms('homeThree.hosting_feature_area_start.l7')) }}" class="get-started-btn rts-btn" data-sal="slide-down" data-sal-delay="700" data-sal-duration="800">{{ cms('homeThree.hosting_feature_area_start.t8') }} <i class="fa-light fa-angle-right"></i></a>
+                            <a href="{{ cms_url(cms('homeThree.hosting_feature_area_start.l7')) }}" class="get-started-btn rts-btn" data-sal="slide-down" data-sal-delay="700" data-sal-duration="800">{{ cms('homeThree.hosting_feature_area_start.t8') }} <i class="fa-solid fa-angle-right"></i></a>
                         </div>
                     </div>
                 </div>
@@ -1150,7 +1150,7 @@
                                 <h3 class="blog-title"><a href="{{ cms_url(cms('homeThree.blog_start.l6')) }}">{{ cms('homeThree.blog_start.t7') }}</a></h3>
                                 <p class="desc">{{ cms('homeThree.blog_start.t8') }}</p>
 
-                                <a href="{{ cms_url(cms('homeThree.blog_start.l9')) }}" class="read-more-btn">{{ cms('homeThree.blog_start.t10') }} <i class="fa-light fa-angle-right"></i></a>
+                                <a href="{{ cms_url(cms('homeThree.blog_start.l9')) }}" class="read-more-btn">{{ cms('homeThree.blog_start.t10') }} <i class="fa-solid fa-angle-right"></i></a>
                             </div>
                             <div class="blog-shape">
                                 <img src="{{ cms_img(cms('homeThree.blog_start.i11')) }}" alt="">
@@ -1171,7 +1171,7 @@
                                 <h3 class="blog-title"><a href="{{ cms_url(cms('homeThree.blog_start.l15')) }}">{{ cms('homeThree.blog_start.t16') }}</a></h3>
                                 <p class="desc">{{ cms('homeThree.blog_start.t17') }}</p>
 
-                                <a href="{{ cms_url(cms('homeThree.blog_start.l18')) }}" class="read-more-btn">{{ cms('homeThree.blog_start.t19') }} <i class="fa-light fa-angle-right"></i></a>
+                                <a href="{{ cms_url(cms('homeThree.blog_start.l18')) }}" class="read-more-btn">{{ cms('homeThree.blog_start.t19') }} <i class="fa-solid fa-angle-right"></i></a>
                             </div>
                             <div class="blog-shape">
                                 <img src="{{ cms_img(cms('homeThree.blog_start.i20')) }}" alt="">

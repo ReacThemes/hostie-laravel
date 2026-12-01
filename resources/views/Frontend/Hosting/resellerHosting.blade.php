@@ -17,7 +17,7 @@
                         </h1>
                         <p class="slogan" data-sal="slide-down" data-sal-delay="300" data-sal-duration="800">{{ cms('resellerHosting.header_area.t3') }}</p>
                         <div class="hosting-action" data-sal="slide-down" data-sal-delay="400" data-sal-duration="800">
-                            <a href="{{ cms_url(cms('resellerHosting.header_area.l4')) }}" class="btn__two secondary__bg secondary__color">{{ cms('resellerHosting.header_area.t5') }} <i class="fa-regular fa-arrow-right"></i></a>
+                            <a href="{{ cms_url(cms('resellerHosting.header_area.l4')) }}" class="btn__two secondary__bg secondary__color">{{ cms('resellerHosting.header_area.t5') }} <i class="fa-solid fa-arrow-right"></i></a>
                             <a href="#" class="btn__white">{{ cms('resellerHosting.header_area.t6') }}</a>
                         </div>
                     </div>
@@ -77,7 +77,7 @@
                                 </div>
                             </div>
                         </div>
-                        <a href="{{ cms_url(cms('resellerHosting.about_reseller_hosting.l11')) }}" class="btn__two btn__long secondary__bg secondary__color">{{ cms('resellerHosting.about_reseller_hosting.t12') }} <i class="fa-regular fa-arrow-right"></i></a>
+                        <a href="{{ cms_url(cms('resellerHosting.about_reseller_hosting.l11')) }}" class="btn__two btn__long secondary__bg secondary__color">{{ cms('resellerHosting.about_reseller_hosting.t12') }} <i class="fa-solid fa-arrow-right"></i></a>
                     </div>
                 </div>
             </div>

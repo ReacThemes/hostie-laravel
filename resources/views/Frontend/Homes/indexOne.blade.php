@@ -23,9 +23,9 @@
                             {{ cms('homeOne.hero_banner_one.t3') }}</p>
                         <div class="rts-hero__content--group" data-sal="slide-down" data-sal-delay="500" data-sal-duration="800">
                             <a href="{{ cms_url(cms('homeOne.hero_banner_one.l4')) }}" class="primary__btn white__bg">{{ cms('homeOne.hero_banner_one.t5') }} <i
-                                    class="fa-regular fa-long-arrow-right"></i></a>
+                                    class="fa-solid fa-long-arrow-right"></i></a>
                             <a href="{{ cms_url(cms('homeOne.hero_banner_one.l6')) }}" class="btn__zero plan__btn">{{ cms('homeOne.hero_banner_one.t7') }} <i
-                                    class="fa-regular fa-long-arrow-right"></i></a>
+                                    class="fa-solid fa-long-arrow-right"></i></a>
                         </div>
                         <p data-sal="slide-down" data-sal-delay="600" data-sal-duration="800"><img src="{{ cms_img(cms('homeOne.hero_banner_one.i8')) }}" alt="">{{ cms('homeOne.hero_banner_one.t9') }} <span><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span><span rt-price>{{ cms('homeOne.hero_banner_one.t10') }}</span></span> {{ cms('homeOne.hero_banner_one.t11') }}</p>
                     </div>
@@ -142,8 +142,8 @@
                         <h3 class="title" data-sal="slide-down" data-sal-delay="300" data-sal-duration="800">{{ cms('homeOne.hosting_option.t1') }}</h3>
                         <p data-sal="slide-down" data-sal-delay="400" data-sal-duration="800">{{ cms('homeOne.hosting_option.t2') }}</p>
                         <div class="rts-slider__btn hosting-slider">
-                            <div class="slide__btn rts-prev"><i class="fa-light fa-arrow-left"></i></div>
-                            <div class="slide__btn rts-next"><i class="fa-light fa-arrow-right"></i></div>
+                            <div class="slide__btn rts-prev"><i class="fa-solid fa-arrow-left"></i></div>
+                            <div class="slide__btn rts-next"><i class="fa-solid fa-arrow-right"></i></div>
                         </div>
 
                     </div>
@@ -164,7 +164,7 @@
                                     <p class="excerpt">{{ cms('homeOne.hosting_option.t6') }}</p>
                                     <h6 class="price__start">{{ cms('homeOne.hosting_option.t7') }} <span class="currency-symbol mb-0">{{ cms('global.currency.symbol') }}</span> <span class="mb-0" rt-price>{{ cms('homeOne.hosting_option.t8') }}</span>{{ cms('homeOne.hosting_option.t9') }}</h6>
                                     <a href="{{ cms_url(cms('homeOne.hosting_option.l10')) }}" class="primary__btn border__btn">{{ cms('homeOne.hosting_option.t11') }} <i
-                                            class="fa-regular fa-long-arrow-right"></i></a>
+                                            class="fa-solid fa-long-arrow-right"></i></a>
                                 </div>
                             </div>
                             <!-- single package end -->
@@ -178,7 +178,7 @@
                                     <p class="excerpt">{{ cms('homeOne.hosting_option.t15') }}</p>
                                     <h6 class="price__start">{{ cms('homeOne.hosting_option.t16') }} <span class="currency-symbol mb-0">{{ cms('global.currency.symbol') }}</span> <span class="mb-0" rt-price>{{ cms('homeOne.hosting_option.t17') }}</span>{{ cms('homeOne.hosting_option.t18') }}</h6>
                                     <a href="{{ cms_url(cms('homeOne.hosting_option.l19')) }}" class="primary__btn border__btn">{{ cms('homeOne.hosting_option.t20') }} <i
-                                            class="fa-regular fa-long-arrow-right"></i></a>
+                                            class="fa-solid fa-long-arrow-right"></i></a>
                                 </div>
                             </div>
                             <!-- single package end -->
@@ -192,7 +192,7 @@
                                     <p class="excerpt">{{ cms('homeOne.hosting_option.t24') }}</p>
                                     <h6 class="price__start">{{ cms('homeOne.hosting_option.t25') }} <span class="currency-symbol mb-0">{{ cms('global.currency.symbol') }}</span> <span class="mb-0" rt-price>{{ cms('homeOne.hosting_option.t26') }}</span>{{ cms('homeOne.hosting_option.t27') }}</h6>
                                     <a href="{{ cms_url(cms('homeOne.hosting_option.l28')) }}" class="primary__btn border__btn">{{ cms('homeOne.hosting_option.t29') }} <i
-                                            class="fa-regular fa-long-arrow-right"></i></a>
+                                            class="fa-solid fa-long-arrow-right"></i></a>
                                 </div>
                             </div>
                             <!-- single package end -->
@@ -206,7 +206,7 @@
                                     <p class="excerpt">{{ cms('homeOne.hosting_option.t33') }}</p>
                                     <h6 class="price__start">{{ cms('homeOne.hosting_option.t34') }} <span class="currency-symbol mb-0">{{ cms('global.currency.symbol') }}</span> <span class="mb-0" rt-price>{{ cms('homeOne.hosting_option.t35') }}</span>{{ cms('homeOne.hosting_option.t36') }}</h6>
                                     <a href="{{ cms_url(cms('homeOne.hosting_option.l37')) }}" class="primary__btn border__btn">{{ cms('homeOne.hosting_option.t38') }} 
-                                        <i class="fa-regular fa-long-arrow-right"></i>
+                                        <i class="fa-solid fa-long-arrow-right"></i>
                                     </a>
                                 </div>
                             </div>
@@ -324,7 +324,7 @@
                                 {{ cms('homeOne.our_services.t6') }}
                             </p>
                             <a href="{{ cms_url(cms('homeOne.our_services.l7')) }}" class="rts-service__single--btn">{{ cms('homeOne.our_services.t8') }} <i
-                                    class="fa-regular fa-arrow-right"></i></a>
+                                    class="fa-solid fa-arrow-right"></i></a>
                         </div>
                         <!-- single service end -->
                         <!-- single service -->
@@ -337,7 +337,7 @@
                                 {{ cms('homeOne.our_services.t12') }}
                             </p>
                             <a href="{{ cms_url(cms('homeOne.our_services.l13')) }}" class="rts-service__single--btn">{{ cms('homeOne.our_services.t14') }} <i
-                                    class="fa-regular fa-arrow-right"></i></a>
+                                    class="fa-solid fa-arrow-right"></i></a>
                         </div>
                         <!-- single service end -->
                     </div>
@@ -353,7 +353,7 @@
                                 {{ cms('homeOne.our_services.t18') }}
                             </p>
                             <a href="{{ cms_url(cms('homeOne.our_services.l19')) }}" class="rts-service__single--btn">{{ cms('homeOne.our_services.t20') }} <i
-                                    class="fa-regular fa-arrow-right"></i></a>
+                                    class="fa-solid fa-arrow-right"></i></a>
                         </div>
                         <!-- single service end -->
                         <!-- single service -->
@@ -366,7 +366,7 @@
                                 {{ cms('homeOne.our_services.t24') }}
                             </p>
                             <a href="{{ cms_url(cms('homeOne.our_services.l25')) }}" class="rts-service__single--btn">{{ cms('homeOne.our_services.t26') }} <i
-                                    class="fa-regular fa-arrow-right"></i></a>
+                                    class="fa-solid fa-arrow-right"></i></a>
                         </div>
                         <!-- single service end -->
 
@@ -383,7 +383,7 @@
                                 {{ cms('homeOne.our_services.t30') }}
                             </p>
                             <a href="{{ cms_url(cms('homeOne.our_services.l31')) }}" class="rts-service__single--btn">{{ cms('homeOne.our_services.t32') }} <i
-                                    class="fa-regular fa-arrow-right"></i></a>
+                                    class="fa-solid fa-arrow-right"></i></a>
                         </div>
                         <!-- single service end -->
                         <!-- single service -->
@@ -396,7 +396,7 @@
                                 {{ cms('homeOne.our_services.t36') }}
                             </p>
                             <a href="{{ cms_url(cms('homeOne.our_services.l37')) }}" class="rts-service__single--btn">{{ cms('homeOne.our_services.t38') }} <i
-                                    class="fa-regular fa-arrow-right"></i></a>
+                                    class="fa-solid fa-arrow-right"></i></a>
                         </div>
                         <!-- single service end -->
                     </div>
@@ -412,7 +412,7 @@
                                 {{ cms('homeOne.our_services.t42') }}
                             </p>
                             <a href="{{ cms_url(cms('homeOne.our_services.l43')) }}" class="rts-service__single--btn">{{ cms('homeOne.our_services.t44') }} <i
-                                    class="fa-regular fa-arrow-right"></i></a>
+                                    class="fa-solid fa-arrow-right"></i></a>
                         </div>
                         <!-- single service end -->
                         <!-- single service -->
@@ -425,7 +425,7 @@
                                 {{ cms('homeOne.our_services.t48') }}
                             </p>
                             <a href="{{ cms_url(cms('homeOne.our_services.l49')) }}" class="rts-service__single--btn">{{ cms('homeOne.our_services.t50') }} <i
-                                    class="fa-regular fa-arrow-right"></i></a>
+                                    class="fa-solid fa-arrow-right"></i></a>
                         </div>
                         <!-- single service end -->
                     </div>
@@ -727,15 +727,15 @@
                                 </tr>
                                 <tr data-filter="hardware" class="">
                                     <td class="package__left">{{ cms('homeOne.plan.t43') }}</td>
-                                    <td class="package__item"><i class="fa-regular fa-check"></i></td>
-                                    <td class="package__item"><i class="fa-regular fa-check"></i></td>
-                                    <td class="package__item"><i class="fa-regular fa-check"></i></td>
+                                    <td class="package__item"><i class="fa-solid fa-check"></i></td>
+                                    <td class="package__item"><i class="fa-solid fa-check"></i></td>
+                                    <td class="package__item"><i class="fa-solid fa-check"></i></td>
                                 </tr>
                                 <tr data-filter="hardware" class="">
                                     <td class="package__left">{{ cms('homeOne.plan.t44') }}</td>
-                                    <td class="package__item"><i class="fa-regular fa-check"></i></td>
-                                    <td class="package__item"><i class="fa-regular fa-check"></i></td>
-                                    <td class="package__item"><i class="fa-regular fa-check"></i></td>
+                                    <td class="package__item"><i class="fa-solid fa-check"></i></td>
+                                    <td class="package__item"><i class="fa-solid fa-check"></i></td>
+                                    <td class="package__item"><i class="fa-solid fa-check"></i></td>
                                 </tr>
                             </tbody>
                         </table>
@@ -961,7 +961,7 @@
                         <h3 class="cta__title" data-sal="slide-down" data-sal-delay="300" data-sal-duration="800">
                             {{ cms('homeOne.cta_area.t1') }}</h3>
                         <p data-sal="slide-down" data-sal-delay="400" data-sal-duration="800">{{ cms('homeOne.cta_area.t2') }}</p>
-                        <a data-sal="slide-down" data-sal-delay="500" data-sal-duration="800" href="#" class="primary__btn secondary__bg">{{ cms('homeOne.cta_area.t3') }} <i class="fa-regular fa-arrow-right"></i></a>
+                        <a data-sal="slide-down" data-sal-delay="500" data-sal-duration="800" href="#" class="primary__btn secondary__bg">{{ cms('homeOne.cta_area.t3') }} <i class="fa-solid fa-arrow-right"></i></a>
                     </div>
                     <div class="rts-cta__right">
                         <div class="cta-image">

@@ -81,7 +81,7 @@
                     <form action="#" class="newsletter mx-40">
                         <input type="email" class="home-one" name="email" placeholder="{{ cms('footer_one.top.t51') }}" required>
                         <span class="icon"><i class="fa-regular fa-envelope-open"></i></span>
-                        <button type="submit" aria-label="Submit"><i class="fa-regular fa-arrow-right"></i></button>
+                        <button type="submit" aria-label="Submit"><i class="fa-solid fa-arrow-right"></i></button>
                     </form>
                     <div class="social__media">
                         <h5>{{ cms('footer_one.top.t52') }}</h5>

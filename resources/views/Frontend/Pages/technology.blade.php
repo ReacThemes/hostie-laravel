@@ -147,7 +147,7 @@
                             {{ cms('technology.about_reseller_hosting.t2') }}</p>
 
                         <a href="{{ cms_url(cms('technology.about_reseller_hosting.l3')) }}" class="btn__two btn__long secondary__bg secondary__color">{{ cms('technology.about_reseller_hosting.t4') }} <i
-                                class="fa-regular fa-arrow-right"></i></a>
+                                class="fa-solid fa-arrow-right"></i></a>
                     </div>
                 </div>
                 <div class="col-lg-6  padding-bottom-75">

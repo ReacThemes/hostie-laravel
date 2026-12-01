@@ -32,3 +32,4 @@ yarn-error.log
 !/storage/app/public/.gitignore
 /storage/logs/*.log
 Thumbs.db
+/storage/app/installed.lock

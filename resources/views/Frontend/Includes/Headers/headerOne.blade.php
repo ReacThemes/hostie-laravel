@@ -45,7 +45,7 @@
                 <!-- FOR HEADER RIGHT -->
                 <div class="rts-header__right">
                     <a href="{{ cms_url($hm['button_url']) }}" class="login__btn" @if(!empty($hm['button_new_tab'])) target="_blank" @endif>{{ $hm['button_label'] }}</a>
-                    <button id="menu-btn" aria-label="Menu" class="mobile__active menu-btn"><i class="fa-sharp fa-solid fa-bars"></i></button>
+                    <button id="menu-btn" aria-label="Menu" class="mobile__active menu-btn"><i class="fa-solid fa-bars"></i></button>
                 </div>
             </div>
         </div>

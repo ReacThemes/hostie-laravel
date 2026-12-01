@@ -18,7 +18,7 @@
                             </h1>
                             <p class="slogan" data-sal="slide-down" data-sal-delay="300" data-sal-duration="800">{{ cms('affiliate.header_area.t3') }}</p>
                             <div class="hosting-action" data-sal="slide-down" data-sal-delay="100" data-sal-duration="800">
-                                <a href="{{ cms_url(cms('affiliate.header_area.l4')) }}" class="btn__two secondary__bg secondary__color">{{ cms('affiliate.header_area.t5') }} <i class="fa-regular fa-arrow-right"></i></a>
+                                <a href="{{ cms_url(cms('affiliate.header_area.l4')) }}" class="btn__two secondary__bg secondary__color">{{ cms('affiliate.header_area.t5') }} <i class="fa-solid fa-arrow-right"></i></a>
                                 <a href="{{ cms_url(cms('affiliate.header_area.l6')) }}" class="btn__white">{{ cms('affiliate.header_area.t7') }}</a>
                             </div>
                         </div>
@@ -117,7 +117,7 @@
                         <p>
                             {{ cms('affiliate.affiliate_feature.t26') }}
                         </p>
-                        <a href="{{ cms_url(cms('affiliate.affiliate_feature.l27')) }}" class="rts-btn btn__long primary__bg white__color">{{ cms('affiliate.affiliate_feature.t28') }} <i class="fa-regular fa-arrow-right"></i></a>
+                        <a href="{{ cms_url(cms('affiliate.affiliate_feature.l27')) }}" class="rts-btn btn__long primary__bg white__color">{{ cms('affiliate.affiliate_feature.t28') }} <i class="fa-solid fa-arrow-right"></i></a>
                     </div>
                 </div>
                 <div class="col-lg-7">
@@ -407,7 +407,7 @@
                             {{ cms('affiliate.become_an_affiliate.t1') }}
                         </h3>
                         <p>{{ cms('affiliate.become_an_affiliate.t2') }}</p>
-                        <a href="{{ cms_url(cms('affiliate.become_an_affiliate.l3')) }}" class="rts-btn btn__long primary__bg white__color">{{ cms('affiliate.become_an_affiliate.t4') }} <i class="fa-regular fa-arrow-right"></i></a>
+                        <a href="{{ cms_url(cms('affiliate.become_an_affiliate.l3')) }}" class="rts-btn btn__long primary__bg white__color">{{ cms('affiliate.become_an_affiliate.t4') }} <i class="fa-solid fa-arrow-right"></i></a>
                     </div>
                 </div>
                 <div class="col-lg-7">
@@ -521,7 +521,7 @@
                             <p class="card-feature__single--description">
                                 {{ cms('affiliate.promote_hostie.t4') }}
                             </p>
-                            <a href="#" class="readmore"><i class="fa-regular fa-arrow-right"></i></a>
+                            <a href="#" class="readmore"><i class="fa-solid fa-arrow-right"></i></a>
                         </div>
                     </div>
                 </div>
@@ -539,7 +539,7 @@
                             <p class="card-feature__single--description">
                                 {{ cms('affiliate.promote_hostie.t6') }}
                             </p>
-                            <a href="#" class="readmore"><i class="fa-regular fa-arrow-right"></i></a>
+                            <a href="#" class="readmore"><i class="fa-solid fa-arrow-right"></i></a>
                         </div>
                     </div>
                 </div>
@@ -557,7 +557,7 @@
                             <p class="card-feature__single--description">
                                 {{ cms('affiliate.promote_hostie.t8') }}
                             </p>
-                            <a href="#" class="readmore"><i class="fa-regular fa-arrow-right"></i></a>
+                            <a href="#" class="readmore"><i class="fa-solid fa-arrow-right"></i></a>
                         </div>
                     </div>
                 </div>
@@ -575,7 +575,7 @@
                             <p class="card-feature__single--description">
                                 {{ cms('affiliate.promote_hostie.t10') }}
                             </p>
-                            <a href="#" class="readmore"><i class="fa-regular fa-arrow-right"></i></a>
+                            <a href="#" class="readmore"><i class="fa-solid fa-arrow-right"></i></a>
                         </div>
                     </div>
                 </div>

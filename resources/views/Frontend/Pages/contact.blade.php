@@ -17,7 +17,7 @@
                         </h1>
                         <p class="slogan">{{ cms('contact.header_area.t3') }}</p>
                         <div class="hosting-action">
-                            <a href="#" class="btn__two secondary__bg secondary__color">{{ cms('contact.header_area.t4') }} <i class="fa-regular fa-arrow-right"></i></a>
+                            <a href="#" class="btn__two secondary__bg secondary__color">{{ cms('contact.header_area.t4') }} <i class="fa-solid fa-arrow-right"></i></a>
                         </div>
                     </div>
                     <div class="rts-hosting-banner__image contact">
@@ -41,7 +41,7 @@
                     <div class="single-contact-method">
                         <div class="method">
                             <div class="icon">
-                                <i class="fa-thin fa-map-location-dot"></i>
+                                <i class="fa-solid fa-map-location-dot"></i>
                             </div>
                             <div class="content w-220">
                                 <h5 class="info mb-0">{{ cms('contact.contact_start.t1') }}</h5>
@@ -53,7 +53,7 @@
                     <div class="single-contact-method">
                         <div class="method">
                             <div class="icon">
-                                <i class="fa-thin fa-envelope-open"></i>
+                                <i class="fa-regular fa-envelope-open"></i>
                             </div>
                             <div class="content w-220">
                                 <h5 class="info mb-0">
@@ -68,7 +68,7 @@
                     <div class="single-contact-method">
                         <div class="method">
                             <div class="icon">
-                                <i class="fa-thin fa-phone"></i>
+                                <i class="fa-solid fa-phone"></i>
                             </div>
                             <div class="content w-220">
                                 <h5 class="info mb-0">

@@ -549,7 +549,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">{{ cms('homeSeven.pricing_plan_2.t52') }}</div>
-                                            <a href="{{ cms_url(cms('homeSeven.pricing_plan_2.l53')) }}" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> {{ cms('homeSeven.pricing_plan_2.t54') }}</a>
+                                            <a href="{{ cms_url(cms('homeSeven.pricing_plan_2.l53')) }}" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> {{ cms('homeSeven.pricing_plan_2.t54') }}</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -578,7 +578,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">{{ cms('homeSeven.pricing_plan_2.t61') }}</div>
-                                            <a href="{{ cms_url(cms('homeSeven.pricing_plan_2.l62')) }}" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> {{ cms('homeSeven.pricing_plan_2.t63') }}</a>
+                                            <a href="{{ cms_url(cms('homeSeven.pricing_plan_2.l62')) }}" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> {{ cms('homeSeven.pricing_plan_2.t63') }}</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -590,11 +590,11 @@
                                                 <span class="current__pricing">{{ cms('homeSeven.pricing_plan_2.t66') }}</span>
                                             </div>
                                             <div class="game__single__box__meta__rating">
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
                                             </div>
                                         </div>
                                     </div>
@@ -613,7 +613,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">{{ cms('homeSeven.pricing_plan_2.t69') }}</div>
-                                            <a href="{{ cms_url(cms('homeSeven.pricing_plan_2.l70')) }}" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> {{ cms('homeSeven.pricing_plan_2.t71') }}</a>
+                                            <a href="{{ cms_url(cms('homeSeven.pricing_plan_2.l70')) }}" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> {{ cms('homeSeven.pricing_plan_2.t71') }}</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -642,7 +642,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">{{ cms('homeSeven.pricing_plan_2.t78') }}</div>
-                                            <a href="{{ cms_url(cms('homeSeven.pricing_plan_2.l79')) }}" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> {{ cms('homeSeven.pricing_plan_2.t80') }}</a>
+                                            <a href="{{ cms_url(cms('homeSeven.pricing_plan_2.l79')) }}" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> {{ cms('homeSeven.pricing_plan_2.t80') }}</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -671,7 +671,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">{{ cms('homeSeven.pricing_plan_2.t87') }}</div>
-                                            <a href="{{ cms_url(cms('homeSeven.pricing_plan_2.l88')) }}" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> {{ cms('homeSeven.pricing_plan_2.t89') }}</a>
+                                            <a href="{{ cms_url(cms('homeSeven.pricing_plan_2.l88')) }}" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> {{ cms('homeSeven.pricing_plan_2.t89') }}</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -700,7 +700,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">{{ cms('homeSeven.pricing_plan_2.t96') }}</div>
-                                            <a href="{{ cms_url(cms('homeSeven.pricing_plan_2.l97')) }}" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> {{ cms('homeSeven.pricing_plan_2.t98') }}</a>
+                                            <a href="{{ cms_url(cms('homeSeven.pricing_plan_2.l97')) }}" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> {{ cms('homeSeven.pricing_plan_2.t98') }}</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -712,11 +712,11 @@
                                                 <span class="current__pricing">{{ cms('homeSeven.pricing_plan_2.t101') }}</span>
                                             </div>
                                             <div class="game__single__box__meta__rating">
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
                                             </div>
                                         </div>
                                     </div>
@@ -735,7 +735,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">{{ cms('homeSeven.pricing_plan_2.t104') }}</div>
-                                            <a href="{{ cms_url(cms('homeSeven.pricing_plan_2.l105')) }}" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> {{ cms('homeSeven.pricing_plan_2.t106') }}</a>
+                                            <a href="{{ cms_url(cms('homeSeven.pricing_plan_2.l105')) }}" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> {{ cms('homeSeven.pricing_plan_2.t106') }}</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -750,11 +750,11 @@
                                                 <span class="current__pricing">{{ cms('homeSeven.pricing_plan_2.t110') }}</span>
                                             </div>
                                             <div class="game__single__box__meta__rating">
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
                                             </div>
                                         </div>
                                     </div>
@@ -773,7 +773,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">{{ cms('homeSeven.pricing_plan_2.t113') }}</div>
-                                            <a href="{{ cms_url(cms('homeSeven.pricing_plan_2.l114')) }}" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> {{ cms('homeSeven.pricing_plan_2.t115') }}</a>
+                                            <a href="{{ cms_url(cms('homeSeven.pricing_plan_2.l114')) }}" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> {{ cms('homeSeven.pricing_plan_2.t115') }}</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -807,7 +807,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">{{ cms('homeSeven.pricing_plan_2.t122') }}</div>
-                                            <a href="{{ cms_url(cms('homeSeven.pricing_plan_2.l123')) }}" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> {{ cms('homeSeven.pricing_plan_2.t124') }}</a>
+                                            <a href="{{ cms_url(cms('homeSeven.pricing_plan_2.l123')) }}" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> {{ cms('homeSeven.pricing_plan_2.t124') }}</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -819,11 +819,11 @@
                                                 <span class="current__pricing">{{ cms('homeSeven.pricing_plan_2.t127') }}</span>
                                             </div>
                                             <div class="game__single__box__meta__rating">
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
                                             </div>
                                         </div>
                                     </div>
@@ -842,7 +842,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">{{ cms('homeSeven.pricing_plan_2.t130') }}</div>
-                                            <a href="{{ cms_url(cms('homeSeven.pricing_plan_2.l131')) }}" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> {{ cms('homeSeven.pricing_plan_2.t132') }}</a>
+                                            <a href="{{ cms_url(cms('homeSeven.pricing_plan_2.l131')) }}" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> {{ cms('homeSeven.pricing_plan_2.t132') }}</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -871,7 +871,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">{{ cms('homeSeven.pricing_plan_2.t139') }}</div>
-                                            <a href="{{ cms_url(cms('homeSeven.pricing_plan_2.l140')) }}" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> {{ cms('homeSeven.pricing_plan_2.t141') }}</a>
+                                            <a href="{{ cms_url(cms('homeSeven.pricing_plan_2.l140')) }}" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> {{ cms('homeSeven.pricing_plan_2.t141') }}</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -900,7 +900,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">{{ cms('homeSeven.pricing_plan_2.t148') }}</div>
-                                            <a href="{{ cms_url(cms('homeSeven.pricing_plan_2.l149')) }}" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> {{ cms('homeSeven.pricing_plan_2.t150') }}</a>
+                                            <a href="{{ cms_url(cms('homeSeven.pricing_plan_2.l149')) }}" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> {{ cms('homeSeven.pricing_plan_2.t150') }}</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -929,7 +929,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">{{ cms('homeSeven.pricing_plan_2.t157') }}</div>
-                                            <a href="{{ cms_url(cms('homeSeven.pricing_plan_2.l158')) }}" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> {{ cms('homeSeven.pricing_plan_2.t159') }}</a>
+                                            <a href="{{ cms_url(cms('homeSeven.pricing_plan_2.l158')) }}" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> {{ cms('homeSeven.pricing_plan_2.t159') }}</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -944,11 +944,11 @@
                                                 <span class="current__pricing">{{ cms('homeSeven.pricing_plan_2.t163') }}</span>
                                             </div>
                                             <div class="game__single__box__meta__rating">
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
                                             </div>
                                         </div>
                                     </div>
@@ -967,7 +967,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">{{ cms('homeSeven.pricing_plan_2.t166') }}</div>
-                                            <a href="{{ cms_url(cms('homeSeven.pricing_plan_2.l167')) }}" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> {{ cms('homeSeven.pricing_plan_2.t168') }}</a>
+                                            <a href="{{ cms_url(cms('homeSeven.pricing_plan_2.l167')) }}" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> {{ cms('homeSeven.pricing_plan_2.t168') }}</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -1000,7 +1000,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">{{ cms('homeSeven.pricing_plan_2.t175') }}</div>
-                                            <a href="{{ cms_url(cms('homeSeven.pricing_plan_2.l176')) }}" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> {{ cms('homeSeven.pricing_plan_2.t177') }}</a>
+                                            <a href="{{ cms_url(cms('homeSeven.pricing_plan_2.l176')) }}" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> {{ cms('homeSeven.pricing_plan_2.t177') }}</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -1029,7 +1029,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">{{ cms('homeSeven.pricing_plan_2.t184') }}</div>
-                                            <a href="{{ cms_url(cms('homeSeven.pricing_plan_2.l185')) }}" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> {{ cms('homeSeven.pricing_plan_2.t186') }}</a>
+                                            <a href="{{ cms_url(cms('homeSeven.pricing_plan_2.l185')) }}" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> {{ cms('homeSeven.pricing_plan_2.t186') }}</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -1058,7 +1058,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">{{ cms('homeSeven.pricing_plan_2.t193') }}</div>
-                                            <a href="{{ cms_url(cms('homeSeven.pricing_plan_2.l194')) }}" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> {{ cms('homeSeven.pricing_plan_2.t195') }}</a>
+                                            <a href="{{ cms_url(cms('homeSeven.pricing_plan_2.l194')) }}" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> {{ cms('homeSeven.pricing_plan_2.t195') }}</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -1087,7 +1087,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">{{ cms('homeSeven.pricing_plan_2.t202') }}</div>
-                                            <a href="{{ cms_url(cms('homeSeven.pricing_plan_2.l203')) }}" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> {{ cms('homeSeven.pricing_plan_2.t204') }}</a>
+                                            <a href="{{ cms_url(cms('homeSeven.pricing_plan_2.l203')) }}" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> {{ cms('homeSeven.pricing_plan_2.t204') }}</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -1099,11 +1099,11 @@
                                                 <span class="current__pricing">{{ cms('homeSeven.pricing_plan_2.t207') }}</span>
                                             </div>
                                             <div class="game__single__box__meta__rating">
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
                                             </div>
                                         </div>
                                     </div>
@@ -1122,7 +1122,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">{{ cms('homeSeven.pricing_plan_2.t210') }}</div>
-                                            <a href="{{ cms_url(cms('homeSeven.pricing_plan_2.l211')) }}" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> {{ cms('homeSeven.pricing_plan_2.t212') }}</a>
+                                            <a href="{{ cms_url(cms('homeSeven.pricing_plan_2.l211')) }}" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> {{ cms('homeSeven.pricing_plan_2.t212') }}</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -1137,11 +1137,11 @@
                                                 <span class="current__pricing">{{ cms('homeSeven.pricing_plan_2.t216') }}</span>
                                             </div>
                                             <div class="game__single__box__meta__rating">
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
                                             </div>
                                         </div>
                                     </div>
@@ -1164,7 +1164,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">{{ cms('homeSeven.pricing_plan_2.t219') }}</div>
-                                            <a href="{{ cms_url(cms('homeSeven.pricing_plan_2.l220')) }}" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> {{ cms('homeSeven.pricing_plan_2.t221') }}</a>
+                                            <a href="{{ cms_url(cms('homeSeven.pricing_plan_2.l220')) }}" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> {{ cms('homeSeven.pricing_plan_2.t221') }}</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -1193,7 +1193,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">{{ cms('homeSeven.pricing_plan_2.t228') }}</div>
-                                            <a href="{{ cms_url(cms('homeSeven.pricing_plan_2.l229')) }}" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> {{ cms('homeSeven.pricing_plan_2.t230') }}</a>
+                                            <a href="{{ cms_url(cms('homeSeven.pricing_plan_2.l229')) }}" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> {{ cms('homeSeven.pricing_plan_2.t230') }}</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -1222,7 +1222,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">{{ cms('homeSeven.pricing_plan_2.t237') }}</div>
-                                            <a href="{{ cms_url(cms('homeSeven.pricing_plan_2.l238')) }}" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> {{ cms('homeSeven.pricing_plan_2.t239') }}</a>
+                                            <a href="{{ cms_url(cms('homeSeven.pricing_plan_2.l238')) }}" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> {{ cms('homeSeven.pricing_plan_2.t239') }}</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -1251,7 +1251,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">{{ cms('homeSeven.pricing_plan_2.t246') }}</div>
-                                            <a href="{{ cms_url(cms('homeSeven.pricing_plan_2.l247')) }}" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> {{ cms('homeSeven.pricing_plan_2.t248') }}</a>
+                                            <a href="{{ cms_url(cms('homeSeven.pricing_plan_2.l247')) }}" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> {{ cms('homeSeven.pricing_plan_2.t248') }}</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -1263,11 +1263,11 @@
                                                 <span class="current__pricing">{{ cms('homeSeven.pricing_plan_2.t251') }}</span>
                                             </div>
                                             <div class="game__single__box__meta__rating">
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
                                             </div>
                                         </div>
                                     </div>
@@ -1286,7 +1286,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">{{ cms('homeSeven.pricing_plan_2.t254') }}</div>
-                                            <a href="{{ cms_url(cms('homeSeven.pricing_plan_2.l255')) }}" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> {{ cms('homeSeven.pricing_plan_2.t256') }}</a>
+                                            <a href="{{ cms_url(cms('homeSeven.pricing_plan_2.l255')) }}" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> {{ cms('homeSeven.pricing_plan_2.t256') }}</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -1301,11 +1301,11 @@
                                                 <span class="current__pricing">{{ cms('homeSeven.pricing_plan_2.t260') }}</span>
                                             </div>
                                             <div class="game__single__box__meta__rating">
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
                                             </div>
                                         </div>
                                     </div>
@@ -1324,7 +1324,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">{{ cms('homeSeven.pricing_plan_2.t263') }}</div>
-                                            <a href="{{ cms_url(cms('homeSeven.pricing_plan_2.l264')) }}" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> {{ cms('homeSeven.pricing_plan_2.t265') }}</a>
+                                            <a href="{{ cms_url(cms('homeSeven.pricing_plan_2.l264')) }}" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> {{ cms('homeSeven.pricing_plan_2.t265') }}</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -1357,7 +1357,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">{{ cms('homeSeven.pricing_plan_2.t272') }}</div>
-                                            <a href="{{ cms_url(cms('homeSeven.pricing_plan_2.l273')) }}" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> {{ cms('homeSeven.pricing_plan_2.t274') }}</a>
+                                            <a href="{{ cms_url(cms('homeSeven.pricing_plan_2.l273')) }}" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> {{ cms('homeSeven.pricing_plan_2.t274') }}</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -1386,7 +1386,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">{{ cms('homeSeven.pricing_plan_2.t281') }}</div>
-                                            <a href="{{ cms_url(cms('homeSeven.pricing_plan_2.l282')) }}" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> {{ cms('homeSeven.pricing_plan_2.t283') }}</a>
+                                            <a href="{{ cms_url(cms('homeSeven.pricing_plan_2.l282')) }}" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> {{ cms('homeSeven.pricing_plan_2.t283') }}</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -1398,11 +1398,11 @@
                                                 <span class="current__pricing">{{ cms('homeSeven.pricing_plan_2.t286') }}</span>
                                             </div>
                                             <div class="game__single__box__meta__rating">
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
                                             </div>
                                         </div>
                                     </div>
@@ -1421,7 +1421,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">{{ cms('homeSeven.pricing_plan_2.t289') }}</div>
-                                            <a href="{{ cms_url(cms('homeSeven.pricing_plan_2.l290')) }}" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> {{ cms('homeSeven.pricing_plan_2.t291') }}</a>
+                                            <a href="{{ cms_url(cms('homeSeven.pricing_plan_2.l290')) }}" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> {{ cms('homeSeven.pricing_plan_2.t291') }}</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -1450,7 +1450,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">{{ cms('homeSeven.pricing_plan_2.t298') }}</div>
-                                            <a href="{{ cms_url(cms('homeSeven.pricing_plan_2.l299')) }}" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> {{ cms('homeSeven.pricing_plan_2.t300') }}</a>
+                                            <a href="{{ cms_url(cms('homeSeven.pricing_plan_2.l299')) }}" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> {{ cms('homeSeven.pricing_plan_2.t300') }}</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -1479,7 +1479,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">{{ cms('homeSeven.pricing_plan_2.t307') }}</div>
-                                            <a href="{{ cms_url(cms('homeSeven.pricing_plan_2.l308')) }}" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> {{ cms('homeSeven.pricing_plan_2.t309') }}</a>
+                                            <a href="{{ cms_url(cms('homeSeven.pricing_plan_2.l308')) }}" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> {{ cms('homeSeven.pricing_plan_2.t309') }}</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -1494,11 +1494,11 @@
                                                 <span class="current__pricing">{{ cms('homeSeven.pricing_plan_2.t313') }}</span>
                                             </div>
                                             <div class="game__single__box__meta__rating">
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
                                             </div>
                                         </div>
                                     </div>
@@ -1517,7 +1517,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">{{ cms('homeSeven.pricing_plan_2.t316') }}</div>
-                                            <a href="{{ cms_url(cms('homeSeven.pricing_plan_2.l317')) }}" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> {{ cms('homeSeven.pricing_plan_2.t318') }}</a>
+                                            <a href="{{ cms_url(cms('homeSeven.pricing_plan_2.l317')) }}" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> {{ cms('homeSeven.pricing_plan_2.t318') }}</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -1550,7 +1550,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">{{ cms('homeSeven.pricing_plan_2.t325') }}</div>
-                                            <a href="{{ cms_url(cms('homeSeven.pricing_plan_2.l326')) }}" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> {{ cms('homeSeven.pricing_plan_2.t327') }}</a>
+                                            <a href="{{ cms_url(cms('homeSeven.pricing_plan_2.l326')) }}" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> {{ cms('homeSeven.pricing_plan_2.t327') }}</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -1562,11 +1562,11 @@
                                                 <span class="current__pricing">{{ cms('homeSeven.pricing_plan_2.t330') }}</span>
                                             </div>
                                             <div class="game__single__box__meta__rating">
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
                                             </div>
                                         </div>
                                     </div>
@@ -1585,7 +1585,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">{{ cms('homeSeven.pricing_plan_2.t333') }}</div>
-                                            <a href="{{ cms_url(cms('homeSeven.pricing_plan_2.l334')) }}" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> {{ cms('homeSeven.pricing_plan_2.t335') }}</a>
+                                            <a href="{{ cms_url(cms('homeSeven.pricing_plan_2.l334')) }}" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> {{ cms('homeSeven.pricing_plan_2.t335') }}</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -1614,7 +1614,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">{{ cms('homeSeven.pricing_plan_2.t342') }}</div>
-                                            <a href="{{ cms_url(cms('homeSeven.pricing_plan_2.l343')) }}" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> {{ cms('homeSeven.pricing_plan_2.t344') }}</a>
+                                            <a href="{{ cms_url(cms('homeSeven.pricing_plan_2.l343')) }}" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> {{ cms('homeSeven.pricing_plan_2.t344') }}</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -1626,11 +1626,11 @@
                                                 <span class="current__pricing">{{ cms('homeSeven.pricing_plan_2.t347') }}</span>
                                             </div>
                                             <div class="game__single__box__meta__rating">
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
                                             </div>
                                         </div>
                                     </div>
@@ -1649,7 +1649,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">{{ cms('homeSeven.pricing_plan_2.t350') }}</div>
-                                            <a href="{{ cms_url(cms('homeSeven.pricing_plan_2.l351')) }}" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> {{ cms('homeSeven.pricing_plan_2.t352') }}</a>
+                                            <a href="{{ cms_url(cms('homeSeven.pricing_plan_2.l351')) }}" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> {{ cms('homeSeven.pricing_plan_2.t352') }}</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -1664,11 +1664,11 @@
                                                 <span class="current__pricing">{{ cms('homeSeven.pricing_plan_2.t356') }}</span>
                                             </div>
                                             <div class="game__single__box__meta__rating">
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
                                             </div>
                                         </div>
                                     </div>
@@ -1687,7 +1687,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">{{ cms('homeSeven.pricing_plan_2.t359') }}</div>
-                                            <a href="{{ cms_url(cms('homeSeven.pricing_plan_2.l360')) }}" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> {{ cms('homeSeven.pricing_plan_2.t361') }}</a>
+                                            <a href="{{ cms_url(cms('homeSeven.pricing_plan_2.l360')) }}" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> {{ cms('homeSeven.pricing_plan_2.t361') }}</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">

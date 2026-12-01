@@ -22,9 +22,9 @@
                             {{ cms('homeNine.hero_banner_one.t2') }}</p>
                         <div class="rts-hero__content--group" data-sal="slide-down" data-sal-delay="500" data-sal-duration="800">
                             <a href="{{ cms_url(cms('homeNine.hero_banner_one.l3')) }}" class="primary__btn white__bg">{{ cms('homeNine.hero_banner_one.t4') }} <i
-                                    class="fa-regular fa-long-arrow-right"></i></a>
+                                    class="fa-solid fa-long-arrow-right"></i></a>
                             <a href="{{ cms_url(cms('homeNine.hero_banner_one.l5')) }}" class="btn__zero plan__btn">{{ cms('homeNine.hero_banner_one.t6') }} <i
-                                    class="fa-regular fa-long-arrow-right"></i></a>
+                                    class="fa-solid fa-long-arrow-right"></i></a>
                         </div>
                     </div>
                 </div>
@@ -42,8 +42,8 @@
                         <h3 class="title" data-sal="slide-down" data-sal-delay="300" data-sal-duration="800">{{ cms('homeNine.hosting_option.t1') }}</h3>
                         <p data-sal="slide-down" data-sal-delay="400" data-sal-duration="800">{{ cms('homeNine.hosting_option.t2') }}</p>
                         <div class="rts-slider__btn hosting-slider">
-                            <div class="slide__btn rts-prev"><i class="fa-light fa-arrow-left"></i></div>
-                            <div class="slide__btn rts-next"><i class="fa-light fa-arrow-right"></i></div>
+                            <div class="slide__btn rts-prev"><i class="fa-solid fa-arrow-left"></i></div>
+                            <div class="slide__btn rts-next"><i class="fa-solid fa-arrow-right"></i></div>
                         </div>
 
                     </div>
@@ -64,7 +64,7 @@
                                     <p class="excerpt">{{ cms('homeNine.hosting_option.t6') }}</p>
                                     <h6 class="price__start">{{ cms('homeNine.hosting_option.t7') }}</h6>
                                     <a href="{{ cms_url(cms('homeNine.hosting_option.l8')) }}" class="primary__btn border__btn">{{ cms('homeNine.hosting_option.t9') }} <i
-                                            class="fa-regular fa-long-arrow-right"></i></a>
+                                            class="fa-solid fa-long-arrow-right"></i></a>
                                 </div>
                             </div>
                             <!-- single package end -->
@@ -78,7 +78,7 @@
                                     <p class="excerpt">{{ cms('homeNine.hosting_option.t13') }}</p>
                                     <h6 class="price__start">{{ cms('homeNine.hosting_option.t14') }}</h6>
                                     <a href="{{ cms_url(cms('homeNine.hosting_option.l15')) }}" class="primary__btn border__btn">{{ cms('homeNine.hosting_option.t16') }} <i
-                                            class="fa-regular fa-long-arrow-right"></i></a>
+                                            class="fa-solid fa-long-arrow-right"></i></a>
                                 </div>
                             </div>
                             <!-- single package end -->
@@ -92,7 +92,7 @@
                                     <p class="excerpt">{{ cms('homeNine.hosting_option.t20') }}</p>
                                     <h6 class="price__start">{{ cms('homeNine.hosting_option.t21') }}</h6>
                                     <a href="{{ cms_url(cms('homeNine.hosting_option.l22')) }}" class="primary__btn border__btn">{{ cms('homeNine.hosting_option.t23') }} <i
-                                            class="fa-regular fa-long-arrow-right"></i></a>
+                                            class="fa-solid fa-long-arrow-right"></i></a>
                                 </div>
                             </div>
                             <!-- single package end -->
@@ -106,7 +106,7 @@
                                     <p class="excerpt">{{ cms('homeNine.hosting_option.t27') }}</p>
                                     <h6 class="price__start">{{ cms('homeNine.hosting_option.t28') }}</h6>
                                     <a href="{{ cms_url(cms('homeNine.hosting_option.l29')) }}" class="primary__btn border__btn">{{ cms('homeNine.hosting_option.t30') }} <i
-                                            class="fa-regular fa-long-arrow-right"></i></a>
+                                            class="fa-solid fa-long-arrow-right"></i></a>
                                 </div>
                             </div>
                             <!-- single package end -->
@@ -302,15 +302,15 @@
                                 </tr>
                                 <tr data-filter="hardware" class="">
                                     <td class="package__left">{{ cms('homeNine.plan.t37') }}</td>
-                                    <td class="package__item"><i class="fa-regular fa-check"></i></td>
-                                    <td class="package__item"><i class="fa-regular fa-check"></i></td>
-                                    <td class="package__item"><i class="fa-regular fa-check"></i></td>
+                                    <td class="package__item"><i class="fa-solid fa-check"></i></td>
+                                    <td class="package__item"><i class="fa-solid fa-check"></i></td>
+                                    <td class="package__item"><i class="fa-solid fa-check"></i></td>
                                 </tr>
                                 <tr data-filter="hardware" class="">
                                     <td class="package__left">{{ cms('homeNine.plan.t38') }}</td>
-                                    <td class="package__item"><i class="fa-regular fa-check"></i></td>
-                                    <td class="package__item"><i class="fa-regular fa-check"></i></td>
-                                    <td class="package__item"><i class="fa-regular fa-check"></i></td>
+                                    <td class="package__item"><i class="fa-solid fa-check"></i></td>
+                                    <td class="package__item"><i class="fa-solid fa-check"></i></td>
+                                    <td class="package__item"><i class="fa-solid fa-check"></i></td>
                                 </tr>
                             </tbody>
                         </table>

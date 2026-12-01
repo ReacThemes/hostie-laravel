@@ -165,36 +165,36 @@
                                 <tr>
                                     <td class="package">
                                         <span class="content">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('pricing.pricing_plan.t63') }}</span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('pricing.pricing_plan.t63') }}</span>
                                         <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Unlock superior online experiences with our Unlimited Free SSL solutions, ensuring reliability, speed, and seamless functionality for your website needs.">
-                                                <i class="fa-light fa-circle-question"></i>
+                                                <i class="fa-regular fa-circle-question"></i>
                                             </span>
                                         </span>
                                     </td>
                                     <td class="process">
                                         <span class="content">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('pricing.pricing_plan.t64') }}</span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('pricing.pricing_plan.t64') }}</span>
                                         <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom"
                                             title="Unlock superior online experiences with our Unlimited Free SSL solutions, ensuring reliability, speed, and seamless functionality for your website needs."><i
-                                            class="fa-light fa-circle-question"></i>
+                                            class="fa-regular fa-circle-question"></i>
                                             </span>
                                         </span>
                                     </td>
                                     <td class="ram">
                                         <span class="content">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('pricing.pricing_plan.t65') }}</span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('pricing.pricing_plan.t65') }}</span>
                                         <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom"
                                             title="Unlock superior online experiences with our Unlimited Free SSL solutions, ensuring reliability, speed, and seamless functionality for your website needs."><i
-                                            class="fa-light fa-circle-question"></i>
+                                            class="fa-regular fa-circle-question"></i>
                                             </span>
                                         </span>
                                     </td>
                                     <td class="storage">
                                         <span class="content">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('pricing.pricing_plan.t66') }}</span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('pricing.pricing_plan.t66') }}</span>
                                         <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom"
                                             title="Unlock superior online experiences with our Unlimited Free SSL solutions, ensuring reliability, speed, and seamless functionality for your website needs."><i
-                                            class="fa-light fa-circle-question"></i>
+                                            class="fa-regular fa-circle-question"></i>
                                             </span>
                                         </span>
                                     </td>
@@ -203,30 +203,30 @@
                                 <tr>
                                     <td class="package">
                                         <span class="content">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('pricing.pricing_plan.t67') }}</span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('pricing.pricing_plan.t67') }}</span>
                                         </span>
                                     </td>
                                     <td class="process">
                                         <span class="content">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('pricing.pricing_plan.t68') }}</span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('pricing.pricing_plan.t68') }}</span>
                                         <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Unlock superior online experiences with our Unlimited Free SSL solutions, ensuring reliability, speed, and seamless functionality for your website needs."><i
-                                                class="fa-light fa-circle-question"></i>
+                                                class="fa-regular fa-circle-question"></i>
                                             </span>
                                         </span>
                                     </td>
                                     <td class="ram">
                                         <span class="content">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('pricing.pricing_plan.t69') }}</span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('pricing.pricing_plan.t69') }}</span>
                                         <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Unlock superior online experiences with our Unlimited Free SSL solutions, ensuring reliability, speed, and seamless functionality for your website needs."><i
-                                                class="fa-light fa-circle-question"></i>
+                                                class="fa-regular fa-circle-question"></i>
                                             </span>
                                         </span>
                                     </td>
                                     <td class="storage">
                                         <span class="content">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('pricing.pricing_plan.t70') }}</span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('pricing.pricing_plan.t70') }}</span>
                                         <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Unlock superior online experiences with our Unlimited Free SSL solutions, ensuring reliability, speed, and seamless functionality for your website needs."><i
-                                                class="fa-light fa-circle-question"></i>
+                                                class="fa-regular fa-circle-question"></i>
                                             </span>
                                         </span>
                                     </td>
@@ -234,33 +234,33 @@
                                 <tr>
                                     <td class="package">
                                         <span class="content">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('pricing.pricing_plan.t71') }}</span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('pricing.pricing_plan.t71') }}</span>
                                         <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Unlock superior online experiences with our Unlimited Free SSL solutions, ensuring reliability, speed, and seamless functionality for your website needs."><i
-                                                class="fa-light fa-circle-question"></i>
+                                                class="fa-regular fa-circle-question"></i>
                                             </span>
                                         </span>
                                     </td>
                                     <td class="process">
                                         <span class="content">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('pricing.pricing_plan.t72') }}</span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('pricing.pricing_plan.t72') }}</span>
                                         <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Unlock superior online experiences with our Unlimited Free SSL solutions, ensuring reliability, speed, and seamless functionality for your website needs."><i
-                                                class="fa-light fa-circle-question"></i>
+                                                class="fa-regular fa-circle-question"></i>
                                             </span>
                                         </span>
                                     </td>
                                     <td class="ram">
                                         <span class="content">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('pricing.pricing_plan.t73') }}</span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('pricing.pricing_plan.t73') }}</span>
                                         <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Unlock superior online experiences with our Unlimited Free SSL solutions, ensuring reliability, speed, and seamless functionality for your website needs."><i
-                                                class="fa-light fa-circle-question"></i>
+                                                class="fa-regular fa-circle-question"></i>
                                             </span>
                                         </span>
                                     </td>
                                     <td class="storage">
                                         <span class="content">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('pricing.pricing_plan.t74') }}</span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('pricing.pricing_plan.t74') }}</span>
                                         <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Unlock superior online experiences with our Unlimited Free SSL solutions, ensuring reliability, speed, and seamless functionality for your website needs."><i
-                                                class="fa-light fa-circle-question"></i>
+                                                class="fa-regular fa-circle-question"></i>
                                             </span>
                                         </span>
                                     </td>
@@ -268,33 +268,33 @@
                                 <tr>
                                     <td class="package">
                                         <span class="content">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('pricing.pricing_plan.t75') }}</span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('pricing.pricing_plan.t75') }}</span>
                                         <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Unlock superior online experiences with our Unlimited Free SSL solutions, ensuring reliability, speed, and seamless functionality for your website needs."><i
-                                                class="fa-light fa-circle-question"></i>
+                                                class="fa-regular fa-circle-question"></i>
                                             </span>
                                         </span>
                                     </td>
                                     <td class="process">
                                         <span class="content">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('pricing.pricing_plan.t76') }}</span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('pricing.pricing_plan.t76') }}</span>
                                         <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Unlock superior online experiences with our Unlimited Free SSL solutions, ensuring reliability, speed, and seamless functionality for your website needs."><i
-                                                class="fa-light fa-circle-question"></i>
+                                                class="fa-regular fa-circle-question"></i>
                                             </span>
                                         </span>
                                     </td>
                                     <td class="ram">
                                         <span class="content">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('pricing.pricing_plan.t77') }}</span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('pricing.pricing_plan.t77') }}</span>
                                         <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Unlock superior online experiences with our Unlimited Free SSL solutions, ensuring reliability, speed, and seamless functionality for your website needs."><i
-                                                class="fa-light fa-circle-question"></i>
+                                                class="fa-regular fa-circle-question"></i>
                                             </span>
                                         </span>
                                     </td>
                                     <td class="storage">
                                         <span class="content">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('pricing.pricing_plan.t78') }}</span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('pricing.pricing_plan.t78') }}</span>
                                         <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Unlock superior online experiences with our Unlimited Free SSL solutions, ensuring reliability, speed, and seamless functionality for your website needs."><i
-                                                class="fa-light fa-circle-question"></i>
+                                                class="fa-regular fa-circle-question"></i>
                                             </span>
                                         </span>
                                     </td>
@@ -410,36 +410,36 @@
                             <tr>
                                 <td class="package">
                                     <span class="content">
-                                        <span class="text"><i class="fa-regular fa-check"></i> {{ cms('pricing.pricing_plan_2.t63') }}</span>
+                                        <span class="text"><i class="fa-solid fa-check"></i> {{ cms('pricing.pricing_plan_2.t63') }}</span>
                                     <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Unlock superior online experiences with our Unlimited Free SSL solutions, ensuring reliability, speed, and seamless functionality for your website needs.">
-                                            <i class="fa-light fa-circle-question"></i>
+                                            <i class="fa-regular fa-circle-question"></i>
                                         </span>
                                     </span>
                                 </td>
                                 <td class="process">
                                     <span class="content">
-                                        <span class="text"><i class="fa-regular fa-check"></i> {{ cms('pricing.pricing_plan_2.t64') }}</span>
+                                        <span class="text"><i class="fa-solid fa-check"></i> {{ cms('pricing.pricing_plan_2.t64') }}</span>
                                     <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom"
                                         title="Unlock superior online experiences with our Unlimited Free SSL solutions, ensuring reliability, speed, and seamless functionality for your website needs."><i
-                                        class="fa-light fa-circle-question"></i>
+                                        class="fa-regular fa-circle-question"></i>
                                         </span>
                                     </span>
                                 </td>
                                 <td class="ram">
                                     <span class="content">
-                                        <span class="text"><i class="fa-regular fa-check"></i> {{ cms('pricing.pricing_plan_2.t65') }}</span>
+                                        <span class="text"><i class="fa-solid fa-check"></i> {{ cms('pricing.pricing_plan_2.t65') }}</span>
                                     <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom"
                                         title="Unlock superior online experiences with our Unlimited Free SSL solutions, ensuring reliability, speed, and seamless functionality for your website needs."><i
-                                        class="fa-light fa-circle-question"></i>
+                                        class="fa-regular fa-circle-question"></i>
                                         </span>
                                     </span>
                                 </td>
                                 <td class="storage">
                                     <span class="content">
-                                        <span class="text"><i class="fa-regular fa-check"></i> {{ cms('pricing.pricing_plan_2.t66') }}</span>
+                                        <span class="text"><i class="fa-solid fa-check"></i> {{ cms('pricing.pricing_plan_2.t66') }}</span>
                                     <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom"
                                         title="Unlock superior online experiences with our Unlimited Free SSL solutions, ensuring reliability, speed, and seamless functionality for your website needs."><i
-                                        class="fa-light fa-circle-question"></i>
+                                        class="fa-regular fa-circle-question"></i>
                                         </span>
                                     </span>
                                 </td>
@@ -448,30 +448,30 @@
                             <tr>
                                 <td class="package">
                                     <span class="content">
-                                        <span class="text"><i class="fa-regular fa-check"></i> {{ cms('pricing.pricing_plan_2.t67') }}</span>
+                                        <span class="text"><i class="fa-solid fa-check"></i> {{ cms('pricing.pricing_plan_2.t67') }}</span>
                                     </span>
                                 </td>
                                 <td class="process">
                                     <span class="content">
-                                        <span class="text"><i class="fa-regular fa-check"></i> {{ cms('pricing.pricing_plan_2.t68') }}</span>
+                                        <span class="text"><i class="fa-solid fa-check"></i> {{ cms('pricing.pricing_plan_2.t68') }}</span>
                                     <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Unlock superior online experiences with our Unlimited Free SSL solutions, ensuring reliability, speed, and seamless functionality for your website needs."><i
-                                            class="fa-light fa-circle-question"></i>
+                                            class="fa-regular fa-circle-question"></i>
                                         </span>
                                     </span>
                                 </td>
                                 <td class="ram">
                                     <span class="content">
-                                        <span class="text"><i class="fa-regular fa-check"></i> {{ cms('pricing.pricing_plan_2.t69') }}</span>
+                                        <span class="text"><i class="fa-solid fa-check"></i> {{ cms('pricing.pricing_plan_2.t69') }}</span>
                                     <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Unlock superior online experiences with our Unlimited Free SSL solutions, ensuring reliability, speed, and seamless functionality for your website needs."><i
-                                            class="fa-light fa-circle-question"></i>
+                                            class="fa-regular fa-circle-question"></i>
                                         </span>
                                     </span>
                                 </td>
                                 <td class="storage">
                                     <span class="content">
-                                        <span class="text"><i class="fa-regular fa-check"></i> {{ cms('pricing.pricing_plan_2.t70') }}</span>
+                                        <span class="text"><i class="fa-solid fa-check"></i> {{ cms('pricing.pricing_plan_2.t70') }}</span>
                                     <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Unlock superior online experiences with our Unlimited Free SSL solutions, ensuring reliability, speed, and seamless functionality for your website needs."><i
-                                            class="fa-light fa-circle-question"></i>
+                                            class="fa-regular fa-circle-question"></i>
                                         </span>
                                     </span>
                                 </td>
@@ -479,33 +479,33 @@
                             <tr>
                                 <td class="package">
                                     <span class="content">
-                                        <span class="text"><i class="fa-regular fa-check"></i> {{ cms('pricing.pricing_plan_2.t71') }}</span>
+                                        <span class="text"><i class="fa-solid fa-check"></i> {{ cms('pricing.pricing_plan_2.t71') }}</span>
                                     <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Unlock superior online experiences with our Unlimited Free SSL solutions, ensuring reliability, speed, and seamless functionality for your website needs."><i
-                                            class="fa-light fa-circle-question"></i>
+                                            class="fa-regular fa-circle-question"></i>
                                         </span>
                                     </span>
                                 </td>
                                 <td class="process">
                                     <span class="content">
-                                        <span class="text"><i class="fa-regular fa-check"></i> {{ cms('pricing.pricing_plan_2.t72') }}</span>
+                                        <span class="text"><i class="fa-solid fa-check"></i> {{ cms('pricing.pricing_plan_2.t72') }}</span>
                                     <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Unlock superior online experiences with our Unlimited Free SSL solutions, ensuring reliability, speed, and seamless functionality for your website needs."><i
-                                            class="fa-light fa-circle-question"></i>
+                                            class="fa-regular fa-circle-question"></i>
                                         </span>
                                     </span>
                                 </td>
                                 <td class="ram">
                                     <span class="content">
-                                        <span class="text"><i class="fa-regular fa-check"></i> {{ cms('pricing.pricing_plan_2.t73') }}</span>
+                                        <span class="text"><i class="fa-solid fa-check"></i> {{ cms('pricing.pricing_plan_2.t73') }}</span>
                                     <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Unlock superior online experiences with our Unlimited Free SSL solutions, ensuring reliability, speed, and seamless functionality for your website needs."><i
-                                            class="fa-light fa-circle-question"></i>
+                                            class="fa-regular fa-circle-question"></i>
                                         </span>
                                     </span>
                                 </td>
                                 <td class="storage">
                                     <span class="content">
-                                        <span class="text"><i class="fa-regular fa-check"></i> {{ cms('pricing.pricing_plan_2.t74') }}</span>
+                                        <span class="text"><i class="fa-solid fa-check"></i> {{ cms('pricing.pricing_plan_2.t74') }}</span>
                                     <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Unlock superior online experiences with our Unlimited Free SSL solutions, ensuring reliability, speed, and seamless functionality for your website needs."><i
-                                            class="fa-light fa-circle-question"></i>
+                                            class="fa-regular fa-circle-question"></i>
                                         </span>
                                     </span>
                                 </td>
@@ -513,33 +513,33 @@
                             <tr>
                                 <td class="package">
                                     <span class="content">
-                                        <span class="text"><i class="fa-regular fa-check"></i> {{ cms('pricing.pricing_plan_2.t75') }}</span>
+                                        <span class="text"><i class="fa-solid fa-check"></i> {{ cms('pricing.pricing_plan_2.t75') }}</span>
                                     <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Unlock superior online experiences with our Unlimited Free SSL solutions, ensuring reliability, speed, and seamless functionality for your website needs."><i
-                                            class="fa-light fa-circle-question"></i>
+                                            class="fa-regular fa-circle-question"></i>
                                         </span>
                                     </span>
                                 </td>
                                 <td class="process">
                                     <span class="content">
-                                        <span class="text"><i class="fa-regular fa-check"></i> {{ cms('pricing.pricing_plan_2.t76') }}</span>
+                                        <span class="text"><i class="fa-solid fa-check"></i> {{ cms('pricing.pricing_plan_2.t76') }}</span>
                                     <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Unlock superior online experiences with our Unlimited Free SSL solutions, ensuring reliability, speed, and seamless functionality for your website needs."><i
-                                            class="fa-light fa-circle-question"></i>
+                                            class="fa-regular fa-circle-question"></i>
                                         </span>
                                     </span>
                                 </td>
                                 <td class="ram">
                                     <span class="content">
-                                        <span class="text"><i class="fa-regular fa-check"></i> {{ cms('pricing.pricing_plan_2.t77') }}</span>
+                                        <span class="text"><i class="fa-solid fa-check"></i> {{ cms('pricing.pricing_plan_2.t77') }}</span>
                                     <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Unlock superior online experiences with our Unlimited Free SSL solutions, ensuring reliability, speed, and seamless functionality for your website needs."><i
-                                            class="fa-light fa-circle-question"></i>
+                                            class="fa-regular fa-circle-question"></i>
                                         </span>
                                     </span>
                                 </td>
                                 <td class="storage">
                                     <span class="content">
-                                        <span class="text"><i class="fa-regular fa-check"></i> {{ cms('pricing.pricing_plan_2.t78') }}</span>
+                                        <span class="text"><i class="fa-solid fa-check"></i> {{ cms('pricing.pricing_plan_2.t78') }}</span>
                                     <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Unlock superior online experiences with our Unlimited Free SSL solutions, ensuring reliability, speed, and seamless functionality for your website needs."><i
-                                            class="fa-light fa-circle-question"></i>
+                                            class="fa-regular fa-circle-question"></i>
                                         </span>
                                     </span>
                                 </td>

@@ -13,8 +13,8 @@
                     <div class="separator site-default-border"></div>
 
                     <div class="contact-method">
-                        <a href="tel:{{ $f['phone_link'] }}"><span><i class="fa-regular fa-phone"></i></span>{{ $f['phone_label'] }}</a>
-                        <a href="mailto:{{ $f['email'] }}"><span><i class="fa-light fa-envelope"></i></span>{{ $f['email'] }}</a>
+                        <a href="tel:{{ $f['phone_link'] }}"><span><i class="fa-solid fa-phone"></i></span>{{ $f['phone_label'] }}</a>
+                        <a href="mailto:{{ $f['email'] }}"><span><i class="fa-regular fa-envelope"></i></span>{{ $f['email'] }}</a>
                     </div>
                 </div>
             </div>
@@ -59,7 +59,7 @@
                         @if ($errors->newsletter->any())<p style="color:#b3261e;font-size:14px;margin-bottom:8px">{{ $errors->newsletter->first() }}</p>@endif
                         <input type="email" name="email" placeholder="{{ $f['newsletter_placeholder'] }}" required>
                         <span class="icon"><i class="fa-regular fa-envelope-open"></i></span>
-                        <button type="submit"><i class="fa-regular fa-arrow-right"></i></button>
+                        <button type="submit"><i class="fa-solid fa-arrow-right"></i></button>
                     </form>
                     <div class="social__media">
                         <h5>{{ $f['social_title'] }}</h5>

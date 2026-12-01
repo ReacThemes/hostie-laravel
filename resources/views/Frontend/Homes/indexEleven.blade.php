@@ -306,67 +306,67 @@
                                 <div class="card-plan__feature">
                                     <ul class="card-plan__feature--list">
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan.t8') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Explore, discover, and learn on our innovative and informative website."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan.t8') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Explore, discover, and learn on our innovative and informative website."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan.t9') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Unlock superior online experiences with our standard performance solutions, ensuring reliability, speed, and seamless functionality for your website needs." ><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan.t9') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Unlock superior online experiences with our standard performance solutions, ensuring reliability, speed, and seamless functionality for your website needs." ><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan.t10') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie provides reliable 24/7 support for your hosting needs, ensuring assistance whenever you require help."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan.t10') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie provides reliable 24/7 support for your hosting needs, ensuring assistance whenever you require help."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-xmark"></i> {{ cms('homeEleven.pricing_plan.t11') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie offers complimentary email services, empowering your online communication with reliable and secure free email solutions."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-xmark"></i> {{ cms('homeEleven.pricing_plan.t11') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie offers complimentary email services, empowering your online communication with reliable and secure free email solutions."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-xmark"></i> {{ cms('homeEleven.pricing_plan.t12') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie provides unlimited bandwidth, ensuring seamless data transfer for your website's optimal performance and user experience."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-xmark"></i> {{ cms('homeEleven.pricing_plan.t12') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie provides unlimited bandwidth, ensuring seamless data transfer for your website's optimal performance and user experience."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-xmark"></i> {{ cms('homeEleven.pricing_plan.t13') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Elevate your online presence with Hostie, offering unlimited bandwidth for your domain, ensuring optimal performance and seamless data flow."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-xmark"></i> {{ cms('homeEleven.pricing_plan.t13') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Elevate your online presence with Hostie, offering unlimited bandwidth for your domain, ensuring optimal performance and seamless data flow."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
 
 
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan.t14') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Secure your website with Hostie's unlimited free SSL certificates, ensuring encrypted and safe online transactions for your users."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan.t14') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Secure your website with Hostie's unlimited free SSL certificates, ensuring encrypted and safe online transactions for your users."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan.t15') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie guarantees 99% uptime, ensuring your website is consistently available and reliable for visitors around the clock."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan.t15') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie guarantees 99% uptime, ensuring your website is consistently available and reliable for visitors around the clock."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-xmark"></i> {{ cms('homeEleven.pricing_plan.t16') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Enhance your website's security with Hostie's Web Application Firewall, protecting against online threats and ensuring a safe online environment."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-xmark"></i> {{ cms('homeEleven.pricing_plan.t16') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Enhance your website's security with Hostie's Web Application Firewall, protecting against online threats and ensuring a safe online environment."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-trigered">
-                                            <span class="text">{{ cms('homeEleven.pricing_plan.t17') }} <i class="fa-sharp fa-regular fa-chevron-down"></i>
+                                            <span class="text">{{ cms('homeEleven.pricing_plan.t17') }} <i class="fa-solid fa-chevron-down"></i>
                                             </span>
                                         </li>
                                     </ul>
                                     <ul class="card-plan__feature--list more__feature">
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan.t18') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie offers generous hosting with 100GB SSD storage, providing ample space for your data and ensuring high-performance storage solutions."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan.t18') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie offers generous hosting with 100GB SSD storage, providing ample space for your data and ensuring high-performance storage solutions."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan.t19') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Secure your website with Hostie's unlimited free SSL certificates, ensuring encrypted and safe online transactions for your users."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan.t19') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Secure your website with Hostie's unlimited free SSL certificates, ensuring encrypted and safe online transactions for your users."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan.t20') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie guarantees 99% uptime, ensuring your website is consistently available and reliable for visitors around the clock."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan.t20') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie guarantees 99% uptime, ensuring your website is consistently available and reliable for visitors around the clock."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-xmark"></i> {{ cms('homeEleven.pricing_plan.t21') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Enhance your website's security with Hostie's Web Application Firewall, protecting against online threats and ensuring a safe online environment."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-xmark"></i> {{ cms('homeEleven.pricing_plan.t21') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Enhance your website's security with Hostie's Web Application Firewall, protecting against online threats and ensuring a safe online environment."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-trigered">
-                                            <span class="text">{{ cms('homeEleven.pricing_plan.t22') }} <i class="fa-sharp fa-regular fa-chevron-up"></i>
+                                            <span class="text">{{ cms('homeEleven.pricing_plan.t22') }} <i class="fa-solid fa-chevron-up"></i>
                                             </span>
                                         </li>
                                     </ul>
@@ -396,67 +396,67 @@
                                 <div class="card-plan__feature">
                                     <ul class="card-plan__feature--list">
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan.t30') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Explore, discover, and learn on our innovative and informative website."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan.t30') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Explore, discover, and learn on our innovative and informative website."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan.t31') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Unlock superior online experiences with our standard performance solutions, ensuring reliability, speed, and seamless functionality for your website needs."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan.t31') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Unlock superior online experiences with our standard performance solutions, ensuring reliability, speed, and seamless functionality for your website needs."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan.t32') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie provides reliable 24/7 support for your hosting needs, ensuring assistance whenever you require help."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan.t32') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie provides reliable 24/7 support for your hosting needs, ensuring assistance whenever you require help."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-xmark"></i> {{ cms('homeEleven.pricing_plan.t33') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie offers complimentary email services, empowering your online communication with reliable and secure free email solutions."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-xmark"></i> {{ cms('homeEleven.pricing_plan.t33') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie offers complimentary email services, empowering your online communication with reliable and secure free email solutions."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-xmark"></i> {{ cms('homeEleven.pricing_plan.t34') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie provides unlimited bandwidth, ensuring seamless data transfer for your website's optimal performance and user experience."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-xmark"></i> {{ cms('homeEleven.pricing_plan.t34') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie provides unlimited bandwidth, ensuring seamless data transfer for your website's optimal performance and user experience."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-xmark"></i> {{ cms('homeEleven.pricing_plan.t35') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Elevate your online presence with Hostie, offering unlimited bandwidth for your domain, ensuring optimal performance and seamless data flow."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-xmark"></i> {{ cms('homeEleven.pricing_plan.t35') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Elevate your online presence with Hostie, offering unlimited bandwidth for your domain, ensuring optimal performance and seamless data flow."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
 
 
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan.t36') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Secure your website with Hostie's unlimited free SSL certificates, ensuring encrypted and safe online transactions for your users."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan.t36') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Secure your website with Hostie's unlimited free SSL certificates, ensuring encrypted and safe online transactions for your users."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan.t37') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie guarantees 99% uptime, ensuring your website is consistently available and reliable for visitors around the clock."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan.t37') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie guarantees 99% uptime, ensuring your website is consistently available and reliable for visitors around the clock."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan.t38') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Enhance your website's security with Hostie's Web Application Firewall, protecting against online threats and ensuring a safe online environment."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan.t38') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Enhance your website's security with Hostie's Web Application Firewall, protecting against online threats and ensuring a safe online environment."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-trigered">
-                                            <span class="text">{{ cms('homeEleven.pricing_plan.t39') }} <i class="fa-sharp fa-regular fa-chevron-down"></i>
+                                            <span class="text">{{ cms('homeEleven.pricing_plan.t39') }} <i class="fa-solid fa-chevron-down"></i>
                                             </span>
                                         </li>
                                     </ul>
                                     <ul class="card-plan__feature--list more__feature">
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan.t40') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie offers generous hosting with 100GB SSD storage, providing ample space for your data and ensuring high-performance storage solutions."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan.t40') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie offers generous hosting with 100GB SSD storage, providing ample space for your data and ensuring high-performance storage solutions."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan.t41') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Secure your website with Hostie's unlimited free SSL certificates, ensuring encrypted and safe online transactions for your users."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan.t41') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Secure your website with Hostie's unlimited free SSL certificates, ensuring encrypted and safe online transactions for your users."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan.t42') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie guarantees 99% uptime, ensuring your website is consistently available and reliable for visitors around the clock."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan.t42') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie guarantees 99% uptime, ensuring your website is consistently available and reliable for visitors around the clock."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-xmark"></i> {{ cms('homeEleven.pricing_plan.t43') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Enhance your website's security with Hostie's Web Application Firewall, protecting against online threats and ensuring a safe online environment."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-xmark"></i> {{ cms('homeEleven.pricing_plan.t43') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Enhance your website's security with Hostie's Web Application Firewall, protecting against online threats and ensuring a safe online environment."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-trigered">
-                                            <span class="text">{{ cms('homeEleven.pricing_plan.t44') }} <i class="fa-sharp fa-regular fa-chevron-up"></i>
+                                            <span class="text">{{ cms('homeEleven.pricing_plan.t44') }} <i class="fa-solid fa-chevron-up"></i>
                                             </span>
                                         </li>
                                     </ul>
@@ -486,67 +486,67 @@
                                 <div class="card-plan__feature">
                                     <ul class="card-plan__feature--list">
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan.t52') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Explore, discover, and learn on our innovative and informative website."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan.t52') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Explore, discover, and learn on our innovative and informative website."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan.t53') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Unlock superior online experiences with our standard performance solutions, ensuring reliability, speed, and seamless functionality for your website needs."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan.t53') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Unlock superior online experiences with our standard performance solutions, ensuring reliability, speed, and seamless functionality for your website needs."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan.t54') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie provides reliable 24/7 support for your hosting needs, ensuring assistance whenever you require help."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan.t54') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie provides reliable 24/7 support for your hosting needs, ensuring assistance whenever you require help."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-xmark"></i> {{ cms('homeEleven.pricing_plan.t55') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie offers complimentary email services, empowering your online communication with reliable and secure free email solutions."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-xmark"></i> {{ cms('homeEleven.pricing_plan.t55') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie offers complimentary email services, empowering your online communication with reliable and secure free email solutions."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-xmark"></i> {{ cms('homeEleven.pricing_plan.t56') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie provides unlimited bandwidth, ensuring seamless data transfer for your website's optimal performance and user experience."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-xmark"></i> {{ cms('homeEleven.pricing_plan.t56') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie provides unlimited bandwidth, ensuring seamless data transfer for your website's optimal performance and user experience."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan.t57') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Elevate your online presence with Hostie, offering unlimited bandwidth for your domain, ensuring optimal performance and seamless data flow."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan.t57') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Elevate your online presence with Hostie, offering unlimited bandwidth for your domain, ensuring optimal performance and seamless data flow."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
 
 
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan.t58') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Secure your website with Hostie's unlimited free SSL certificates, ensuring encrypted and safe online transactions for your users."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan.t58') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Secure your website with Hostie's unlimited free SSL certificates, ensuring encrypted and safe online transactions for your users."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan.t59') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie guarantees 99% uptime, ensuring your website is consistently available and reliable for visitors around the clock."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan.t59') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie guarantees 99% uptime, ensuring your website is consistently available and reliable for visitors around the clock."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan.t60') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Enhance your website's security with Hostie's Web Application Firewall, protecting against online threats and ensuring a safe online environment."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan.t60') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Enhance your website's security with Hostie's Web Application Firewall, protecting against online threats and ensuring a safe online environment."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-trigered">
-                                            <span class="text">{{ cms('homeEleven.pricing_plan.t61') }} <i class="fa-sharp fa-regular fa-chevron-down"></i>
+                                            <span class="text">{{ cms('homeEleven.pricing_plan.t61') }} <i class="fa-solid fa-chevron-down"></i>
                                             </span>
                                         </li>
                                     </ul>
                                     <ul class="card-plan__feature--list more__feature">
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan.t62') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie offers generous hosting with 100GB SSD storage, providing ample space for your data and ensuring high-performance storage solutions."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan.t62') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie offers generous hosting with 100GB SSD storage, providing ample space for your data and ensuring high-performance storage solutions."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan.t63') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Secure your website with Hostie's unlimited free SSL certificates, ensuring encrypted and safe online transactions for your users."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan.t63') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Secure your website with Hostie's unlimited free SSL certificates, ensuring encrypted and safe online transactions for your users."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan.t64') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie guarantees 99% uptime, ensuring your website is consistently available and reliable for visitors around the clock."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan.t64') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie guarantees 99% uptime, ensuring your website is consistently available and reliable for visitors around the clock."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-xmark"></i> {{ cms('homeEleven.pricing_plan.t65') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Enhance your website's security with Hostie's Web Application Firewall, protecting against online threats and ensuring a safe online environment."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-xmark"></i> {{ cms('homeEleven.pricing_plan.t65') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Enhance your website's security with Hostie's Web Application Firewall, protecting against online threats and ensuring a safe online environment."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-trigered">
-                                            <span class="text">{{ cms('homeEleven.pricing_plan.t66') }} <i class="fa-sharp fa-regular fa-chevron-up"></i>
+                                            <span class="text">{{ cms('homeEleven.pricing_plan.t66') }} <i class="fa-solid fa-chevron-up"></i>
                                             </span>
                                         </li>
                                     </ul>
@@ -577,67 +577,67 @@
                                 <div class="card-plan__feature">
                                     <ul class="card-plan__feature--list">
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan.t74') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Explore, discover, and learn on our innovative and informative website."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan.t74') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Explore, discover, and learn on our innovative and informative website."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan.t75') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Unlock superior online experiences with our standard performance solutions, ensuring reliability, speed, and seamless functionality for your website needs."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan.t75') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Unlock superior online experiences with our standard performance solutions, ensuring reliability, speed, and seamless functionality for your website needs."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan.t76') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie provides reliable 24/7 support for your hosting needs, ensuring assistance whenever you require help."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan.t76') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie provides reliable 24/7 support for your hosting needs, ensuring assistance whenever you require help."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan.t77') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie offers complimentary email services, empowering your online communication with reliable and secure free email solutions."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan.t77') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie offers complimentary email services, empowering your online communication with reliable and secure free email solutions."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan.t78') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie provides unlimited bandwidth, ensuring seamless data transfer for your website's optimal performance and user experience."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan.t78') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie provides unlimited bandwidth, ensuring seamless data transfer for your website's optimal performance and user experience."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan.t79') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Elevate your online presence with Hostie, offering unlimited bandwidth for your domain, ensuring optimal performance and seamless data flow."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan.t79') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Elevate your online presence with Hostie, offering unlimited bandwidth for your domain, ensuring optimal performance and seamless data flow."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
 
 
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan.t80') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Secure your website with Hostie's unlimited free SSL certificates, ensuring encrypted and safe online transactions for your users."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan.t80') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Secure your website with Hostie's unlimited free SSL certificates, ensuring encrypted and safe online transactions for your users."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan.t81') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie guarantees 99% uptime, ensuring your website is consistently available and reliable for visitors around the clock."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan.t81') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie guarantees 99% uptime, ensuring your website is consistently available and reliable for visitors around the clock."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan.t82') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Enhance your website's security with Hostie's Web Application Firewall, protecting against online threats and ensuring a safe online environment."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan.t82') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Enhance your website's security with Hostie's Web Application Firewall, protecting against online threats and ensuring a safe online environment."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-trigered">
-                                            <span class="text">{{ cms('homeEleven.pricing_plan.t83') }} <i class="fa-sharp fa-regular fa-chevron-down"></i>
+                                            <span class="text">{{ cms('homeEleven.pricing_plan.t83') }} <i class="fa-solid fa-chevron-down"></i>
                                             </span>
                                         </li>
                                     </ul>
                                     <ul class="card-plan__feature--list more__feature">
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan.t84') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie offers generous hosting with 100GB SSD storage, providing ample space for your data and ensuring high-performance storage solutions."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan.t84') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie offers generous hosting with 100GB SSD storage, providing ample space for your data and ensuring high-performance storage solutions."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan.t85') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Secure your website with Hostie's unlimited free SSL certificates, ensuring encrypted and safe online transactions for your users."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan.t85') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Secure your website with Hostie's unlimited free SSL certificates, ensuring encrypted and safe online transactions for your users."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan.t86') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie guarantees 99% uptime, ensuring your website is consistently available and reliable for visitors around the clock."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan.t86') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie guarantees 99% uptime, ensuring your website is consistently available and reliable for visitors around the clock."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan.t87') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Enhance your website's security with Hostie's Web Application Firewall, protecting against online threats and ensuring a safe online environment."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan.t87') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Enhance your website's security with Hostie's Web Application Firewall, protecting against online threats and ensuring a safe online environment."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-trigered">
-                                            <span class="text">{{ cms('homeEleven.pricing_plan.t88') }} <i class="fa-sharp fa-regular fa-chevron-up"></i>
+                                            <span class="text">{{ cms('homeEleven.pricing_plan.t88') }} <i class="fa-solid fa-chevron-up"></i>
                                             </span>
                                         </li>
                                     </ul>
@@ -673,67 +673,67 @@
                                 <div class="card-plan__feature">
                                     <ul class="card-plan__feature--list">
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t8') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Explore, discover, and learn on our innovative and informative website."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t8') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Explore, discover, and learn on our innovative and informative website."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t9') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Unlock superior online experiences with our standard performance solutions, ensuring reliability, speed, and seamless functionality for your website needs."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t9') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Unlock superior online experiences with our standard performance solutions, ensuring reliability, speed, and seamless functionality for your website needs."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t10') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie provides reliable 24/7 support for your hosting needs, ensuring assistance whenever you require help."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t10') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie provides reliable 24/7 support for your hosting needs, ensuring assistance whenever you require help."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-xmark"></i> {{ cms('homeEleven.pricing_plan_2.t11') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie offers complimentary email services, empowering your online communication with reliable and secure free email solutions."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-xmark"></i> {{ cms('homeEleven.pricing_plan_2.t11') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie offers complimentary email services, empowering your online communication with reliable and secure free email solutions."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-xmark"></i> {{ cms('homeEleven.pricing_plan_2.t12') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie provides unlimited bandwidth, ensuring seamless data transfer for your website's optimal performance and user experience."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-xmark"></i> {{ cms('homeEleven.pricing_plan_2.t12') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie provides unlimited bandwidth, ensuring seamless data transfer for your website's optimal performance and user experience."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-xmark"></i> {{ cms('homeEleven.pricing_plan_2.t13') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Elevate your online presence with Hostie, offering unlimited bandwidth for your domain, ensuring optimal performance and seamless data flow."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-xmark"></i> {{ cms('homeEleven.pricing_plan_2.t13') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Elevate your online presence with Hostie, offering unlimited bandwidth for your domain, ensuring optimal performance and seamless data flow."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
 
 
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t14') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Secure your website with Hostie's unlimited free SSL certificates, ensuring encrypted and safe online transactions for your users."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t14') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Secure your website with Hostie's unlimited free SSL certificates, ensuring encrypted and safe online transactions for your users."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t15') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie guarantees 99% uptime, ensuring your website is consistently available and reliable for visitors around the clock."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t15') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie guarantees 99% uptime, ensuring your website is consistently available and reliable for visitors around the clock."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-xmark"></i> {{ cms('homeEleven.pricing_plan_2.t16') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Enhance your website's security with Hostie's Web Application Firewall, protecting against online threats and ensuring a safe online environment."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-xmark"></i> {{ cms('homeEleven.pricing_plan_2.t16') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Enhance your website's security with Hostie's Web Application Firewall, protecting against online threats and ensuring a safe online environment."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-trigered">
-                                            <span class="text">{{ cms('homeEleven.pricing_plan_2.t17') }} <i class="fa-sharp fa-regular fa-chevron-down"></i>
+                                            <span class="text">{{ cms('homeEleven.pricing_plan_2.t17') }} <i class="fa-solid fa-chevron-down"></i>
                                             </span>
                                         </li>
                                     </ul>
                                     <ul class="card-plan__feature--list more__feature">
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t18') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie offers generous hosting with 100GB SSD storage, providing ample space for your data and ensuring high-performance storage solutions."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t18') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie offers generous hosting with 100GB SSD storage, providing ample space for your data and ensuring high-performance storage solutions."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t19') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Secure your website with Hostie's unlimited free SSL certificates, ensuring encrypted and safe online transactions for your users."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t19') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Secure your website with Hostie's unlimited free SSL certificates, ensuring encrypted and safe online transactions for your users."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t20') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie guarantees 99% uptime, ensuring your website is consistently available and reliable for visitors around the clock."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t20') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie guarantees 99% uptime, ensuring your website is consistently available and reliable for visitors around the clock."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-xmark"></i> {{ cms('homeEleven.pricing_plan_2.t21') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Enhance your website's security with Hostie's Web Application Firewall, protecting against online threats and ensuring a safe online environment."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-xmark"></i> {{ cms('homeEleven.pricing_plan_2.t21') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Enhance your website's security with Hostie's Web Application Firewall, protecting against online threats and ensuring a safe online environment."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-trigered">
-                                            <span class="text">{{ cms('homeEleven.pricing_plan_2.t22') }} <i class="fa-sharp fa-regular fa-chevron-up"></i>
+                                            <span class="text">{{ cms('homeEleven.pricing_plan_2.t22') }} <i class="fa-solid fa-chevron-up"></i>
                                             </span>
                                         </li>
                                     </ul>
@@ -763,67 +763,67 @@
                                 <div class="card-plan__feature">
                                     <ul class="card-plan__feature--list">
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t30') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Explore, discover, and learn on our innovative and informative website."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t30') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Explore, discover, and learn on our innovative and informative website."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t31') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Unlock superior online experiences with our standard performance solutions, ensuring reliability, speed, and seamless functionality for your website needs."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t31') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Unlock superior online experiences with our standard performance solutions, ensuring reliability, speed, and seamless functionality for your website needs."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t32') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie provides reliable 24/7 support for your hosting needs, ensuring assistance whenever you require help."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t32') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie provides reliable 24/7 support for your hosting needs, ensuring assistance whenever you require help."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-xmark"></i> {{ cms('homeEleven.pricing_plan_2.t33') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie offers complimentary email services, empowering your online communication with reliable and secure free email solutions."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-xmark"></i> {{ cms('homeEleven.pricing_plan_2.t33') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie offers complimentary email services, empowering your online communication with reliable and secure free email solutions."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-xmark"></i> {{ cms('homeEleven.pricing_plan_2.t34') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie provides unlimited bandwidth, ensuring seamless data transfer for your website's optimal performance and user experience."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-xmark"></i> {{ cms('homeEleven.pricing_plan_2.t34') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie provides unlimited bandwidth, ensuring seamless data transfer for your website's optimal performance and user experience."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-xmark"></i> {{ cms('homeEleven.pricing_plan_2.t35') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Elevate your online presence with Hostie, offering unlimited bandwidth for your domain, ensuring optimal performance and seamless data flow."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-xmark"></i> {{ cms('homeEleven.pricing_plan_2.t35') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Elevate your online presence with Hostie, offering unlimited bandwidth for your domain, ensuring optimal performance and seamless data flow."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
 
 
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t36') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Secure your website with Hostie's unlimited free SSL certificates, ensuring encrypted and safe online transactions for your users."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t36') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Secure your website with Hostie's unlimited free SSL certificates, ensuring encrypted and safe online transactions for your users."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t37') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie guarantees 99% uptime, ensuring your website is consistently available and reliable for visitors around the clock."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t37') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie guarantees 99% uptime, ensuring your website is consistently available and reliable for visitors around the clock."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t38') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Enhance your website's security with Hostie's Web Application Firewall, protecting against online threats and ensuring a safe online environment."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t38') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Enhance your website's security with Hostie's Web Application Firewall, protecting against online threats and ensuring a safe online environment."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-trigered">
-                                            <span class="text">{{ cms('homeEleven.pricing_plan_2.t39') }} <i class="fa-sharp fa-regular fa-chevron-down"></i>
+                                            <span class="text">{{ cms('homeEleven.pricing_plan_2.t39') }} <i class="fa-solid fa-chevron-down"></i>
                                             </span>
                                         </li>
                                     </ul>
                                     <ul class="card-plan__feature--list more__feature">
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t40') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie offers generous hosting with 100GB SSD storage, providing ample space for your data and ensuring high-performance storage solutions."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t40') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie offers generous hosting with 100GB SSD storage, providing ample space for your data and ensuring high-performance storage solutions."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t41') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Secure your website with Hostie's unlimited free SSL certificates, ensuring encrypted and safe online transactions for your users."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t41') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Secure your website with Hostie's unlimited free SSL certificates, ensuring encrypted and safe online transactions for your users."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t42') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie guarantees 99% uptime, ensuring your website is consistently available and reliable for visitors around the clock."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t42') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie guarantees 99% uptime, ensuring your website is consistently available and reliable for visitors around the clock."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-xmark"></i> {{ cms('homeEleven.pricing_plan_2.t43') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Enhance your website's security with Hostie's Web Application Firewall, protecting against online threats and ensuring a safe online environment."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-xmark"></i> {{ cms('homeEleven.pricing_plan_2.t43') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Enhance your website's security with Hostie's Web Application Firewall, protecting against online threats and ensuring a safe online environment."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-trigered">
-                                            <span class="text">{{ cms('homeEleven.pricing_plan_2.t44') }} <i class="fa-sharp fa-regular fa-chevron-up"></i>
+                                            <span class="text">{{ cms('homeEleven.pricing_plan_2.t44') }} <i class="fa-solid fa-chevron-up"></i>
                                             </span>
                                         </li>
                                     </ul>
@@ -853,67 +853,67 @@
                                 <div class="card-plan__feature">
                                     <ul class="card-plan__feature--list">
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t52') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Explore, discover, and learn on our innovative and informative website."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t52') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Explore, discover, and learn on our innovative and informative website."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t53') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Unlock superior online experiences with our standard performance solutions, ensuring reliability, speed, and seamless functionality for your website needs."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t53') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Unlock superior online experiences with our standard performance solutions, ensuring reliability, speed, and seamless functionality for your website needs."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t54') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie provides reliable 24/7 support for your hosting needs, ensuring assistance whenever you require help."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t54') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie provides reliable 24/7 support for your hosting needs, ensuring assistance whenever you require help."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-xmark"></i> {{ cms('homeEleven.pricing_plan_2.t55') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie offers complimentary email services, empowering your online communication with reliable and secure free email solutions."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-xmark"></i> {{ cms('homeEleven.pricing_plan_2.t55') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie offers complimentary email services, empowering your online communication with reliable and secure free email solutions."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-xmark"></i> {{ cms('homeEleven.pricing_plan_2.t56') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie provides unlimited bandwidth, ensuring seamless data transfer for your website's optimal performance and user experience."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-xmark"></i> {{ cms('homeEleven.pricing_plan_2.t56') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie provides unlimited bandwidth, ensuring seamless data transfer for your website's optimal performance and user experience."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t57') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Elevate your online presence with Hostie, offering unlimited bandwidth for your domain, ensuring optimal performance and seamless data flow."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t57') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Elevate your online presence with Hostie, offering unlimited bandwidth for your domain, ensuring optimal performance and seamless data flow."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
 
 
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t58') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Secure your website with Hostie's unlimited free SSL certificates, ensuring encrypted and safe online transactions for your users."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t58') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Secure your website with Hostie's unlimited free SSL certificates, ensuring encrypted and safe online transactions for your users."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t59') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie guarantees 99% uptime, ensuring your website is consistently available and reliable for visitors around the clock."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t59') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie guarantees 99% uptime, ensuring your website is consistently available and reliable for visitors around the clock."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t60') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Enhance your website's security with Hostie's Web Application Firewall, protecting against online threats and ensuring a safe online environment."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t60') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Enhance your website's security with Hostie's Web Application Firewall, protecting against online threats and ensuring a safe online environment."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-trigered">
-                                            <span class="text">{{ cms('homeEleven.pricing_plan_2.t61') }} <i class="fa-sharp fa-regular fa-chevron-down"></i>
+                                            <span class="text">{{ cms('homeEleven.pricing_plan_2.t61') }} <i class="fa-solid fa-chevron-down"></i>
                                             </span>
                                         </li>
                                     </ul>
                                     <ul class="card-plan__feature--list more__feature">
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t62') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie offers generous hosting with 100GB SSD storage, providing ample space for your data and ensuring high-performance storage solutions."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t62') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie offers generous hosting with 100GB SSD storage, providing ample space for your data and ensuring high-performance storage solutions."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t63') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Secure your website with Hostie's unlimited free SSL certificates, ensuring encrypted and safe online transactions for your users."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t63') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Secure your website with Hostie's unlimited free SSL certificates, ensuring encrypted and safe online transactions for your users."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t64') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie guarantees 99% uptime, ensuring your website is consistently available and reliable for visitors around the clock."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t64') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie guarantees 99% uptime, ensuring your website is consistently available and reliable for visitors around the clock."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-xmark"></i> {{ cms('homeEleven.pricing_plan_2.t65') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Enhance your website's security with Hostie's Web Application Firewall, protecting against online threats and ensuring a safe online environment."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-xmark"></i> {{ cms('homeEleven.pricing_plan_2.t65') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Enhance your website's security with Hostie's Web Application Firewall, protecting against online threats and ensuring a safe online environment."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-trigered">
-                                            <span class="text">{{ cms('homeEleven.pricing_plan_2.t66') }} <i class="fa-sharp fa-regular fa-chevron-up"></i>
+                                            <span class="text">{{ cms('homeEleven.pricing_plan_2.t66') }} <i class="fa-solid fa-chevron-up"></i>
                                             </span>
                                         </li>
                                     </ul>
@@ -943,67 +943,67 @@
                                 <div class="card-plan__feature">
                                     <ul class="card-plan__feature--list">
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t74') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Explore, discover, and learn on our innovative and informative website."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t74') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Explore, discover, and learn on our innovative and informative website."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t75') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Unlock superior online experiences with our standard performance solutions, ensuring reliability, speed, and seamless functionality for your website needs."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t75') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Unlock superior online experiences with our standard performance solutions, ensuring reliability, speed, and seamless functionality for your website needs."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t76') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie provides reliable 24/7 support for your hosting needs, ensuring assistance whenever you require help."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t76') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie provides reliable 24/7 support for your hosting needs, ensuring assistance whenever you require help."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t77') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie offers complimentary email services, empowering your online communication with reliable and secure free email solutions."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t77') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie offers complimentary email services, empowering your online communication with reliable and secure free email solutions."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t78') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie provides unlimited bandwidth, ensuring seamless data transfer for your website's optimal performance and user experience."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t78') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie provides unlimited bandwidth, ensuring seamless data transfer for your website's optimal performance and user experience."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t79') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Elevate your online presence with Hostie, offering unlimited bandwidth for your domain, ensuring optimal performance and seamless data flow."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t79') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Elevate your online presence with Hostie, offering unlimited bandwidth for your domain, ensuring optimal performance and seamless data flow."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
 
 
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t80') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Secure your website with Hostie's unlimited free SSL certificates, ensuring encrypted and safe online transactions for your users."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t80') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Secure your website with Hostie's unlimited free SSL certificates, ensuring encrypted and safe online transactions for your users."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t81') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie guarantees 99% uptime, ensuring your website is consistently available and reliable for visitors around the clock."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t81') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie guarantees 99% uptime, ensuring your website is consistently available and reliable for visitors around the clock."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t82') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Enhance your website's security with Hostie's Web Application Firewall, protecting against online threats and ensuring a safe online environment."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t82') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Enhance your website's security with Hostie's Web Application Firewall, protecting against online threats and ensuring a safe online environment."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-trigered">
-                                            <span class="text">{{ cms('homeEleven.pricing_plan_2.t83') }} <i class="fa-sharp fa-regular fa-chevron-down"></i>
+                                            <span class="text">{{ cms('homeEleven.pricing_plan_2.t83') }} <i class="fa-solid fa-chevron-down"></i>
                                             </span>
                                         </li>
                                     </ul>
                                     <ul class="card-plan__feature--list more__feature">
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t84') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie offers generous hosting with 100GB SSD storage, providing ample space for your data and ensuring high-performance storage solutions."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t84') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie offers generous hosting with 100GB SSD storage, providing ample space for your data and ensuring high-performance storage solutions."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t85') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Secure your website with Hostie's unlimited free SSL certificates, ensuring encrypted and safe online transactions for your users."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t85') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Secure your website with Hostie's unlimited free SSL certificates, ensuring encrypted and safe online transactions for your users."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t86') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie guarantees 99% uptime, ensuring your website is consistently available and reliable for visitors around the clock."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t86') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Hostie guarantees 99% uptime, ensuring your website is consistently available and reliable for visitors around the clock."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-item">
-                                            <span class="text"><i class="fa-regular fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t87') }}</span>
-                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Enhance your website's security with Hostie's Web Application Firewall, protecting against online threats and ensuring a safe online environment."><i class="fa-light fa-circle-question"></i></span>
+                                            <span class="text"><i class="fa-solid fa-check"></i> {{ cms('homeEleven.pricing_plan_2.t87') }}</span>
+                                            <span class="tolltip" data-bs-toggle="tooltip" data-bs-custom-class="pricing-eleven" data-bs-placement="bottom" data-bs-original-title="Enhance your website's security with Hostie's Web Application Firewall, protecting against online threats and ensuring a safe online environment."><i class="fa-regular fa-circle-question"></i></span>
                                         </li>
                                         <li class="card-plan__feature--list-trigered">
-                                            <span class="text">{{ cms('homeEleven.pricing_plan_2.t88') }} <i class="fa-sharp fa-regular fa-chevron-up"></i>
+                                            <span class="text">{{ cms('homeEleven.pricing_plan_2.t88') }} <i class="fa-solid fa-chevron-up"></i>
                                             </span>
                                         </li>
                                     </ul>

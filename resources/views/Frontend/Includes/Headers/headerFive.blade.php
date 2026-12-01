@@ -14,7 +14,7 @@
                 <!-- FOR HEADER RIGHT -->
                 <div class="rts-header__right">
                     <a href="{{ cms_url(cms('header_five.for_header_right.l1')) }}" class="login__btn" target="_blank">{{ cms('header_five.for_header_right.t2') }}</a>
-                    <button id="menu-btn" class="mobile__active menu-btn"><i class="fa-sharp fa-solid fa-bars"></i></button>
+                    <button id="menu-btn" class="mobile__active menu-btn"><i class="fa-solid fa-bars"></i></button>
                 </div>
             </div>
         </div>

@@ -163,7 +163,7 @@
                                         <h5 class="transfer"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span> <span rt-price>{{ cms('domainTransfer.transfer_price.t6') }}</span></span> {{ cms('domainTransfer.transfer_price.t7') }}</h5>
                                         <p class="renew">{{ cms('domainTransfer.transfer_price.t8') }} <span class="currency-symbol">{{ cms('global.currency.symbol') }}</span> <span rt-price>{{ cms('domainTransfer.transfer_price.t9') }}</span> {{ cms('domainTransfer.transfer_price.t10') }}</p>
                                     </td>
-                                    <td class="protection text-center"><i class="fa-regular fa-check"></i></td>
+                                    <td class="protection text-center"><i class="fa-solid fa-check"></i></td>
                                 </tr>
                                 <tr>
                                     <td class="tld">{{ cms('domainTransfer.transfer_price.t11') }}</td>
@@ -171,7 +171,7 @@
                                         <h5 class="transfer"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span> <span rt-price>{{ cms('domainTransfer.transfer_price.t12') }}</span></span> {{ cms('domainTransfer.transfer_price.t13') }}</h5>
                                         <p class="renew">{{ cms('domainTransfer.transfer_price.t14') }} <span class="currency-symbol">{{ cms('global.currency.symbol') }}</span> <span rt-price>{{ cms('domainTransfer.transfer_price.t15') }}</span> {{ cms('domainTransfer.transfer_price.t16') }}</p>
                                     </td>
-                                    <td class="protection text-center"><i class="fa-regular fa-check"></i></td>
+                                    <td class="protection text-center"><i class="fa-solid fa-check"></i></td>
                                 </tr>
                                 <tr>
                                     <td class="tld">{{ cms('domainTransfer.transfer_price.t17') }}</td>
@@ -179,7 +179,7 @@
                                         <h5 class="transfer"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span> <span rt-price>{{ cms('domainTransfer.transfer_price.t18') }}</span></span> {{ cms('domainTransfer.transfer_price.t19') }}</h5>
                                         <p class="renew">{{ cms('domainTransfer.transfer_price.t20') }} <span class="currency-symbol">{{ cms('global.currency.symbol') }}</span> <span rt-price>{{ cms('domainTransfer.transfer_price.t21') }}</span> {{ cms('domainTransfer.transfer_price.t22') }}</p>
                                     </td>
-                                    <td class="protection text-center"><i class="fa-regular fa-xmark"></i></td>
+                                    <td class="protection text-center"><i class="fa-solid fa-xmark"></i></td>
                                 </tr>
                                 <tr>
                                     <td class="tld">{{ cms('domainTransfer.transfer_price.t23') }}</td>
@@ -187,7 +187,7 @@
                                         <h5 class="transfer"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span> <span rt-price>{{ cms('domainTransfer.transfer_price.t24') }}</span></span> {{ cms('domainTransfer.transfer_price.t25') }}</h5>
                                         <p class="renew">{{ cms('domainTransfer.transfer_price.t26') }} <span class="currency-symbol">{{ cms('global.currency.symbol') }}</span> <span rt-price>{{ cms('domainTransfer.transfer_price.t27') }}</span> {{ cms('domainTransfer.transfer_price.t28') }}</p>
                                     </td>
-                                    <td class="protection text-center"><i class="fa-regular fa-check"></i></td>
+                                    <td class="protection text-center"><i class="fa-solid fa-check"></i></td>
                                 </tr>
                                 <tr>
                                     <td class="tld">{{ cms('domainTransfer.transfer_price.t29') }}</td>
@@ -195,7 +195,7 @@
                                         <h5 class="transfer"><span class="currency-symbol">{{ cms('global.currency.symbol') }}</span> <span rt-price>{{ cms('domainTransfer.transfer_price.t30') }}</span></span> {{ cms('domainTransfer.transfer_price.t31') }}</h5>
                                         <p class="renew">{{ cms('domainTransfer.transfer_price.t32') }} <span class="currency-symbol">{{ cms('global.currency.symbol') }}</span> <span rt-price>{{ cms('domainTransfer.transfer_price.t33') }}</span> {{ cms('domainTransfer.transfer_price.t34') }}</p>
                                     </td>
-                                    <td class="protection text-center"><i class="fa-regular fa-check"></i></td>
+                                    <td class="protection text-center"><i class="fa-solid fa-check"></i></td>
                                 </tr>
                             </tbody>
                         </table>
@@ -325,7 +325,7 @@
                                 <li class="feature__item">{{ cms('domainTransfer.support_area.t4') }}</li>
                             </ul>
                         </div>
-                        <a href="{{ cms_url(cms('domainTransfer.support_area.l5')) }}" class="rts-btn rts-btn-primary support-btn">{{ cms('domainTransfer.support_area.t6') }} <i class="fa-regular fa-chevron-right"></i></a>
+                        <a href="{{ cms_url(cms('domainTransfer.support_area.l5')) }}" class="rts-btn rts-btn-primary support-btn">{{ cms('domainTransfer.support_area.t6') }} <i class="fa-solid fa-chevron-right"></i></a>
                     </div>
                     <div class="rts-support__wrapper--image" data-sal="slide-left" data-sal-delay="400" data-sal-duration="800">
                         <img src="{{ cms_img(cms('domainTransfer.support_area.i7')) }}" alt="">

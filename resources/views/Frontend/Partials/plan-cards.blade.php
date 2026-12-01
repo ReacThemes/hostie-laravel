@@ -41,15 +41,15 @@
                 <ul class="card-plan__feature--list">
                     @foreach ($features as $f)
                         <li class="card-plan__feature--list-item">
-                            <span class="text"><i class="fa-regular {{ ($f['included'] ?? true) ? 'fa-check' : 'fa-xmark' }}"></i> {{ $f['text'] }}</span>
+                            <span class="text"><i class="fa-solid {{ ($f['included'] ?? true) ? 'fa-check' : 'fa-xmark' }}"></i> {{ $f['text'] }}</span>
                             @if (filled($f['tip'] ?? ''))
-                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" title="{{ $f['tip'] }}"><i class="fa-light fa-circle-question"></i></span>
+                                <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" title="{{ $f['tip'] }}"><i class="fa-regular fa-circle-question"></i></span>
                             @endif
                         </li>
                     @endforeach
                     @if (count($more))
                         <li class="card-plan__feature--list-trigered">
-                            <span class="text">{{ $plan['more_label'] ?? 'More Features' }} <i class="fa-sharp fa-regular fa-chevron-down"></i></span>
+                            <span class="text">{{ $plan['more_label'] ?? 'More Features' }} <i class="fa-solid fa-chevron-down"></i></span>
                         </li>
                     @endif
                 </ul>
@@ -57,14 +57,14 @@
                     <ul class="card-plan__feature--list more__feature">
                         @foreach ($more as $f)
                             <li class="card-plan__feature--list-item">
-                                <span class="text"><i class="fa-regular {{ ($f['included'] ?? true) ? 'fa-check' : 'fa-xmark' }}"></i> {{ $f['text'] }}</span>
+                                <span class="text"><i class="fa-solid {{ ($f['included'] ?? true) ? 'fa-check' : 'fa-xmark' }}"></i> {{ $f['text'] }}</span>
                                 @if (filled($f['tip'] ?? ''))
-                                    <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" title="{{ $f['tip'] }}"><i class="fa-light fa-circle-question"></i></span>
+                                    <span class="tolltip" data-bs-toggle="tooltip" data-bs-placement="bottom" title="{{ $f['tip'] }}"><i class="fa-regular fa-circle-question"></i></span>
                                 @endif
                             </li>
                         @endforeach
                         <li class="card-plan__feature--list-trigered">
-                            <span class="text">{{ $plan['less_label'] ?? 'See less Features' }} <i class="fa-sharp fa-regular fa-chevron-up"></i></span>
+                            <span class="text">{{ $plan['less_label'] ?? 'See less Features' }} <i class="fa-solid fa-chevron-up"></i></span>
                         </li>
                     </ul>
                 @endif

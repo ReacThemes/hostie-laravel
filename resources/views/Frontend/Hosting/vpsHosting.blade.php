@@ -17,7 +17,7 @@
                         </h1>
                         <p class="slogan" data-sal="slide-down" data-sal-delay="300" data-sal-duration="800">{{ cms('vpsHosting.header_area.t3') }}</p>
                         <div class="hosting-action">
-                            <a href="{{ cms_url(cms('vpsHosting.header_area.l4')) }}" class="btn__two secondary__bg secondary__color">{{ cms('vpsHosting.header_area.t5') }} <i class="fa-regular fa-arrow-right"></i></a>
+                            <a href="{{ cms_url(cms('vpsHosting.header_area.l4')) }}" class="btn__two secondary__bg secondary__color">{{ cms('vpsHosting.header_area.t5') }} <i class="fa-solid fa-arrow-right"></i></a>
                             <a href="{{ cms_url(cms('vpsHosting.header_area.l6')) }}" class="btn__white">{{ cms('vpsHosting.header_area.t7') }}</a>
                         </div>
                     </div>
@@ -220,16 +220,16 @@
                     </div>
                     <div class="rts-performance-tab" data-sal="slide-down" data-sal-delay="200" data-sal-duration="800">
                         <div class="single-tab">
-                            <button class="tab__button tab__btn active" data-tab="nginx">{{ cms('vpsHosting.vps_performance.t3') }} <i class="fa-regular fa-arrow-right"></i></button>
+                            <button class="tab__button tab__btn active" data-tab="nginx">{{ cms('vpsHosting.vps_performance.t3') }} <i class="fa-solid fa-arrow-right"></i></button>
                         </div>
                         <div class="single-tab">
-                            <button class="tab__button tab__btn" data-tab="sftp">{{ cms('vpsHosting.vps_performance.t4') }} <i class="fa-regular fa-arrow-right"></i></button>
+                            <button class="tab__button tab__btn" data-tab="sftp">{{ cms('vpsHosting.vps_performance.t4') }} <i class="fa-solid fa-arrow-right"></i></button>
                         </div>
                         <div class="single-tab">
-                            <button class="tab__button tab__btn" data-tab="unlimited">{{ cms('vpsHosting.vps_performance.t5') }} <i class="fa-regular fa-arrow-right"></i></button>
+                            <button class="tab__button tab__btn" data-tab="unlimited">{{ cms('vpsHosting.vps_performance.t5') }} <i class="fa-solid fa-arrow-right"></i></button>
                         </div>
                         <div class="single-tab">
-                            <button class="tab__button tab__btn" data-tab="ssh">{{ cms('vpsHosting.vps_performance.t6') }} <i class="fa-regular fa-arrow-right"></i></button>
+                            <button class="tab__button tab__btn" data-tab="ssh">{{ cms('vpsHosting.vps_performance.t6') }} <i class="fa-solid fa-arrow-right"></i></button>
                         </div>
                     </div>
                 </div>

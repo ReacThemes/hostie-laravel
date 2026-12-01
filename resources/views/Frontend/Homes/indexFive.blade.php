@@ -23,9 +23,9 @@
                             {{ cms('homeFive.hero_banner_one.t7') }}
                         </p>
                         <div class="banner-btn" data-sal="slide-down" data-sal-delay="500" data-sal-duration="800">
-                            <a href="#" class="rts-btn btn__long secondary__bg secondary__color">{{ cms('homeFive.hero_banner_one.t8') }} <i class="fa-regular fa-chevron-right"></i></a>
+                            <a href="#" class="rts-btn btn__long secondary__bg secondary__color">{{ cms('homeFive.hero_banner_one.t8') }} <i class="fa-solid fa-chevron-right"></i></a>
                             <a href="{{ cms_url(cms('homeFive.hero_banner_one.l9')) }}" class="popup-video video-btn">
-                                <span class="icon"><i class="fa-sharp fa-solid fa-play"></i></span>
+                                <span class="icon"><i class="fa-solid fa-play"></i></span>
                                 <span class="disc">{{ cms('homeFive.hero_banner_one.t10') }}</span>
                             </a>
                         </div>
@@ -259,7 +259,7 @@
                 </div>
             </div>
             <div class="feature-btn-area" data-sal="slide-down" data-sal-delay="500" data-sal-duration="800">
-                <a href="{{ cms_url(cms('homeFive.hosting_feature_four.l11')) }}" class="plan__btn">{{ cms('homeFive.hosting_feature_four.t12') }} <i class="fa-regular fa-arrow-right"></i></a>
+                <a href="{{ cms_url(cms('homeFive.hosting_feature_four.l11')) }}" class="plan__btn">{{ cms('homeFive.hosting_feature_four.t12') }} <i class="fa-solid fa-arrow-right"></i></a>
             </div>
         </div>
     </div>
@@ -273,7 +273,7 @@
                     <h4 class="title" data-sal="slide-down" data-sal-delay="100" data-sal-duration="800">{{ cms('homeFive.hosting_flash_sale.t1') }}</h4>
                     <p class="desc" data-sal="slide-down" data-sal-delay="200" data-sal-duration="800">{{ cms('homeFive.hosting_flash_sale.t2') }}</p>
                     <div class="button-area" data-sal="slide-down" data-sal-delay="300" data-sal-duration="800">
-                        <a href="{{ cms_url(cms('homeFive.hosting_flash_sale.l3')) }}" class="btn__two primary__btn">{{ cms('homeFive.hosting_flash_sale.t4') }} <i class="fa-regular fa-chevron-right"></i></a>
+                        <a href="{{ cms_url(cms('homeFive.hosting_flash_sale.l3')) }}" class="btn__two primary__btn">{{ cms('homeFive.hosting_flash_sale.t4') }} <i class="fa-solid fa-chevron-right"></i></a>
                     </div>
                 </div>
                 <div class="shape-with-content">
@@ -340,7 +340,7 @@
                             </div>
                             <a href="{{ cms_url(cms('homeFive.service.l12')) }}" class="service-title">{{ cms('homeFive.service.t13') }}</a>
                             <p class="description">{{ cms('homeFive.service.t14') }}</p>
-                            <a href="{{ cms_url(cms('homeFive.service.l15')) }}" class="service-btn"><i class="fa-regular fa-arrow-right"></i></a>
+                            <a href="{{ cms_url(cms('homeFive.service.l15')) }}" class="service-btn"><i class="fa-solid fa-arrow-right"></i></a>
                         </div>
                     </div>
                 </div>
@@ -354,7 +354,7 @@
                             </div>
                             <a href="{{ cms_url(cms('homeFive.service.l17')) }}" class="service-title">{{ cms('homeFive.service.t18') }}</a>
                             <p class="description">{{ cms('homeFive.service.t19') }}</p>
-                            <a href="{{ cms_url(cms('homeFive.service.l20')) }}" class="service-btn"><i class="fa-regular fa-arrow-right"></i></a>
+                            <a href="{{ cms_url(cms('homeFive.service.l20')) }}" class="service-btn"><i class="fa-solid fa-arrow-right"></i></a>
                         </div>
                     </div>
                 </div>
@@ -368,7 +368,7 @@
                             </div>
                             <a href="{{ cms_url(cms('homeFive.service.l22')) }}" class="service-title">{{ cms('homeFive.service.t23') }}</a>
                             <p class="description">{{ cms('homeFive.service.t24') }}</p>
-                            <a href="{{ cms_url(cms('homeFive.service.l25')) }}" class="service-btn"><i class="fa-regular fa-arrow-right"></i></a>
+                            <a href="{{ cms_url(cms('homeFive.service.l25')) }}" class="service-btn"><i class="fa-solid fa-arrow-right"></i></a>
                         </div>
                     </div>
                 </div>
@@ -382,7 +382,7 @@
                             </div>
                             <a href="{{ cms_url(cms('homeFive.service.l27')) }}" class="service-title">{{ cms('homeFive.service.t28') }}</a>
                             <p class="description">{{ cms('homeFive.service.t29') }}</p>
-                            <a href="{{ cms_url(cms('homeFive.service.l30')) }}" class="service-btn"><i class="fa-regular fa-arrow-right"></i></a>
+                            <a href="{{ cms_url(cms('homeFive.service.l30')) }}" class="service-btn"><i class="fa-solid fa-arrow-right"></i></a>
                         </div>
                     </div>
                 </div>
@@ -396,7 +396,7 @@
                             </div>
                             <a href="{{ cms_url(cms('homeFive.service.l32')) }}" class="service-title">{{ cms('homeFive.service.t33') }}</a>
                             <p class="description">{{ cms('homeFive.service.t34') }}</p>
-                            <a href="{{ cms_url(cms('homeFive.service.l35')) }}" class="service-btn"><i class="fa-regular fa-arrow-right"></i></a>
+                            <a href="{{ cms_url(cms('homeFive.service.l35')) }}" class="service-btn"><i class="fa-solid fa-arrow-right"></i></a>
                         </div>
                     </div>
                 </div>
@@ -410,7 +410,7 @@
                             </div>
                             <a href="{{ cms_url(cms('homeFive.service.l37')) }}" class="service-title">{{ cms('homeFive.service.t38') }}</a>
                             <p class="description">{{ cms('homeFive.service.t39') }}</p>
-                            <a href="{{ cms_url(cms('homeFive.service.l40')) }}" class="service-btn"><i class="fa-regular fa-arrow-right"></i></a>
+                            <a href="{{ cms_url(cms('homeFive.service.l40')) }}" class="service-btn"><i class="fa-solid fa-arrow-right"></i></a>
                         </div>
                     </div>
                 </div>
@@ -572,8 +572,8 @@
                         </div>
                         <img class="bg-shape-image" src="{{ cms_img(cms('homeFive.testimonial.i12')) }}" alt="">
                         <div class="swiper-btn-area">
-                            <div class="swiper-btn swiper-btn-prev"><i class="fa-sharp fa-regular fa-chevron-left"></i></div>
-                            <div class="swiper-btn swiper-btn-next"><i class="fa-sharp fa-regular fa-chevron-right"></i></div>
+                            <div class="swiper-btn swiper-btn-prev"><i class="fa-solid fa-chevron-left"></i></div>
+                            <div class="swiper-btn swiper-btn-next"><i class="fa-solid fa-chevron-right"></i></div>
                         </div>
                     </div>
                 </div>

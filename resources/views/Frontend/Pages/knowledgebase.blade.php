@@ -17,7 +17,7 @@
                         </h1>
                         <p class="slogan" data-sal="slide-down" data-sal-delay="300" data-sal-duration="800"> {{ cms('knowledgebase.header_area.t3') }}</p>
                         <div class="hosting-action">
-                            <a href="{{ cms_url(cms('knowledgebase.header_area.l4')) }}" class="btn__two secondary__bg secondary__color">{{ cms('knowledgebase.header_area.t5') }} <i class="fa-regular fa-long-arrow-right"></i></a>
+                            <a href="{{ cms_url(cms('knowledgebase.header_area.l4')) }}" class="btn__two secondary__bg secondary__color">{{ cms('knowledgebase.header_area.t5') }} <i class="fa-solid fa-long-arrow-right"></i></a>
                         </div>
                     </div>
                     <div class="rts-hosting-banner__image mt-md-5">
@@ -266,7 +266,7 @@
                                 <li class="feature__item">{{ cms('knowledgebase.support_area.t4') }}</li>
                             </ul>
                         </div>
-                        <a href="{{ cms_url(cms('knowledgebase.support_area.l5')) }}" class="rts-btn rts-btn-primary support-btn">{{ cms('knowledgebase.support_area.t6') }} <i class="fa-regular fa-chevron-right"></i></a>
+                        <a href="{{ cms_url(cms('knowledgebase.support_area.l5')) }}" class="rts-btn rts-btn-primary support-btn">{{ cms('knowledgebase.support_area.t6') }} <i class="fa-solid fa-chevron-right"></i></a>
                     </div>
                     <div class="rts-support__wrapper--image" data-sal="slide-left" data-sal-delay="400" data-sal-duration="800">
                         <img src="{{ cms_img(cms('knowledgebase.support_area.i7')) }}" alt="">

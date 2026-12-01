@@ -4,7 +4,7 @@
     <div class="rts-single-widget search-widget">
         <form action="{{ route('blog') }}" method="GET">
             <input type="text" name="s" id="search" value="{{ request('s') }}" placeholder="{{ $bs['search_placeholder'] }}" required>
-            <button type="submit" aria-label="Search"><i class="fa-regular fa-search"></i></button>
+            <button type="submit" aria-label="Search"><i class="fa-solid fa-search"></i></button>
         </form>
     </div>
     @if ($sidebar['categories']->isNotEmpty())
@@ -13,7 +13,7 @@
             <ul class="list-unstyled cat__counter">
                 @foreach ($sidebar['categories'] as $cat)
                     <li class="single-cat">
-                        <a href="{{ route('blog', ['category' => $cat->category]) }}">{{ $cat->category }} ({{ $cat->total }}) <span><i class="fa-regular fa-arrow-right"></i></span></a>
+                        <a href="{{ route('blog', ['category' => $cat->category]) }}">{{ $cat->category }} ({{ $cat->total }}) <span><i class="fa-solid fa-arrow-right"></i></span></a>
                     </li>
                 @endforeach
             </ul>

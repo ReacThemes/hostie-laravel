@@ -126,7 +126,7 @@
                                 <li class="feature__item">{{ cms('blackFriday.support_area.t4') }}</li>
                             </ul>
                         </div>
-                        <a href="#" class="rts-btn rts-btn-primary support-btn">{{ cms('blackFriday.support_area.t5') }} <i class="fa-regular fa-chevron-right"></i></a>
+                        <a href="#" class="rts-btn rts-btn-primary support-btn">{{ cms('blackFriday.support_area.t5') }} <i class="fa-solid fa-chevron-right"></i></a>
                     </div>
                     <div class="rts-support__wrapper--image" data-sal="slide-left" data-sal-delay="400" data-sal-duration="800">
                         <img src="{{ cms_img(cms('blackFriday.support_area.i6')) }}" alt="">

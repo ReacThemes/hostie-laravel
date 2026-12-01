@@ -6,7 +6,7 @@
     <div class="blog-pagination-area">
         <ul>
             @if (! $paginator->onFirstPage())
-                <li><a href="{{ $paginator->previousPageUrl() }}" aria-label="Previous"><i class="fa-regular fa-chevron-left"></i></a></li>
+                <li><a href="{{ $paginator->previousPageUrl() }}" aria-label="Previous"><i class="fa-solid fa-chevron-left"></i></a></li>
             @endif
             @if ($current > 3)
                 <li><a href="{{ $paginator->url(1) }}">1</a></li>
@@ -20,7 +20,7 @@
                 <li><a href="{{ $paginator->url($last) }}">{{ $last }}</a></li>
             @endif
             @if ($paginator->hasMorePages())
-                <li><a href="{{ $paginator->nextPageUrl() }}" aria-label="Next"><i class="fa-regular fa-chevron-right"></i></a></li>
+                <li><a href="{{ $paginator->nextPageUrl() }}" aria-label="Next"><i class="fa-solid fa-chevron-right"></i></a></li>
             @endif
         </ul>
     </div>

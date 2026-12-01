@@ -56,12 +56,12 @@
             <!-- widget -->
             <div class="col-xl-4 col-lg-6 col-md-12 rts-footer__widget--column">
                 <div class="rts-footer__widget footer__widget newsletter-style-six">
-                    <h5 class="widget-title"><span><i class="fa-sharp fa-solid fa-paper-plane"></i></span>{{ cms('footer_four.top.t40') }}</h5>
+                    <h5 class="widget-title"><span><i class="fa-solid fa-paper-plane"></i></span>{{ cms('footer_four.top.t40') }}</h5>
                     <p>{{ cms('footer_four.top.t41') }}</p>
                     <form action="#" class="newsletter">
                         <input type="email" name="email" placeholder="{{ cms('footer_four.top.t42') }}">
                         <span class="icon"><i class="fa-regular fa-envelope-open"></i></span>
-                        <button type="submit"><i class="fa-regular fa-arrow-right"></i></button>
+                        <button type="submit"><i class="fa-solid fa-arrow-right"></i></button>
                     </form>
                     <div class="social__media">
                         <h5>{{ cms('footer_four.top.t43') }}</h5>

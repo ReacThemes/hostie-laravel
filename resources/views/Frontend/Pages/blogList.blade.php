@@ -17,7 +17,7 @@
                         </h1>
                         <p class="slogan">{{ cms('blogList.header_area.t3') }}</p>
                         <div class="hosting-action">
-                            <a href="#" class="btn__two secondary__bg secondary__color">{{ cms('blogList.header_area.t4') }} <i class="fa-regular fa-arrow-right"></i></a>
+                            <a href="#" class="btn__two secondary__bg secondary__color">{{ cms('blogList.header_area.t4') }} <i class="fa-solid fa-arrow-right"></i></a>
                         </div>
                     </div>
                     <div class="rts-hosting-banner__image blog">
@@ -48,7 +48,7 @@
                                     <div class="author__date__cat">
                                         <div class="author"><i class="fa-regular fa-circle-user"></i> By <a href="#">{{ $post->author_name }}</a></div>
                                         <span class="date"><i class="fa-regular fa-clock"></i> {{ $post->published_at?->format('d M, Y') }}</span>
-                                        @if ($post->category)<div class="cat"><i class="fa-regular fa-tags"></i> <a href="{{ route('blog', ['category' => $post->category]) }}">{{ $post->category }}</a></div>@endif
+                                        @if ($post->category)<div class="cat"><i class="fa-solid fa-tags"></i> <a href="{{ route('blog', ['category' => $post->category]) }}">{{ $post->category }}</a></div>@endif
                                     </div>
                                     <a href="{{ $post->url() }}" class="title fw-bold">{{ $post->title }}</a>
                                     <p class="excerpt">{{ $post->summary(30) }}</p>

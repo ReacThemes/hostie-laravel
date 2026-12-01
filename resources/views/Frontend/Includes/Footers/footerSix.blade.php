@@ -11,8 +11,8 @@
                     <div class="separator site-default-border"></div>
 
                     <div class="contact-method">
-                        <a href="tell:121"><span><i class="fa-regular fa-phone"></i></span>{{ cms('footer_six.top.t5') }}</a>
-                        <a href="mailto:{{ cms('global.footer.email') }}"><span><i class="fa-light fa-envelope"></i></span>{{ cms('footer_six.top.t6') }}</a>
+                        <a href="tell:121"><span><i class="fa-solid fa-phone"></i></span>{{ cms('footer_six.top.t5') }}</a>
+                        <a href="mailto:{{ cms('global.footer.email') }}"><span><i class="fa-regular fa-envelope"></i></span>{{ cms('footer_six.top.t6') }}</a>
                     </div>
                 </div>
             </div>
@@ -76,7 +76,7 @@
                     <form action="#" class="newsletter">
                         <input type="email" name="email" placeholder="{{ cms('footer_six.top.t48') }}" required>
                         <span class="icon"><i class="fa-regular fa-envelope-open"></i></span>
-                        <button type="submit"><i class="fa-regular fa-arrow-right"></i></button>
+                        <button type="submit"><i class="fa-solid fa-arrow-right"></i></button>
                     </form>
                     <div class="social__media">
                         <h5>{{ cms('footer_six.top.t49') }}</h5>

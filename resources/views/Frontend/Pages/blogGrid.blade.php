@@ -17,7 +17,7 @@
                         </h1>
                         <p class="slogan">{{ cms('blogGrid.header_area.t3') }}</p>
                         <div class="hosting-action">
-                            <a href="#" class="btn__two secondary__bg secondary__color">{{ cms('blogGrid.header_area.t4') }} <i class="fa-regular fa-arrow-right"></i></a>
+                            <a href="#" class="btn__two secondary__bg secondary__color">{{ cms('blogGrid.header_area.t4') }} <i class="fa-solid fa-arrow-right"></i></a>
                         </div>
                     </div>
                     <div class="rts-hosting-banner__image blog">
@@ -50,7 +50,7 @@
                                     </p>
                                     <h3 class="blog-title animated fadeIn"><a href="{{ $post->url() }}">{{ $post->title }}</a></h3>
                                     <p class="desc">{{ $post->summary(18) }}</p>
-                                    <a href="{{ $post->url() }}" class="read-more-btn">{{ cms('global.blog.read_more') }} <i class="fa-light fa-angle-right"></i></a>
+                                    <a href="{{ $post->url() }}" class="read-more-btn">{{ cms('global.blog.read_more') }} <i class="fa-solid fa-angle-right"></i></a>
                                 </div>
                             </div>
                         </div>

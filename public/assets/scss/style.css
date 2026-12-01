@@ -48,7 +48,7 @@
 :root {
   --font-primary: "Plus Jakarta Sans", sans-serif;
   --font-secondary: "Inter", sans-serif;
-  --fontawesome: "Font Awesome 6 Pro";
+  --fontawesome: "Font Awesome 6 Free";
   --body-bg: #fff;
   --color-white: #fff;
   --color-primary: #0774FF;
@@ -12101,7 +12101,8 @@ xclip
   top: 50%;
   font-size: 12px;
   transform: translateY(-50%);
-  font-family: "Font Awesome 6 Pro";
+  font-family: "Font Awesome 6 Free";
+  font-weight: 900;
 }
 @media (max-width: 1200px) {
   .hostie-menu .hostie-desktop-menu .hostie-has-dropdown .hostie-dropdown-main-element::before {
@@ -12186,10 +12187,11 @@ xclip
   position: absolute;
   top: 50%;
   right: 15px;
-  font-family: "Font Awesome 6 Pro";
+  font-family: "Font Awesome 6 Free";
   transform: translateY(-50%);
   color: rgba(255, 255, 255, 0.6);
   transition: all 0.3s ease-in-out;
+  font-weight: 900;
 }
 .sub-dropdown .hostie-submenu.third-lvl {
   opacity: 0 !important;
@@ -12740,16 +12742,17 @@ xclip
 .mobile-menu-main nav ul li.has-droupdown::after {
   position: absolute;
   content: "\f054";
-  font-family: "Font Awesome 6 pro" !important;
+  font-family: "Font Awesome 6 Free" !important;
   font-size: 16px;
   right: 0;
-  font-weight: 400;
+  
   top: 5px;
   padding: 8px 13px;
   color: var(--color-title);
   color: rgba(38, 38, 44, 0.5);
   pointer-events: none;
   cursor: pointer;
+  font-weight: 900;
 }
 .mobile-menu-main nav ul li.has-droupdown.mm-active::after {
   content: "\f077";
@@ -12811,12 +12814,13 @@ xclip
 .header-one .main-nav-desk nav ul li.has-droupdown .submenu.inner-page .sub-dropdown::after {
   position: absolute;
   content: "\f105";
-  font-family: "Font Awesome 6 Pro" !important;
+  font-family: "Font Awesome 6 Free" !important;
   font-size: 16px;
   right: 25px;
   top: 50%;
   transform: translateY(-50%);
   color: #fff;
+  font-weight: 900;
 }
 .header-one .main-nav-desk nav ul li.has-droupdown .submenu.inner-page .sub-dropdown .third-lvl {
   margin-left: -4px;
@@ -12834,12 +12838,13 @@ xclip
 .header-three .main-nav-desk nav ul li.has-droupdown .submenu.inner-page .sub-dropdown::after {
   position: absolute;
   content: "\f105";
-  font-family: "Font Awesome 6 Pro" !important;
+  font-family: "Font Awesome 6 Free" !important;
   font-size: 16px;
   right: 25px;
   top: 50%;
   transform: translateY(-50%);
   color: #fff;
+  font-weight: 900;
 }
 .header-three .main-nav-desk nav ul li.has-droupdown .submenu.inner-page .sub-dropdown .third-lvl {
   margin-left: -4px;
@@ -12905,11 +12910,12 @@ header.heder-two .sub-dropdown:hover .submenu.third-lvl.base {
 header.heder-two .sub-dropdown::after {
   position: absolute;
   content: "\f105";
-  font-family: "Font Awesome 6 Pro" !important;
+  font-family: "Font Awesome 6 Free" !important;
   font-size: 16px;
   right: 20px;
   top: 8px;
   color: #fff;
+  font-weight: 900;
 }
 header.heder-two .sub-dropdown:hover a.sub-menu-link {
   color: var(--color-primary) !important;
@@ -14074,13 +14080,14 @@ header.heder-two .sub-dropdown .submenu.third-lvl.base {
   height: 16px;
   width: 16px;
   font-size: 10px;
-  font-weight: 800;
+  
   display: inline-flex;
   justify-content: center;
   align-items: center;
   border-radius: 50%;
   background: var(--color-third);
   color: var(--color-primary);
+  font-weight: 900;
 }
 
 .feature {
@@ -14120,13 +14127,14 @@ header.heder-two .sub-dropdown .submenu.third-lvl.base {
   width: 16px;
   line-height: 16px;
   font-size: 10px;
-  font-weight: 800;
+  
   display: inline-flex;
   justify-content: center;
   align-items: center;
   border-radius: 50%;
   background: var(--color-third);
   color: var(--color-primary);
+  font-weight: 900;
 }
 
 .rts-hero-banner.banner-six {
@@ -15848,13 +15856,14 @@ header.heder-two .sub-dropdown .submenu.third-lvl.base {
   height: 16px;
   width: 16px;
   font-size: 10px;
-  font-weight: 800;
+  
   display: inline-flex;
   justify-content: center;
   align-items: center;
   border-radius: 50%;
   background: var(--color-primary);
   color: var(--color-white);
+  font-weight: 900;
 }
 .rts-support__wrapper--content .support-btn {
   padding: 14px 24px;
@@ -18556,13 +18565,14 @@ header.heder-two .sub-dropdown .submenu.third-lvl.base {
   height: 16px;
   width: 16px;
   font-size: 10px;
-  font-weight: 800;
+  
   display: inline-flex;
   justify-content: center;
   align-items: center;
   border-radius: 50%;
   background: var(--color-white);
   color: var(--color-primary);
+  font-weight: 900;
 }
 .rts-service-four__tab--content .tab__content--details a.all-feature {
   text-align: right;
@@ -20990,6 +21000,7 @@ header.heder-two .sub-dropdown .submenu.third-lvl.base {
   box-shadow: none;
   border-radius: 50% !important;
   border-radius: 5px;
+  font-weight: 900;
 }
 
 .progress-wrap:hover::after {
@@ -21017,6 +21028,7 @@ header.heder-two .sub-dropdown .submenu.third-lvl.base {
   display: block;
   z-index: 2;
   transition: all 200ms linear;
+  font-weight: 900;
 }
 
 .progress-wrap:hover::before {
@@ -21853,6 +21865,7 @@ header.heder-two .sub-dropdown .submenu.third-lvl.base {
 .rts-faq__accordion .accordion .accordion-item .accordion-header .accordion-button:not(.collapsed)::after {
   content: "\f068";
   font-family: var(--fontawesome);
+  font-weight: 900;
 }
 .rts-faq__accordion .accordion .accordion-item .accordion-header .accordion-button::after {
   content: "+";
@@ -21866,6 +21879,7 @@ header.heder-two .sub-dropdown .submenu.third-lvl.base {
   display: flex;
   justify-content: center;
   align-items: center;
+  font-weight: 900;
 }
 .rts-faq__accordion .accordion .accordion-item .accordion-body {
   padding: 0;
@@ -22564,6 +22578,7 @@ header.heder-two .sub-dropdown .submenu.third-lvl.base {
   border-radius: 50%;
   background: var(--color-primary);
   color: var(--color-white);
+  font-weight: 900;
 }
 
 .rts-feature-area .section-title-btn-area {
@@ -24895,6 +24910,7 @@ header.heder-two .sub-dropdown .submenu.third-lvl.base {
   top: 8px;
   height: 5px;
   width: 5px;
+  font-weight: 900;
 }
 .domain__options .domain__search .nice-select.open {
   border: none;
@@ -24902,6 +24918,7 @@ header.heder-two .sub-dropdown .submenu.third-lvl.base {
 .domain__options .domain__search .nice-select.open::after {
   content: "\f077";
   font-family: var(--fontawesome);
+  font-weight: 900;
 }
 .domain__options .domain__search .nice-select::after {
   border-bottom: unset;

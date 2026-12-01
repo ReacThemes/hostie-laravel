@@ -1,5 +1,5 @@
 <div id="side-bar" class="side-bar header-two">
-    <button class="close-icon-menu" aria-label="Close Menu"><i class="fa-sharp fa-thin fa-xmark"></i></button>
+    <button class="close-icon-menu" aria-label="Close Menu"><i class="fa-solid fa-xmark"></i></button>
     <!-- mobile menu area start -->
     <div class="mobile-menu-main">
         <nav class="nav-main mainmenu-nav mt--30">

@@ -14,7 +14,7 @@
                 <!-- FOR HEADER RIGHT -->
                 <div class="rts-header__right">
                     <a href="{whmcs}/" class="login__btn" target="_blank">{{ cms('header_six.for_header_right.t1') }}</a>
-                    <button id="menu-btn" class="mobile__active menu-btn"><i class="fa-sharp fa-solid fa-bars"></i></button>
+                    <button id="menu-btn" class="mobile__active menu-btn"><i class="fa-solid fa-bars"></i></button>
                 </div>
             </div>
         </div>

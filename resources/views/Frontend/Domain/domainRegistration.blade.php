@@ -95,7 +95,7 @@
                                 <li class="feature__item">{{ cms('domainRegistration.support_area.t4') }}</li>
                             </ul>
                         </div>
-                        <a href="{{ cms_url(cms('domainRegistration.support_area.l5')) }}" class="rts-btn rts-btn-primary support-btn">{{ cms('domainRegistration.support_area.t6') }} <i class="fa-regular fa-chevron-right"></i></a>
+                        <a href="{{ cms_url(cms('domainRegistration.support_area.l5')) }}" class="rts-btn rts-btn-primary support-btn">{{ cms('domainRegistration.support_area.t6') }} <i class="fa-solid fa-chevron-right"></i></a>
                     </div>
                     <div class="rts-support__wrapper--image" data-sal="slide-left" data-sal-delay="400" data-sal-duration="800">
                         

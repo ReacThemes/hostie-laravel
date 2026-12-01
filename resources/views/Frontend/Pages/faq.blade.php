@@ -17,7 +17,7 @@
                         </h1>
                         <p class="slogan" data-sal="slide-down" data-sal-delay="300" data-sal-duration="800">{{ cms('faq.header_area.t3') }}</p>
                         <div class="hosting-action">
-                            <a href="#" class="btn__two secondary__bg secondary__color">{{ cms('faq.header_area.t4') }} <i class="fa-regular fa-arrow-right"></i></a>
+                            <a href="#" class="btn__two secondary__bg secondary__color">{{ cms('faq.header_area.t4') }} <i class="fa-solid fa-arrow-right"></i></a>
                         </div>
                     </div>
                     <div class="rts-hosting-banner__image faq">

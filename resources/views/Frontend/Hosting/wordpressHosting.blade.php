@@ -17,7 +17,7 @@
                         </h1>
                         <p class="slogan">{{ cms('wordpressHosting.header_area.t3') }}</p>
                         <div class="hosting-action">
-                            <a href="{{ cms_url(cms('wordpressHosting.header_area.l4')) }}" class="btn__two secondary__bg secondary__color">{{ cms('wordpressHosting.header_area.t5') }} <i class="fa-regular fa-arrow-right"></i></a>
+                            <a href="{{ cms_url(cms('wordpressHosting.header_area.l4')) }}" class="btn__two secondary__bg secondary__color">{{ cms('wordpressHosting.header_area.t5') }} <i class="fa-solid fa-arrow-right"></i></a>
                             <a href="{{ cms_url(cms('wordpressHosting.header_area.l6')) }}" class="btn__white">{{ cms('wordpressHosting.header_area.t7') }}</a>
                         </div>
                     </div>

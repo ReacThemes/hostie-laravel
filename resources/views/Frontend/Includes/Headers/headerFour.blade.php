@@ -17,7 +17,7 @@
                         <a href="{{ cms_url(cms('header_four.for_header_right.l3')) }}" class="get-started__btn">{{ cms('header_four.for_header_right.t4') }}</a>
 
                     </div>
-                    <button id="menu-btn" class="mobile__active menu-btn"><i class="fa-sharp fa-solid fa-bars"></i></button>
+                    <button id="menu-btn" class="mobile__active menu-btn"><i class="fa-solid fa-bars"></i></button>
                 </div>
             </div>
         </div>
