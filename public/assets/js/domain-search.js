@@ -1,7 +1,7 @@
 /*
  * Live domain search: shows availability and price right under every "register a domain" form,
  * using the read-only endpoint on the WHMCS portal (hostixe_domain_check.php).
- * "Add to cart" opens the WHMCS cart. If the endpoint cannot be reached, the form works as before
+ * "Add to cart" puts the domain in the WHMCS cart (hostixe_domain_add.php) and opens its domain step. If the endpoint cannot be reached, the form works as before
  * and sends the visitor to the WHMCS cart.
  */
 (function () {
@@ -10,6 +10,7 @@
   var script = document.currentScript;
   var API = script && script.getAttribute('data-api');
   var CART = script && script.getAttribute('data-cart');
+  var ADD = script && script.getAttribute('data-add'); // adds the domain to the WHMCS cart directly
   if (!API || !CART || !window.fetch) return;
 
   var SUGGEST = 5; // other extensions to check for the same name
@@ -41,6 +42,10 @@
     return (cur.prefix || '') + txt;
   }
 
+  function addUrl(domain) {
+    return ADD ? ADD + '?domain=' + encodeURIComponent(domain) : cartUrl(domain);
+  }
+
   function cartUrl(domain) {
     return CART + (CART.indexOf('?') === -1 ? '?' : '&') + 'a=add&domain=register&query=' + encodeURIComponent(domain);
   }
@@ -61,7 +66,7 @@
     var right = el('div', 'dsr-right');
     var price = el('span', 'dsr-price');
     var btn = el('a', 'dsr-btn', 'Add to cart');
-    btn.href = cartUrl(domain);
+    btn.href = addUrl(domain);
     btn.target = target || '_self';
     if (btn.target === '_blank') btn.rel = 'noopener';
     right.appendChild(price);
@@ -74,6 +79,7 @@
         r.classList.add('is-unknown');
         badge.textContent = res.error === 'rate_limited' ? 'Try again shortly' : 'Could not check';
         btn.textContent = 'Check in store';
+        btn.href = cartUrl(domain);
         return;
       }
       var label = res.years > 1 ? res.years + ' years' : 'year';
@@ -147,7 +153,7 @@
         return;
       } else {
         main.querySelector('.dsr-domain').textContent = res.domain || query;
-        if (res.domain) main.querySelector('.dsr-btn').href = cartUrl(res.domain);
+        if (res.domain) main.querySelector('.dsr-btn').href = addUrl(res.domain);
         main._set(res, p.currency);
         main.classList.add('is-main');
       }

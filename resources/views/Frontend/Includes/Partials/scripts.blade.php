@@ -15,7 +15,7 @@
     <!-- live domain search (availability + price from WHMCS) -->
     @php $dsForm = whmcs_search_form(); @endphp
     @if ($dsForm['action'] !== '#')
-    <script defer src="{{ asset_v('assets/js/domain-search.js') }}" data-api="{{ whmcs_url('hostixe_domain_check.php') }}" data-cart="{{ $dsForm['action'] }}"></script>
+    <script defer src="{{ asset_v('assets/js/domain-search.js') }}" data-api="{{ whmcs_url('hostixe_domain_check.php') }}" data-cart="{{ $dsForm['action'] }}" data-add="{{ whmcs_url('hostixe_domain_add.php') }}"></script>
     @endif
 </body>
 </html>
