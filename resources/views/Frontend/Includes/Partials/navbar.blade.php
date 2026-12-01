@@ -14,6 +14,30 @@
                     <li class="menu-item">
                         <a href="{{ cms_url($item['url'] ?? '#') }}" class="hostie-dropdown-main-element">{{ $item['label'] }}</a>
                     </li>
+                @elseif ($type === 'homes')
+                    <li class="menu-item hostie-has-dropdown">
+                        <a href="{{ cms_url($item['url'] ?? '#') }}" class="hostie-dropdown-main-element">{{ $item['label'] }}</a>
+                        <div class="has-homemenu">
+                            <div class="row gx-5 row-cols-1 row-cols-md-2 row-cols-lg-4 row-cols-xl-5">
+                                @foreach ($kids as $child)
+                                    <div class="col homemenu">
+                                        @if (filled($child['icon'] ?? null))
+                                            <div class="homemenu-thumb mb-15">
+                                                <a href="{{ cms_url($child['url'] ?? '#') }}">
+                                                    <img src="{{ cms_img($child['icon']) }}" alt="{{ $child['label'] }}" loading="lazy">
+                                                </a>
+                                            </div>
+                                        @endif
+                                        <div class="homemenu-content text-center">
+                                            <h4 class="homemenu-title">
+                                                <a href="{{ cms_url($child['url'] ?? '#') }}">{{ $child['label'] }}</a>
+                                            </h4>
+                                        </div>
+                                    </div>
+                                @endforeach
+                            </div>
+                        </div>
+                    </li>
                 @elseif ($type === 'mega')
                     @php
                         $cols = max(1, min(4, (int) ($item['columns'] ?? 4)));
