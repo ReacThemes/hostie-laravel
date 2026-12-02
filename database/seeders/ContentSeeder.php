@@ -49,18 +49,18 @@ class ContentSeeder extends Seeder
         ];
 
         $items = [
-            ['Expanding Horizons: Announcing the Availability of 13 New Data Center', 'Web Hosting', 'blog-4.png', ['Hosting', 'Service']],
-            ['Introducing Edge Page Caching, Argo Smart Routing and More', 'Cloud Hosting', 'blog-5.png', ['Cloud', 'Hosting']],
-            ['Attentive was born in 2015 help sales teams VPS hosting', 'Web Hosting', 'blog-1.png', ['Vps', 'Hosting']],
+            ['Expanding Horizons: Announcing the Availability of 13 New Data Center', 'Web Hosting', 'blog-post-details.jpg', ['Hosting', 'Service']],
+            ['Introducing Edge Page Caching, Argo Smart Routing and More', 'Cloud Hosting', 'blog-list-2.png', ['Cloud', 'Hosting']],
+            ['Attentive was born in 2015 help sales teams VPS hosting', 'Web Hosting', 'post-2.jpg', ['Vps', 'Hosting']],
             ['WooCommerce vs Shopify: Ecommerce Face-off (2023 Comparison)', 'Web Hosting', 'blog-list-1.png', ['Ecommerce', 'Service']],
-            ['How to Add Product Tags, Attributes, and Categories to WooCommerce', 'Cloud Hosting', 'blog-list-2.png', ['Ecommerce', 'Cloud']],
-            ['Attentive was born in 2015 help sales teams reseller hosting', 'Web Hosting', 'blog-2.png', ['Reseller', 'Hosting']],
-            ['Why managed cloud hosting is the best choice for growing stores', 'Cloud Hosting', 'blog-6.png', ['Cloud', 'Growth']],
-            ['Attentive was born in 2015 help sales teams shared hosting', 'Web Hosting', 'blog-3.png', ['Service', 'Hosting']],
-            ['Five ways to speed up your WordPress website today', 'Web Hosting', 'blog-7.png', ['Wordpress', 'Speed']],
-            ['A simple guide to domain transfers without downtime', 'Domains', 'blog-8.png', ['Domain', 'Transfer']],
-            ['What an SSL certificate does for your visitors and your SEO', 'Security', 'blog-9.png', ['Ssl', 'Security']],
-            ['Dedicated servers explained: when should you upgrade?', 'Web Hosting', 'blog-10.png', ['Dedicated', 'Hosting']],
+            ['How to Add Product Tags, Attributes, and Categories to WooCommerce', 'Cloud Hosting', 'blog-list-3.png', ['Ecommerce', 'Cloud']],
+            ['Attentive was born in 2015 help sales teams reseller hosting', 'Web Hosting', 'post-1.jpg', ['Reseller', 'Hosting']],
+            ['Why managed cloud hosting is the best choice for growing stores', 'Cloud Hosting', 'post-3.jpg', ['Cloud', 'Growth']],
+            ['Attentive was born in 2015 help sales teams shared hosting', 'Web Hosting', 'blog-post-details.jpg', ['Service', 'Hosting']],
+            ['Five ways to speed up your WordPress website today', 'Web Hosting', 'blog-list-2.png', ['Wordpress', 'Speed']],
+            ['A simple guide to domain transfers without downtime', 'Domains', 'post-2.jpg', ['Domain', 'Transfer']],
+            ['What an SSL certificate does for your visitors and your SEO', 'Security', 'blog-list-1.png', ['Ssl', 'Security']],
+            ['Dedicated servers explained: when should you upgrade?', 'Web Hosting', 'blog-list-3.png', ['Dedicated', 'Hosting']],
         ];
 
         foreach ($items as $i => [$title, $category, $image, $tags]) {

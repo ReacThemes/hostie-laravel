@@ -40,7 +40,7 @@
                     @forelse ($posts as $post)
                         <div class="col-lg-6">
                             <div class="blog-wrapper">
-                                <div class="image">
+                                <div class="image image--cover">
                                     <a href="{{ $post->url() }}"><img src="{{ $post->imageUrl() }}" alt="{{ $post->title }}"></a>
                                 </div>
                                 <div class="content">

@@ -154,3 +154,7 @@
   .dsr-row { flex-direction: column; align-items: flex-start; padding: 14px 16px; }
   .dsr-right { width: 100%; justify-content: space-between; }
 }
+
+/* Blog grid: post images fill their card (posts use wide photos, not the template's small portrait thumbnails) */
+.rts-blog-area .section-inner .blog-wrapper .image.image--cover { overflow: hidden; }
+.rts-blog-area .section-inner .blog-wrapper .image.image--cover img { object-fit: cover; }
