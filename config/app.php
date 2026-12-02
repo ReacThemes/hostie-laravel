@@ -57,6 +57,12 @@ return [
     // Only behind Cloudflare / a load balancer: its IPs, comma separated ("*" = any). Empty = trust no proxy.
     'trusted_proxies' => env('TRUSTED_PROXIES', ''),
 
+    // Public demo: these credentials are filled in on the admin login page (account made with `php artisan demo:user`).
+    'demo' => [
+        'email' => env('DEMO_EMAIL'),
+        'password' => env('DEMO_PASSWORD'),
+    ],
+
     /*
     |--------------------------------------------------------------------------
     | Application Timezone

@@ -3,6 +3,7 @@
 namespace App\Filament\Pages;
 
 use App\Cms\Cms;
+use App\Support\DemoMode;
 use Filament\Actions\Action;
 use Filament\Forms\Components\FileUpload;
 use Filament\Forms\Components\Hidden;
@@ -124,6 +125,12 @@ abstract class CmsPage extends Page
 
     public function save(): void
     {
+        if (DemoMode::active()) {
+            DemoMode::notify();
+
+            return;
+        }
+
         $state = $this->form->getState();
 
         foreach (static::sections() as $key => $section) {

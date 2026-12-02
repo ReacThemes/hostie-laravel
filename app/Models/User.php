@@ -28,11 +28,14 @@ class User extends Authenticatable implements FilamentUser
 
     public const ROLE_ADMIN = 'admin';
 
+    public const ROLE_DEMO = 'demo';
+
     /** Roles that can sign in to the admin panel. */
     public const ROLES = [
         'admin' => 'Administrator',
         'editor' => 'Editor',
         'support' => 'Support',
+        'demo' => 'Demo (read-only)',
     ];
 
     /** What each role may manage. */
@@ -40,17 +43,26 @@ class User extends Authenticatable implements FilamentUser
         'admin' => ['users', 'settings', 'content', 'blog', 'inbox'],
         'editor' => ['content', 'blog'],
         'support' => ['inbox'],
+        // Sees the same screens as an editor plus settings and users, but cannot save (see App\Support\DemoMode).
+        // No inbox: real visitors' messages stay private.
+        'demo' => ['users', 'settings', 'content', 'blog'],
     ];
 
     public const ROLE_HELP = [
         'admin' => 'Full access: team members, email, WHMCS, tracking and everything below.',
         'editor' => 'Edits website content: pages, menus, blog posts, logo, header and footer. No settings or team access.',
         'support' => 'Reads and manages contact messages and newsletter subscribers only.',
+        'demo' => 'For a public demo: can open the admin screens but nothing is saved. Never sees contact messages, email or tracking settings.',
     ];
 
     public function isAdmin(): bool
     {
         return $this->role === self::ROLE_ADMIN;
+    }
+
+    public function isDemo(): bool
+    {
+        return $this->role === self::ROLE_DEMO;
     }
 
     public function canManage(string $area): bool

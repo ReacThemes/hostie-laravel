@@ -3,9 +3,12 @@
 namespace App\Providers;
 
 use App\Cms\Cms;
+use App\Models\User;
+use App\Support\DemoMode;
 use Illuminate\Http\Middleware\TrustProxies;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Crypt;
+use Illuminate\Support\Facades\Event;
 use Illuminate\Support\Facades\URL;
 use Illuminate\Support\ServiceProvider;
 
@@ -24,6 +27,19 @@ class AppServiceProvider extends ServiceProvider
      */
     public function boot(): void
     {
+        // Read-only demo account: block every database write it makes in the admin.
+        Event::listen(['eloquent.saving: *', 'eloquent.deleting: *'], function (string $event, array $payload) {
+            if (! DemoMode::active() || request()->routeIs('contact.send', 'newsletter.subscribe')) {
+                return;
+            }
+            $model = $payload[0] ?? null;
+            // signing in may refresh the remember-me token: allow only that
+            if ($model instanceof User && array_keys($model->getDirty()) === ['remember_token']) {
+                return;
+            }
+            DemoMode::stop();
+        });
+
         // Behind Cloudflare / a load balancer: trust it so https and visitor IPs are detected correctly.
         // Empty = trust no proxy, so visitors cannot fake their IP past the rate limits.
         $proxies = array_values(array_filter(array_map('trim', explode(',', (string) config('app.trusted_proxies')))));

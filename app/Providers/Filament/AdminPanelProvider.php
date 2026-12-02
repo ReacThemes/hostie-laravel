@@ -2,9 +2,11 @@
 
 namespace App\Providers\Filament;
 
+use App\Filament\Pages\Auth\Login;
 use App\Filament\Widgets\LatestMessages;
 use App\Filament\Widgets\QuickLinks;
 use App\Filament\Widgets\SiteStats;
+use App\Support\DemoMode;
 use Filament\Http\Middleware\Authenticate;
 use Filament\Http\Middleware\AuthenticateSession;
 use Filament\Http\Middleware\DisableBladeIconComponents;
@@ -31,7 +33,7 @@ class AdminPanelProvider extends PanelProvider
             ->default()
             ->id('admin')
             ->path('admin')
-            ->login()
+            ->login(Login::class)
             ->brandName('Hostie')
             ->profile()
             ->colors([
@@ -56,6 +58,9 @@ class AdminPanelProvider extends PanelProvider
                 NavigationGroup::make('Team')->icon('heroicon-o-users'),
             ])
             ->renderHook(PanelsRenderHook::HEAD_END, fn (): string => view('filament.admin-theme')->render())
+            ->renderHook(PanelsRenderHook::BODY_START, fn (): string => DemoMode::active()
+                ? '<div style="background:#fef3c7;color:#78350f;text-align:center;padding:8px 12px;font-size:14px;font-weight:500">Demo mode: look around freely. This account is read-only, so changes are not saved.</div>'
+                : '')
             ->discoverResources(in: app_path('Filament/Resources'), for: 'App\Filament\Resources')
             ->discoverPages(in: app_path('Filament/Pages'), for: 'App\Filament\Pages')
             ->pages([
