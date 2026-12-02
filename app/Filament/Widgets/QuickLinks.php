@@ -25,10 +25,10 @@ class QuickLinks extends Widget
 
         $groups = [
             'Connect your services' => [
-                ['WHMCS connection', 'Domain search, login and register links', SiteSettings::getUrl(['tab' => 'whmcs']), 'heroicon-o-link', 'settings'],
-                ['Contact form & email', 'Where contact messages are sent', SiteSettings::getUrl(['tab' => 'contact_form']), 'heroicon-o-envelope', 'settings'],
-                ['Email server (SMTP)', 'Mailbox details + send a test email', SiteSettings::getUrl(['tab' => 'email']), 'heroicon-o-paper-airplane', 'settings'],
-                ['Tracking & scripts', 'Facebook Pixel, Google Analytics, Tag Manager', SiteSettings::getUrl(['tab' => 'tracking']), 'heroicon-o-chart-bar', 'settings'],
+                ['WHMCS connection', 'Domain search, login and register links', SiteSettings::getUrl(['tab' => 'whmcs']), 'heroicon-o-link', 'admin'],
+                ['Contact form & email', 'Where contact messages are sent', SiteSettings::getUrl(['tab' => 'contact_form']), 'heroicon-o-envelope', 'admin'],
+                ['Email server (SMTP)', 'Mailbox details + send a test email', SiteSettings::getUrl(['tab' => 'email']), 'heroicon-o-paper-airplane', 'admin'],
+                ['Tracking & scripts', 'Facebook Pixel, Google Analytics, Tag Manager', SiteSettings::getUrl(['tab' => 'tracking']), 'heroicon-o-chart-bar', 'admin'],
             ],
             'Edit your website' => [
                 ['Logo, header & footer', 'Brand, top bar, footer links, social icons', SiteSettings::getUrl(['tab' => 'brand']), 'heroicon-o-cog-6-tooth', 'content'],
@@ -44,9 +44,9 @@ class QuickLinks extends Widget
             ],
         ];
 
-        // keep only the shortcuts this person's role may use
+        // keep only the shortcuts this person's role may use ('admin' = the admin-only Site Settings tabs)
         $groups = collect($groups)
-            ->map(fn ($links) => array_values(array_filter($links, fn ($l) => $user?->canManage($l[4]))))
+            ->map(fn ($links) => array_values(array_filter($links, fn ($l) => $l[4] === 'admin' ? (bool) $user?->isAdmin() : $user?->canManage($l[4]))))
             ->filter()
             ->all();
 
