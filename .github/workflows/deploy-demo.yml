@@ -6,7 +6,7 @@
 #   SSH_PORT         SSH port (Hostinger: 65002)
 #   SSH_USER         SSH username
 #   SSH_KEY          private key whose public key is added in hPanel > SSH Access > SSH keys
-#   DEPLOY_PATH      folder of the subdomain, e.g. domains/themewant.com/public_html/hostie-laravel
+#   DEPLOY_PATH      folder of the subdomain, relative to the SSH home, e.g. domains/themewant.com/public_html/hostie-laravel
 # Repository variables:
 #   DEPLOY_ENABLED   set to true once the secrets are in place (until then pushes skip the deploy)
 #   PHP_BIN          PHP 8.3+ binary on the server if plain "php" is older, e.g. /opt/alt/php83/usr/bin/php
@@ -65,6 +65,18 @@ jobs:
           printf '%s\n' "$SSH_KEY" > ~/.ssh/deploy_key
           chmod 600 ~/.ssh/deploy_key
           ssh-keyscan -p "${SSH_PORT:-22}" "$SSH_HOST" >> ~/.ssh/known_hosts 2>/dev/null
+
+      - name: Check the server folder
+        env:
+          SSH_HOST: ${{ secrets.SSH_HOST }}
+          SSH_PORT: ${{ secrets.SSH_PORT }}
+          SSH_USER: ${{ secrets.SSH_USER }}
+          DEPLOY_PATH: ${{ secrets.DEPLOY_PATH }}
+        run: |
+          if ! ssh -i ~/.ssh/deploy_key -p "${SSH_PORT:-22}" "$SSH_USER@$SSH_HOST" test -d "$DEPLOY_PATH"; then
+            echo "::error::The folder in DEPLOY_PATH does not exist on the server (or SSH login failed). Nothing was uploaded."
+            exit 1
+          fi
 
       - name: Upload files
         env:
