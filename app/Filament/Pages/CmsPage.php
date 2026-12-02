@@ -3,6 +3,7 @@
 namespace App\Filament\Pages;
 
 use App\Cms\Cms;
+use App\Cms\Pages\GlobalPage;
 use App\Support\DemoMode;
 use Filament\Actions\Action;
 use Filament\Forms\Components\FileUpload;
@@ -247,6 +248,10 @@ abstract class CmsPage extends Page
             if (! empty($state[$k]) && is_string($state[$k])) {
                 return Str::limit(strip_tags($state[$k]), 60);
             }
+        }
+        // social links: show the platform name
+        if (is_string($state['icon'] ?? null) && isset(GlobalPage::SOCIAL_PLATFORMS[$state['icon']])) {
+            return GlobalPage::SOCIAL_PLATFORMS[$state['icon']].(filled($state['url'] ?? null) ? ' – '.Str::limit((string) $state['url'], 50) : '');
         }
 
         return null;

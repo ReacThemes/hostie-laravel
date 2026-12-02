@@ -39,10 +39,7 @@
         </nav>
 
         <ul class="social-area-one pl--20 mt--100">
-            <li><a href="{{ cms_url(cms('menu_mobile.top.l93')) }}" aria-label="social-link" target="_blank"><i class="fa-brands fa-linkedin"></i></a></li>
-            <li><a href="{{ cms_url(cms('menu_mobile.top.l94')) }}" aria-label="social-link" target="_blank"><i class="fa-brands fa-twitter"></i></a></li>
-            <li><a href="{{ cms_url(cms('menu_mobile.top.l95')) }}" aria-label="social-link" target="_blank"><i class="fa-brands fa-youtube"></i></a></li>
-            <li><a href="{{ cms_url(cms('menu_mobile.top.l96')) }}" aria-label="social-link" target="_blank"><i class="fa-brands fa-facebook-f"></i></a></li>
+            @include('Frontend.Partials.social-links', ['tag' => 'li'])
         </ul>
     </div>
     <!-- mobile menu area end -->

@@ -6,6 +6,34 @@ use App\Cms\F;
 
 class GlobalPage
 {
+    /** Social platforms offered in the Social links list (value = Font Awesome Free icon class). */
+    public const SOCIAL_PLATFORMS = [
+        'fa-brands fa-facebook-f' => 'Facebook',
+        'fa-brands fa-x-twitter' => 'X (Twitter)',
+        'fa-brands fa-instagram' => 'Instagram',
+        'fa-brands fa-linkedin' => 'LinkedIn',
+        'fa-brands fa-youtube' => 'YouTube',
+        'fa-brands fa-tiktok' => 'TikTok',
+        'fa-brands fa-pinterest-p' => 'Pinterest',
+        'fa-brands fa-whatsapp' => 'WhatsApp',
+        'fa-brands fa-telegram' => 'Telegram',
+        'fa-brands fa-discord' => 'Discord',
+        'fa-brands fa-threads' => 'Threads',
+        'fa-brands fa-bluesky' => 'Bluesky',
+        'fa-brands fa-mastodon' => 'Mastodon',
+        'fa-brands fa-reddit-alien' => 'Reddit',
+        'fa-brands fa-github' => 'GitHub',
+        'fa-brands fa-behance' => 'Behance',
+        'fa-brands fa-dribbble' => 'Dribbble',
+        'fa-brands fa-medium' => 'Medium',
+        'fa-brands fa-twitch' => 'Twitch',
+        'fa-brands fa-vimeo-v' => 'Vimeo',
+        'fa-brands fa-snapchat' => 'Snapchat',
+        'fa-brands fa-tumblr' => 'Tumblr',
+        'fa-brands fa-spotify' => 'Spotify',
+        'fa-brands fa-skype' => 'Skype',
+    ];
+
     public static function definition(): array
     {
         return [
@@ -142,15 +170,15 @@ class GlobalPage
                     F::text('newsletter_placeholder', 'Newsletter placeholder', 'Enter mail'),
 
                     F::text('social_title', 'Social title', 'social media'),
-                    F::repeater('social', 'Social links', [
-                        F::text('icon', 'Icon class (Font Awesome)', 'fa-brands fa-facebook-f'),
-                        F::url('url', 'Link'),
+                    F::repeater('social', 'Social links (every footer and the mobile menu use this list: add, remove or drag to re-order)', [
+                        F::select('icon', 'Platform', self::SOCIAL_PLATFORMS, 'fa-brands fa-facebook-f'),
+                        F::url('url', 'Link to your profile'),
                     ], [
-                        ['icon' => 'fa-brands fa-facebook-f', 'url' => '#'],
-                        ['icon' => 'fa-brands fa-instagram', 'url' => '#'],
-                        ['icon' => 'fa-brands fa-linkedin', 'url' => '#'],
-                        ['icon' => 'fa-brands fa-x-twitter', 'url' => '#'],
-                        ['icon' => 'fa-brands fa-behance', 'url' => '#'],
+                        ['icon' => 'fa-brands fa-facebook-f', 'url' => 'https://www.facebook.com'],
+                        ['icon' => 'fa-brands fa-instagram', 'url' => 'https://www.instagram.com'],
+                        ['icon' => 'fa-brands fa-linkedin', 'url' => 'https://www.linkedin.com'],
+                        ['icon' => 'fa-brands fa-x-twitter', 'url' => 'https://x.com'],
+                        ['icon' => 'fa-brands fa-youtube', 'url' => 'https://www.youtube.com'],
                     ]),
 
                     F::text('copyright', 'Copyright text', '© Copyright {year}. All Rights Reserved.', ['help' => 'Write {year} where the current year should appear; it updates by itself every January.']),

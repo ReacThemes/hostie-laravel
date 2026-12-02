@@ -86,11 +86,7 @@
                     <div class="social__media">
                         <h5>{{ cms('footer_one.top.t52') }}</h5>
                         <div class="social__media--list">
-                            <a href="{{ cms_url(cms('footer_one.top.l53')) }}" aria-label="social-link" target="_blank" class="media"><i class="fa-brands fa-facebook-f"></i></a>
-                            <a href="{{ cms_url(cms('footer_one.top.l54')) }}" aria-label="social-link" target="_blank" class="media"><i class="fa-brands fa-instagram"></i></a>
-                            <a href="{{ cms_url(cms('footer_one.top.l55')) }}" aria-label="social-link" target="_blank" class="media"><i class="fa-brands fa-linkedin"></i></a>
-                            <a href="{{ cms_url(cms('footer_one.top.l56')) }}" aria-label="social-link" target="_blank" class="media"><i class="fa-brands fa-x-twitter"></i></a>
-                            <a href="{{ cms_url(cms('footer_one.top.l57')) }}" aria-label="social-link" target="_blank" class="media"><i class="fa-brands fa-behance"></i></a>
+                            @include('Frontend.Partials.social-links', ['class' => 'media'])
                         </div>
                     </div>
                 </div>

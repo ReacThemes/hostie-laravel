@@ -90,11 +90,7 @@
                     <div class="social__media">
                         <h5>{{ cms('footer_five.top.t52') }}</h5>
                         <div class="social__media--list">
-                            <a href="#" class="media"><i class="fa-brands fa-facebook-f"></i></a>
-                            <a href="#" class="media"><i class="fa-brands fa-instagram"></i></a>
-                            <a href="#" class="media"><i class="fa-brands fa-linkedin"></i></a>
-                            <a href="#" class="media"><i class="fa-brands fa-x-twitter"></i></a>
-                            <a href="#" class="media"><i class="fa-brands fa-behance"></i></a>
+                            @include('Frontend.Partials.social-links', ['class' => 'media'])
                         </div>
                     </div>
                 </div>

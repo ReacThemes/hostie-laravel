@@ -64,9 +64,7 @@
                     <div class="social__media">
                         <h5>{{ $f['social_title'] }}</h5>
                         <div class="social__media--list">
-                            @foreach ($f['social'] as $soc)
-                                <a href="{{ cms_url($soc['url']) }}" class="media"><i class="{{ $soc['icon'] }}"></i></a>
-                            @endforeach
+                            @include('Frontend.Partials.social-links', ['class' => 'media'])
                         </div>
                     </div>
                 </div>
