@@ -117,5 +117,6 @@ jobs:
           "$PHP" artisan db:seed --class=CmsSeeder --force
           "$PHP" artisan optimize:clear
           "$PHP" artisan optimize
-          [ -e public/storage ] || "$PHP" artisan storage:link || true
+          # Uploaded images: public/storage -> storage/app/public (plain ln: Hostinger's PHP blocks symlink())
+          [ -e public/storage ] || ln -s ../storage/app/public public/storage
           REMOTE
