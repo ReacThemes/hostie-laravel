@@ -8,6 +8,6 @@ T=$(mktemp -d); trap 'rm -rf "$T"' EXIT
   cat css/plugins.min.css; echo
   sed 's#\.\./\.\./fonts/#../fonts/#g' css/plugins/fontawesome.min.css; echo
   cat scss/style.css; echo
-  cat css/custom.css; } | sed -e '/sourceMappingURL/d' -e 's/@charset "[^"]*";//g' > "$T/all.css"
+  cat css/custom.css; } | sed -e 's#/\*\# sourceMappingURL=[^*]*\*/##g' -e 's/@charset "[^"]*";//g' > "$T/all.css"
 npx --yes esbuild@0.25.0 "$T/all.css" --minify --log-level=error --target=chrome100,safari15,firefox100 --outfile=css/site.min.css --allow-overwrite
 ls -l css/site.min.css

@@ -224,8 +224,9 @@
     {
      "type": "text",
      "name": "t37",
-     "label": "© Copyright 2024. All Rights Reserved.",
-     "default": "© Copyright 2024. All Rights Reserved."
+     "label": "© Copyright {year}. All Rights Reserved.",
+     "default": "© Copyright {year}. All Rights Reserved.",
+     "help": "Write {year} where the current year should appear; it updates by itself every January."
     },
     {
      "type": "image",

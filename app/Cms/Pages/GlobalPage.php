@@ -153,7 +153,7 @@ class GlobalPage
                         ['icon' => 'fa-brands fa-behance', 'url' => '#'],
                     ]),
 
-                    F::text('copyright', 'Copyright text', '© Copyright 2024. All Rights Reserved.'),
+                    F::text('copyright', 'Copyright text', '© Copyright {year}. All Rights Reserved.', ['help' => 'Write {year} where the current year should appear; it updates by itself every January.']),
                     F::repeater('payments', 'Payment icons', [
                         F::image('image', 'Icon'),
                     ], [

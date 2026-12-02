@@ -22,11 +22,24 @@ if (! function_exists('cms')) {
         $parts = explode('.', $key, 3);
         $section = Cms::section($parts[0], $parts[1] ?? '');
 
-        if (! isset($parts[2])) {
-            return $section;
+        $value = isset($parts[2]) ? ($section[$parts[2]] ?? $default) : $section;
+
+        return cms_placeholders($value);
+    }
+}
+
+if (! function_exists('cms_placeholders')) {
+    /** {year} in any text becomes the current year, so copyright lines stay up to date. */
+    function cms_placeholders(mixed $value): mixed
+    {
+        if (is_string($value)) {
+            return str_contains($value, '{year}') ? str_replace('{year}', date('Y'), $value) : $value;
+        }
+        if (is_array($value)) {
+            return array_map('cms_placeholders', $value);
         }
 
-        return $section[$parts[2]] ?? $default;
+        return $value;
     }
 }
 
