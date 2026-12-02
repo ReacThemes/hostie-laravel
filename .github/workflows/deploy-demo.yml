@@ -1,0 +1,109 @@
+# Deploys the demo site to Hostinger over SSH.
+#
+# Runs on every push to main and from the Actions tab ("Run workflow").
+# Needs these repository secrets (Settings > Secrets and variables > Actions):
+#   SSH_HOST         server address from hPanel > Advanced > SSH Access
+#   SSH_PORT         SSH port (Hostinger: 65002)
+#   SSH_USER         SSH username
+#   SSH_KEY          private key whose public key is added in hPanel > SSH Access > SSH keys
+#   DEPLOY_PATH      folder of the subdomain, e.g. domains/themewant.com/public_html/hostie-laravel
+# Repository variables:
+#   DEPLOY_ENABLED   set to true once the secrets are in place (until then pushes skip the deploy)
+#   PHP_BIN          PHP 8.3+ binary on the server if plain "php" is older, e.g. /opt/alt/php83/usr/bin/php
+#
+# The first deploy only uploads the files: then open the site and the web installer creates .env and the
+# database. Later deploys keep .env, uploads and logs, and run new migrations.
+name: Deploy demo
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-demo
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    if: github.repository == 'ReacThemes/hostie-laravel' && vars.DEPLOY_ENABLED == 'true'
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check secrets
+        env:
+          SSH_HOST: ${{ secrets.SSH_HOST }}
+          SSH_KEY: ${{ secrets.SSH_KEY }}
+          DEPLOY_PATH: ${{ secrets.DEPLOY_PATH }}
+        run: |
+          if [ -z "$SSH_HOST" ] || [ -z "$SSH_KEY" ] || [ -z "$DEPLOY_PATH" ]; then
+            echo "::error::Deploy secrets are not set yet (see the top of .github/workflows/deploy-demo.yml)."
+            exit 1
+          fi
+
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+          extensions: intl, zip, mbstring, pdo_mysql
+          tools: composer:v2
+          coverage: none
+
+      - name: Install PHP packages (production)
+        run: composer install --no-dev --optimize-autoloader --no-interaction --no-progress --no-scripts
+
+      - name: Set up SSH
+        env:
+          SSH_HOST: ${{ secrets.SSH_HOST }}
+          SSH_PORT: ${{ secrets.SSH_PORT }}
+          SSH_KEY: ${{ secrets.SSH_KEY }}
+        run: |
+          mkdir -p ~/.ssh && chmod 700 ~/.ssh
+          printf '%s\n' "$SSH_KEY" > ~/.ssh/deploy_key
+          chmod 600 ~/.ssh/deploy_key
+          ssh-keyscan -p "${SSH_PORT:-22}" "$SSH_HOST" >> ~/.ssh/known_hosts 2>/dev/null
+
+      - name: Upload files
+        env:
+          SSH_HOST: ${{ secrets.SSH_HOST }}
+          SSH_PORT: ${{ secrets.SSH_PORT }}
+          SSH_USER: ${{ secrets.SSH_USER }}
+          DEPLOY_PATH: ${{ secrets.DEPLOY_PATH }}
+        run: |
+          rsync -az --delete \
+            -e "ssh -i ~/.ssh/deploy_key -p ${SSH_PORT:-22}" \
+            --exclude='.git/' --exclude='.github/' --exclude='node_modules/' --exclude='tests/' \
+            --exclude='.env' --exclude='database/*.sqlite' --exclude='public/storage' \
+            --exclude='storage/app/public/*' --exclude='storage/app/installed.lock' \
+            --exclude='storage/logs/*' --exclude='storage/framework/cache/data/*' \
+            --exclude='storage/framework/sessions/*' --exclude='storage/framework/views/*' \
+            --exclude='bootstrap/cache/*.php' \
+            ./ "$SSH_USER@$SSH_HOST:$DEPLOY_PATH/"
+
+      - name: Update database and caches
+        env:
+          SSH_HOST: ${{ secrets.SSH_HOST }}
+          SSH_PORT: ${{ secrets.SSH_PORT }}
+          SSH_USER: ${{ secrets.SSH_USER }}
+          DEPLOY_PATH: ${{ secrets.DEPLOY_PATH }}
+          PHP_BIN: ${{ vars.PHP_BIN || 'php' }}
+        run: |
+          ssh -i ~/.ssh/deploy_key -p "${SSH_PORT:-22}" "$SSH_USER@$SSH_HOST" bash -s -- "$DEPLOY_PATH" "$PHP_BIN" <<'REMOTE'
+          set -e
+          cd "$1"; PHP="$2"
+          mkdir -p storage/app/public storage/logs storage/framework/cache/data storage/framework/sessions storage/framework/views bootstrap/cache
+          if [ ! -f .env ]; then
+            echo "Not installed yet: open the website to run the installer."
+            exit 0
+          fi
+          "$PHP" artisan down --retry=15 || true
+          trap '"$PHP" artisan up' EXIT
+          "$PHP" artisan migrate --force
+          "$PHP" artisan db:seed --class=CmsSeeder --force
+          "$PHP" artisan optimize:clear
+          "$PHP" artisan optimize
+          [ -e public/storage ] || "$PHP" artisan storage:link || true
+          REMOTE

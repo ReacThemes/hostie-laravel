@@ -3,6 +3,8 @@
 namespace App\Providers;
 
 use App\Cms\Cms;
+use Illuminate\Http\Middleware\TrustProxies;
+use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Crypt;
 use Illuminate\Support\Facades\URL;
 use Illuminate\Support\ServiceProvider;
@@ -22,6 +24,14 @@ class AppServiceProvider extends ServiceProvider
      */
     public function boot(): void
     {
+        // Behind Cloudflare / a load balancer: trust it so https and visitor IPs are detected correctly.
+        // Empty = trust no proxy, so visitors cannot fake their IP past the rate limits.
+        $proxies = array_values(array_filter(array_map('trim', explode(',', (string) config('app.trusted_proxies')))));
+        if ($proxies) {
+            TrustProxies::at($proxies === ['*'] ? '*' : $proxies);
+            TrustProxies::withHeaders(Request::HEADER_X_FORWARDED_FOR | Request::HEADER_X_FORWARDED_PROTO | Request::HEADER_X_FORWARDED_PORT);
+        }
+
         // Generate https:// links in production when the site address is https.
         if ($this->app->isProduction() && str_starts_with((string) config('app.url'), 'https://')) {
             URL::forceScheme('https');
