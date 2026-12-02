@@ -37,21 +37,31 @@
         <div class="container">
             <div class="row g-40">
                 <div class="col-lg-8">
-                    <article class="blog-details">
+                    <article class="blog-details post-single">
                         @if ($post->image)
-                            <div class="blog-details__featured-image">
+                            <div class="blog-details__featured-image post-single__image">
                                 <img src="{{ $post->imageUrl() }}" alt="{{ $post->title }}">
                             </div>
                         @endif
-                        <div class="blog-details__article-meta mt--40">
-                            @if ($post->author_name)<a href="#"><span><i class="fa-regular fa-user"></i></span>{{ $post->author_name }}</a>@endif
-                            <span><span><i class="fa-regular fa-clock"></i></span>{{ $post->published_at?->format('d M Y, h:i a') }}</span>
-                            @if ($post->category)<a href="{{ route('blog', ['category' => $post->category]) }}"><span><i class="fa-solid fa-tags"></i></span>{{ $post->category }}</a>@endif
+                        <div class="post-single__meta">
+                            @if ($post->category)
+                                <a class="post-single__category" href="{{ route('blog', ['category' => $post->category]) }}">{{ $post->category }}</a>
+                            @endif
+                            <span><i class="fa-regular fa-calendar" aria-hidden="true"></i>{{ $post->published_at?->format('d M Y') }}</span>
+                            <span><i class="fa-regular fa-clock" aria-hidden="true"></i>{{ $readMinutes }} min read</span>
                         </div>
-                        <h3 class="blog-title">{{ $post->title }}</h3>
-                        {!! $postHtml !!}
+                        <h1 class="post-single__title">{{ $post->title }}</h1>
+                        @if ($post->author_name)
+                            <div class="post-single__byline">
+                                <img src="{{ $post->authorImageUrl() }}" alt="" width="44" height="44">
+                                <div><strong>{{ $post->author_name }}</strong>@if ($post->author_role)<span>{{ $post->author_role }}</span>@endif</div>
+                            </div>
+                        @endif
+                        <div class="post-content">
+                            {!! $postHtml !!}
+                        </div>
                     </article>
-                    <div class="blog-info">
+                    <div class="blog-info post-single__footer">
                         @if (!empty($post->tags))
                             <div class="blog-tags">
                                 <div class="tags-title">tags:</div>
@@ -72,15 +82,12 @@
                         </div>
                     </div>
                     @if ($post->author_name)
-                        <div class="blog-author">
-                            <div class="blog-author__info">
-                                <div class="author-image">
-                                    <img src="{{ $post->authorImageUrl() }}" alt="" style="width:100px;height:100px;object-fit:cover;border-radius:50%">
-                                </div>
-                                <div class="author-content">
-                                    <a href="#">{{ $post->author_name }}</a>
-                                    <p>{{ $post->author_role }}</p>
-                                </div>
+                        <div class="post-single__author">
+                            <img src="{{ $post->authorImageUrl() }}" alt="" width="88" height="88">
+                            <div>
+                                <span class="post-single__author-label">Written by</span>
+                                <h4>{{ $post->author_name }}</h4>
+                                @if ($post->author_role)<p>{{ $post->author_role }}</p>@endif
                             </div>
                         </div>
                     @endif

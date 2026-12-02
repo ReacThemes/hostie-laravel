@@ -59,6 +59,7 @@ class BlogController extends Controller
         return view('Frontend.Pages.blogDetails', [
             'post' => $post,
             'postHtml' => RichContentRenderer::make((string) $post->content)->fileAttachmentsDisk('public')->toHtml(),
+            'readMinutes' => max(1, (int) ceil(str_word_count(strip_tags((string) $post->content)) / 200)),
             'sidebar' => $this->sidebar(),
             'bodyClass' => '',
         ]);
